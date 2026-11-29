@@ -41,7 +41,9 @@
 	<key>CultureBackendURL</key>
 	<string></string>
 	<key>CultureContentBaseURL</key>
-	<string></string>
+	<string>https://raw.githubusercontent.com/geigecoast/culture/main/</string>
+	<key>CultureContentPath</key>
+	<string>App/Resources/SeedContent/content-bundle.json</string>
 	<key>CultureShowUnreviewedContent</key>
 	<string>$(CULTURE_SHOW_UNREVIEWED)</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
