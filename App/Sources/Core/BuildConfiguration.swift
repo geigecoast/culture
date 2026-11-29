@@ -16,6 +16,12 @@ enum BuildConfiguration {
             .flatMap { $0.isEmpty ? nil : URL(string: $0) }
     }
 
+    /// Path of the content bundle relative to `contentBaseURL`.
+    static var contentPath: String {
+        (Bundle.main.object(forInfoDictionaryKey: "CultureContentPath") as? String).flatMap { $0.isEmpty ? nil : $0 }
+            ?? "content/bundle.json"
+    }
+
     static var backendURL: URL? {
         (Bundle.main.object(forInfoDictionaryKey: "CultureBackendURL") as? String)
             .flatMap { $0.isEmpty ? nil : URL(string: $0) }

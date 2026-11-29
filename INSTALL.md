@@ -18,7 +18,7 @@ You need: a **Mac**, a **USB cable** for each device, and an **Apple ID** (a fre
 1. In Xcode's left panel click the blue **Culture** project icon at the top.
 2. Under **TARGETS**, select **Culture**, open **Signing & Capabilities**, tick **Automatically manage signing** and pick your name under **Team** ("Personal Team").
 3. Do the same for the **CultureWidgets** target.
-4. If Xcode says the bundle identifier is not available, change `com.geigecoast.culture` to something unique such as `com.yourname.culture` (and `…culture.widgets` for the widget).
+4. The bundle identifiers are `com.geigecoast.culture2` (app) and `com.geigecoast.culture2.widgets` (widget). If Xcode says one is not available, change both to something unique such as `com.yourname.culture` and `com.yourname.culture.widgets`: the widget's must always be the app's followed by `.widgets`.
 
 ## 4. Install on the iPhone (then the same for the iPad)
 
@@ -32,6 +32,7 @@ Repeat step 4 with the iPad plugged in.
 
 ## Good to know
 
+- **New content arrives by itself.** The app downloads the latest cards, vocabulary and events from this GitHub repository each time it opens, and when you pull down on the feed. You only need to reinstall from Xcode when the app's *code* changes.
 - **Free Apple ID:** the app keeps working for **7 days**, then needs reinstalling (plug in, press ▶ again). Your progress stays on the device.
 - **Paid Apple Developer Program (99 $/year):** no 7-day limit, and you can use **TestFlight** to install over the air on any device without a cable. To enable Sign in with Apple, widgets data sharing and push, generate the project from `project-paid.yml` (see README).
 - Content currently shown is marked **"En relecture"** (not yet reviewed by experts) and events are **examples**: see `docs/CONTENT_REVIEW_REPORT.md`.

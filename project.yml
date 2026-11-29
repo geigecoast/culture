@@ -1,7 +1,7 @@
 # XcodeGen spec. Generate the Xcode project with:  xcodegen generate
 name: Culture
 options:
-  bundleIdPrefix: com.geigecoast.culture
+  bundleIdPrefix: com.geigecoast.culture2
   deploymentTarget:
     iOS: "17.0"        # Needed for SwiftData + Observation. Confirm with the team (spec §1).
   developmentLanguage: fr
@@ -62,7 +62,10 @@ targets:
           - CFBundleURLName: app.culture.deeplink
             CFBundleURLSchemes: [culture]
         CultureShowUnreviewedContent: $(CULTURE_SHOW_UNREVIEWED)
-        CultureContentBaseURL: ""      # e.g. https://<project>.supabase.co/storage/v1/object/public/
+        # Content updates: the app downloads this versioned bundle on launch and pull-to-refresh,
+        # so new cards pushed to GitHub reach installed apps without a reinstall.
+        CultureContentBaseURL: "https://raw.githubusercontent.com/geigecoast/culture/main/"
+        CultureContentPath: "App/Resources/SeedContent/content-bundle.json"
         CultureBackendURL: ""          # e.g. https://<project>.supabase.co/
         CultureBackendAnonKey: ""      # Supabase anon key (public, protected by RLS)
     # Works with a FREE Apple ID ("Personal Team"). Sign in with Apple, App Groups (sharing data
@@ -70,7 +73,7 @@ targets:
     # have it, generate with `xcodegen --spec project-paid.yml` instead.
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.geigecoast.culture
+        PRODUCT_BUNDLE_IDENTIFIER: com.geigecoast.culture2
         CODE_SIGN_STYLE: Automatic
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
@@ -100,7 +103,7 @@ targets:
           NSExtensionPointIdentifier: com.apple.widgetkit-extension
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.geigecoast.culture.widgets
+        PRODUCT_BUNDLE_IDENTIFIER: com.geigecoast.culture2.widgets
         CODE_SIGN_STYLE: Automatic
 
   CultureUITests:
@@ -111,7 +114,7 @@ targets:
       - target: Culture
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.geigecoast.culture.uitests
+        PRODUCT_BUNDLE_IDENTIFIER: com.geigecoast.culture2.uitests
 
 schemes:
   Culture:

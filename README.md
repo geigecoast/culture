@@ -108,6 +108,10 @@ SwiftUI views ──▶ AppModel / UserDataStore (@Observable, @MainActor)
 
 AI-assisted drafting (translation, simplification) is allowed by the spec, but everything must go through "En relecture" and be published by a human reviewer. The tools enforce the human step, not the AI step.
 
+## Content updates
+
+Installed apps download `App/Resources/SeedContent/content-bundle.json` from this repository's `main` branch (`CultureContentBaseURL` + `CultureContentPath` in `project.yml`) on launch and on pull-to-refresh. A downloaded bundle replaces the built-in one only when its `version` is higher and it passes validation. So to ship new content without an app update: edit `content/`, run `node admin/build-bundle.mjs --bump`, and push to `main`. Images for new cards are downloaded on first view (run `scripts/images/bundle_artwork.py` to also ship them in the next build).
+
 ## Images
 
 Every image in the app carries a licence, a credit, a link to the museum record and FR/EN alt text, and the validator rejects any image without them. The viewer always shows the credit.

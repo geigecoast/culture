@@ -36,7 +36,7 @@ actor ContentRepository {
     func refresh(currentVersion: Int) async -> ContentBundle? {
         guard let api else { return nil }
         let endpoint = Endpoint<ContentBundle>(
-            path: "content/bundle.json",
+            path: BuildConfiguration.contentPath,
             query: [URLQueryItem(name: "since", value: String(currentVersion))],
             decode: { try ContentDecoder.bundle(from: $0) }
         )
