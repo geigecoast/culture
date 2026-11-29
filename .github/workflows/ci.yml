@@ -86,10 +86,10 @@ jobs:
             xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b
             xcrun simctl install "$UDID" "$APP"
             NAME=$(echo "$DEV" | tr ' ()' '___')
-            xcrun simctl launch "$UDID" com.geigecoast.culture -app-language fr; sleep 25
+            xcrun simctl launch "$UDID" com.geigecoast.culture2 -app-language fr; sleep 25
             xcrun simctl io "$UDID" screenshot "shots/${NAME}-onboarding.png"
-            xcrun simctl terminate "$UDID" com.geigecoast.culture
-            xcrun simctl launch "$UDID" com.geigecoast.culture -skip-onboarding -app-language fr; sleep 30
+            xcrun simctl terminate "$UDID" com.geigecoast.culture2
+            xcrun simctl launch "$UDID" com.geigecoast.culture2 -skip-onboarding -app-language fr; sleep 30
             xcrun simctl io "$UDID" screenshot "shots/${NAME}-home.png"
             xcrun simctl spawn "$UDID" log show --last 3m --style compact --predicate 'subsystem == "com.geigecoast.culture"' | tail -20 || true
             xcrun simctl shutdown "$UDID"
