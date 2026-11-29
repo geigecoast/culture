@@ -68,6 +68,17 @@ CARDS = {
             ("aic", 223289, "Lucas Vorsterman, Sénèque (1638)", "Lucas Vorsterman, Seneca (1638)"),
             ("aic", 64511, "Giovanni Battista Piranesi, La Colonne de Marc Aurèle, Vues de Rome", "Giovanni Battista Piranesi, The Column of Marcus Aurelius, Views of Rome")],
  "ph-005": [("aic", 53601, "Jean-Baptiste de Grateloup, Descartes, aquatinte", "Jean-Baptiste de Grateloup, Descartes, aquatint")],
+ "art-009": [("aic", 62460, "La Terrasse, Delft, vers 1660 : la ville et l'époque de Vermeer", "The Terrace, Delft, c. 1660: Vermeer's city and time"),
+             ("aic", 110559, "Portrait de femme, Pays-Bas, vers 1655", "Portrait of a Woman, Netherlands, c. 1655")],
+ "art-010": [("aic", 122042, "Gian Lorenzo Bernini, Putti portant la Croix (1672–1675), dessin", "Gian Lorenzo Bernini, Putti Carrying the Cross (1672–75), drawing"),
+             ("aic", 112736, "Étude d'après l'Ange du Bernin, pont Saint-Ange, Rome", "Study after Bernini's Angel, Ponte Sant'Angelo, Rome")],
+ "mus-009": [("aic", 111074, "Francesco Guardi, Le Grand Canal, Venise (vers 1760) : la Venise de Vivaldi", "Francesco Guardi, The Grand Canal, Venice (c. 1760): Vivaldi's Venice")],
+ "mus-010": [("aic", 181063, "Armand Mathey, Les Derniers Moments de Mozart (1888)", "Armand Mathey, The Last Moments of Mozart (1888)"),
+             ("aic", 143520, "Anton Scharff, médaille à l'effigie de Mozart", "Anton Scharff, medal portraying Mozart")],
+ "his-009": [("aic", 185113, "Nicolaes de Bruyn, Charlemagne, planche des Neuf Preux (1594)", "Nicolaes de Bruyn, Charlemagne, plate from The Nine Worthies (1594)"),
+             ("aic", 117277, "Empereur Charlemagne ou Henri II, sculpture, Bavière (vers 1500)", "Emperor Charlemagne or Henry II, sculpture, Bavaria (c. 1500)")],
+ "bk-013": [("aic", 10876, "Robert Nanteuil, Louis XIV (1663)", "Robert Nanteuil, Louis XIV (1663)"),
+            ("aic", 124050, "Eugène Atget, Versailles, le Grand Trianon (1905), photographie", "Eugène Atget, Versailles, Grand Trianon (1905), photograph")],
 }
 
 # Events: illustrations only (never presented as the production itself).

@@ -664,5 +664,169 @@
         }
       }
     ]
+  },
+  {
+    "id": "mus-009",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Vivaldi, Les Quatre Saisons",
+      "en": "Vivaldi, The Four Seasons"
+    },
+    "body": {
+      "fr": "Publiées à Amsterdam en 1725 dans le recueil Il cimento dell'armonia e dell'inventione, op. 8, Les Quatre Saisons d'Antonio Vivaldi sont quatre concertos pour violon. Chacun est accompagné d'un sonnet qui décrit la scène : chants d'oiseaux, orage d'été, chasse d'automne, glace d'hiver. C'est l'un des premiers grands exemples de musique descriptive.",
+      "en": "Published in Amsterdam in 1725 in the collection Il cimento dell'armonia e dell'inventione, Op. 8, Antonio Vivaldi's Four Seasons are four violin concertos. Each comes with a sonnet describing the scene: birdsong, a summer storm, an autumn hunt, winter ice. It is one of the first great examples of descriptive music."
+    },
+    "takeaway": {
+      "fr": "Quatre concertos, quatre sonnets : une musique qui raconte.",
+      "en": "Four concertos, four sonnets: music that tells a story."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel instrument est le soliste des Quatre Saisons ?",
+        "en": "Which instrument is the soloist in The Four Seasons?"
+      },
+      "options": [
+        {
+          "fr": "La flûte",
+          "en": "The flute"
+        },
+        {
+          "fr": "Le violon",
+          "en": "The violin"
+        },
+        {
+          "fr": "Le clavecin",
+          "en": "The harpsichord"
+        },
+        {
+          "fr": "Le hautbois",
+          "en": "The oboe"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Vivaldi, prêtre surnommé « le Prêtre roux », était lui-même violoniste virtuose.",
+        "en": "Vivaldi, a priest nicknamed “the Red Priest”, was himself a virtuoso violinist."
+      }
+    },
+    "tags": [
+      "baroque",
+      "venise",
+      "concerto"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "The Four Seasons",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/topic/The-Four-Seasons-by-Vivaldi"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/f23f8a3b-66b8-9061-811c-c65dd0a32ebd/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Francesco Guardi (Italian, 1712–1793), The Grand Canal, Venice, c. 1760 — Art Institute of Chicago (Wirt D. Walker Fund)",
+      "sourcePage": "https://www.artic.edu/artworks/111074",
+      "altText": {
+        "fr": "Francesco Guardi, Le Grand Canal, Venise (vers 1760) : la Venise de Vivaldi",
+        "en": "Francesco Guardi, The Grand Canal, Venice (c. 1760): Vivaldi's Venice"
+      }
+    },
+    "gallery": []
+  },
+  {
+    "id": "mus-010",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Le Requiem de Mozart",
+      "en": "Mozart's Requiem"
+    },
+    "body": {
+      "fr": "Commandé anonymement en 1791 par le comte Walsegg, qui voulait le faire passer pour sien, le Requiem en ré mineur est la dernière œuvre de Mozart. Le compositeur meurt le 5 décembre 1791 en laissant la partition inachevée. Sa veuve Constanze la fait terminer, principalement par son élève Franz Xaver Süssmayr. Les circonstances de sa commande ont nourri bien des légendes.",
+      "en": "Commissioned anonymously in 1791 by Count Walsegg, who meant to pass it off as his own, the Requiem in D minor is Mozart's last work. The composer died on 5 December 1791, leaving the score unfinished. His widow Constanze had it completed, mainly by his pupil Franz Xaver Süssmayr. The circumstances of the commission fed many legends."
+    },
+    "takeaway": {
+      "fr": "Inachevé à la mort de Mozart, achevé par Süssmayr.",
+      "en": "Unfinished at Mozart's death, completed by Süssmayr."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui a principalement achevé le Requiem ?",
+        "en": "Who mainly completed the Requiem?"
+      },
+      "options": [
+        {
+          "fr": "Antonio Salieri",
+          "en": "Antonio Salieri"
+        },
+        {
+          "fr": "Franz Xaver Süssmayr",
+          "en": "Franz Xaver Süssmayr"
+        },
+        {
+          "fr": "Joseph Haydn",
+          "en": "Joseph Haydn"
+        },
+        {
+          "fr": "Ludwig van Beethoven",
+          "en": "Ludwig van Beethoven"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "La rivalité meurtrière avec Salieri est une légende, popularisée par Pouchkine puis par le film Amadeus.",
+        "en": "The murderous rivalry with Salieri is a legend, popularised by Pushkin and later the film Amadeus."
+      }
+    },
+    "tags": [
+      "classique",
+      "mozart",
+      "vienne"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Requiem in D Minor, K 626",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/topic/Requiem-in-D-Minor-K-626"
+        },
+        {
+          "title": "Mozarteum",
+          "publisher": "Internationale Stiftung Mozarteum",
+          "url": "https://mozarteum.at"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/82eb4466-b8b5-71ea-8e71-bda112ad21ae/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Armand Mathey (French, 1854–1931), The Last Moments of Mozart, 1888 — Art Institute of Chicago (Charles Sedelmeyer Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/181063",
+      "altText": {
+        "fr": "Armand Mathey, Les Derniers Moments de Mozart (1888)",
+        "en": "Armand Mathey, The Last Moments of Mozart (1888)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/96a361f8-7968-b8f9-d5ad-903c5c91ec92/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Anton Scharff (Austrian, 1845–1903), Wolfgang Amadeus Mozart, c. 1896 (?) — Art Institute of Chicago (Gift of Blewett Lee)",
+        "sourcePage": "https://www.artic.edu/artworks/143520",
+        "altText": {
+          "fr": "Anton Scharff, médaille à l'effigie de Mozart",
+          "en": "Anton Scharff, medal portraying Mozart"
+        }
+      }
+    ]
   }
 ]

@@ -740,5 +740,147 @@
       },
       "quoteSource": "Le Gai Savoir, § 125"
     }
+  },
+  {
+    "id": "ph-010",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Montaigne, Les Essais",
+      "en": "Montaigne, The Essays"
+    },
+    "body": {
+      "fr": "Retiré dans la tour de son château du Périgord, Michel de Montaigne publie ses Essais en 1580, puis les enrichit jusqu'à sa mort en 1592. Il y invente un genre : « essayer » son jugement sur tous les sujets, de l'amitié à la mort, en se prenant lui-même pour objet. Sa devise sceptique, « Que sais-je ? », invite à la modération et à la tolérance en pleines guerres de Religion.",
+      "en": "Retired to the tower of his château in Périgord, Michel de Montaigne published his Essays in 1580 and kept enriching them until his death in 1592. He invented a genre: “trying out” his judgement on every subject, from friendship to death, taking himself as the subject. His sceptical motto, “What do I know?”, invites moderation and tolerance in the midst of the Wars of Religion."
+    },
+    "takeaway": {
+      "fr": "« Que sais-je ? » : le doute comme école de la tolérance.",
+      "en": "“What do I know?”: doubt as a school of tolerance."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quelle est la devise de Montaigne ?",
+        "en": "What is Montaigne's motto?"
+      },
+      "options": [
+        {
+          "fr": "« Je pense, donc je suis »",
+          "en": "“I think, therefore I am”"
+        },
+        {
+          "fr": "« Que sais-je ? »",
+          "en": "“What do I know?”"
+        },
+        {
+          "fr": "« Ose savoir ! »",
+          "en": "“Dare to know!”"
+        },
+        {
+          "fr": "« Connais-toi toi-même »",
+          "en": "“Know thyself”"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Les autres sont de Descartes, Kant et de l'inscription du temple de Delphes.",
+        "en": "The others are Descartes', Kant's and the inscription at the temple of Delphi."
+      }
+    },
+    "tags": [
+      "renaissance",
+      "france",
+      "scepticisme"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Michel de Montaigne",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/montaigne/"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Michel de Montaigne",
+      "year": "1580–1595",
+      "originalTitle": "Essais",
+      "quote": "Parce que c'était lui, parce que c'était moi.",
+      "quoteTranslation": {
+        "fr": "Parce que c'était lui, parce que c'était moi.",
+        "en": "Because it was he, because it was I."
+      },
+      "quoteSource": "livre I, chap. 28, « De l'amitié »"
+    }
+  },
+  {
+    "id": "ph-011",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Arendt et la banalité du mal",
+      "en": "Arendt and the banality of evil"
+    },
+    "body": {
+      "fr": "En 1961, la philosophe Hannah Arendt assiste à Jérusalem au procès d'Adolf Eichmann, organisateur de la déportation des Juifs d'Europe. Elle y voit non un monstre mais un fonctionnaire zélé, incapable de penser par lui-même. Son livre Eichmann à Jérusalem (1963) forge l'expression « banalité du mal », qui suscita une vive controverse et reste au cœur des débats sur la responsabilité individuelle.",
+      "en": "In 1961 the philosopher Hannah Arendt attended the trial in Jerusalem of Adolf Eichmann, organiser of the deportation of Europe's Jews. She saw not a monster but a zealous official, unable to think for himself. Her book Eichmann in Jerusalem (1963) coined the phrase “the banality of evil”, which sparked fierce controversy and remains central to debates on individual responsibility."
+    },
+    "takeaway": {
+      "fr": "Le mal peut naître de l'absence de pensée.",
+      "en": "Evil can arise from the absence of thought."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Où s'est tenu le procès d'Eichmann ?",
+        "en": "Where was Eichmann's trial held?"
+      },
+      "options": [
+        {
+          "fr": "Nuremberg",
+          "en": "Nuremberg"
+        },
+        {
+          "fr": "Jérusalem",
+          "en": "Jerusalem"
+        },
+        {
+          "fr": "La Haye",
+          "en": "The Hague"
+        },
+        {
+          "fr": "Berlin",
+          "en": "Berlin"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Les procès de Nuremberg, eux, se sont tenus en 1945–1946.",
+        "en": "The Nuremberg trials were held in 1945–46."
+      }
+    },
+    "tags": [
+      "xxe",
+      "totalitarisme",
+      "responsabilité"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Hannah Arendt",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/arendt/"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

@@ -740,5 +740,188 @@
         }
       }
     ]
+  },
+  {
+    "id": "his-009",
+    "topic": "history",
+    "kind": "timeline",
+    "title": {
+      "fr": "Charlemagne, empereur (800)",
+      "en": "Charlemagne, emperor (800)"
+    },
+    "body": {
+      "fr": "Le jour de Noël de l'an 800, à Rome, le pape Léon III couronne Charlemagne empereur. Le roi des Francs règne alors sur une grande partie de l'Europe occidentale. Son couronnement restaure le titre impérial en Occident et scelle l'alliance entre la papauté et la monarchie franque. Autour de sa cour d'Aix-la-Chapelle se développe une « renaissance carolingienne » des lettres et des arts.",
+      "en": "On Christmas Day in the year 800, in Rome, Pope Leo III crowned Charlemagne emperor. The King of the Franks then ruled much of Western Europe. His coronation restored the imperial title in the West and sealed the alliance between the papacy and the Frankish monarchy. Around his court at Aachen a “Carolingian renaissance” of letters and the arts flourished."
+    },
+    "takeaway": {
+      "fr": "25 décembre 800 : la renaissance de l'Empire en Occident.",
+      "en": "25 December 800: the rebirth of empire in the West."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel pape couronne Charlemagne ?",
+        "en": "Which pope crowned Charlemagne?"
+      },
+      "options": [
+        {
+          "fr": "Grégoire le Grand",
+          "en": "Gregory the Great"
+        },
+        {
+          "fr": "Léon III",
+          "en": "Leo III"
+        },
+        {
+          "fr": "Urbain II",
+          "en": "Urban II"
+        },
+        {
+          "fr": "Innocent III",
+          "en": "Innocent III"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Urbain II prêchera la première croisade en 1095.",
+        "en": "Urban II would preach the First Crusade in 1095."
+      }
+    },
+    "tags": [
+      "moyen âge",
+      "empire",
+      "francs"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Charlemagne",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Charlemagne"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "timeline": [
+      {
+        "date": "768",
+        "label": {
+          "fr": "Charles devient roi des Francs",
+          "en": "Charles becomes King of the Franks"
+        }
+      },
+      {
+        "date": "774",
+        "label": {
+          "fr": "Il devient roi des Lombards",
+          "en": "He becomes King of the Lombards"
+        }
+      },
+      {
+        "date": "25 décembre 800",
+        "label": {
+          "fr": "Couronnement impérial à Rome",
+          "en": "Imperial coronation in Rome"
+        }
+      },
+      {
+        "date": "814",
+        "label": {
+          "fr": "Mort à Aix-la-Chapelle",
+          "en": "Death at Aachen"
+        }
+      }
+    ],
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/ff13c16d-f30e-111b-2453-dd06a629cbfb/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Nicolaes de Bruyn (Flemish, 1571-1656), Charlemagne, plate seven from The Nine Worthies, 1594 — Art Institute of Chicago (Amanda S. Johnson and Marion J. Livingston Endowment)",
+      "sourcePage": "https://www.artic.edu/artworks/185113",
+      "altText": {
+        "fr": "Nicolaes de Bruyn, Charlemagne, planche des Neuf Preux (1594)",
+        "en": "Nicolaes de Bruyn, Charlemagne, plate from The Nine Worthies (1594)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/355b14b4-4561-3821-7a6d-0534ad573197/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "German; Bavaria, Emperor Charlemagne or Henry II, c. 1500 — Art Institute of Chicago (George F. Harding Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/117277",
+        "altText": {
+          "fr": "Empereur Charlemagne ou Henri II, sculpture, Bavière (vers 1500)",
+          "en": "Emperor Charlemagne or Henry II, sculpture, Bavaria (c. 1500)"
+        }
+      }
+    ]
+  },
+  {
+    "id": "his-010",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "La Magna Carta (1215)",
+      "en": "Magna Carta (1215)"
+    },
+    "body": {
+      "fr": "Le 15 juin 1215, à Runnymede, près de Londres, le roi Jean sans Terre, contraint par ses barons révoltés, appose son sceau sur la Grande Charte. Le texte limite l'arbitraire royal : nul homme libre ne peut être arrêté ou dépossédé sans un jugement légal. Annulée quelques semaines plus tard par le pape, elle est rééditée à plusieurs reprises et devient un symbole fondateur de l'État de droit.",
+      "en": "On 15 June 1215, at Runnymede near London, King John, forced by his rebel barons, set his seal to the Great Charter. The text limits royal arbitrariness: no free man may be arrested or dispossessed without lawful judgement. Annulled by the pope a few weeks later, it was reissued several times and became a founding symbol of the rule of law."
+    },
+    "takeaway": {
+      "fr": "Même le roi est soumis à la loi.",
+      "en": "Even the king is subject to the law."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel roi accepte la Magna Carta ?",
+        "en": "Which king agreed to Magna Carta?"
+      },
+      "options": [
+        {
+          "fr": "Richard Cœur de Lion",
+          "en": "Richard the Lionheart"
+        },
+        {
+          "fr": "Jean sans Terre",
+          "en": "King John"
+        },
+        {
+          "fr": "Henri II",
+          "en": "Henry II"
+        },
+        {
+          "fr": "Édouard Ier",
+          "en": "Edward I"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Jean était le frère cadet de Richard Cœur de Lion.",
+        "en": "John was the younger brother of Richard the Lionheart."
+      }
+    },
+    "tags": [
+      "moyen âge",
+      "angleterre",
+      "droit"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Magna Carta",
+          "publisher": "The British Library",
+          "url": "https://www.bl.uk/magna-carta"
+        },
+        {
+          "title": "Magna Carta",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/topic/Magna-Carta"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

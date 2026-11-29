@@ -573,5 +573,74 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "geo-009",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le détroit de Malacca",
+      "en": "The Strait of Malacca"
+    },
+    "body": {
+      "fr": "Long de près de 900 km entre la péninsule malaise et l'île indonésienne de Sumatra, le détroit de Malacca relie l'océan Indien à la mer de Chine méridionale. Singapour en contrôle le débouché sud. C'est l'une des routes maritimes les plus fréquentées du monde, par où passent une grande partie des importations énergétiques de la Chine, du Japon et de la Corée du Sud : on parle du « dilemme de Malacca » chinois.",
+      "en": "Nearly 900 km long between the Malay Peninsula and the Indonesian island of Sumatra, the Strait of Malacca links the Indian Ocean to the South China Sea. Singapore commands its southern exit. It is one of the busiest sea lanes in the world, carrying a large share of the energy imports of China, Japan and South Korea: hence China's “Malacca dilemma”."
+    },
+    "takeaway": {
+      "fr": "Un goulet d'étranglement vital pour les économies d'Asie orientale.",
+      "en": "A vital chokepoint for East Asia's economies."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quelle cité-État commande le débouché sud du détroit ?",
+        "en": "Which city-state commands the strait's southern exit?"
+      },
+      "options": [
+        {
+          "fr": "Hong Kong",
+          "en": "Hong Kong"
+        },
+        {
+          "fr": "Singapour",
+          "en": "Singapore"
+        },
+        {
+          "fr": "Macao",
+          "en": "Macau"
+        },
+        {
+          "fr": "Brunei",
+          "en": "Brunei"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Singapour est l'un des plus grands ports du monde.",
+        "en": "Singapore is one of the world's largest ports."
+      }
+    },
+    "tags": [
+      "asie",
+      "détroits",
+      "commerce"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "World Oil Transit Chokepoints",
+          "publisher": "U.S. Energy Information Administration",
+          "url": "https://www.eia.gov"
+        },
+        {
+          "title": "Strait of Malacca",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Strait-of-Malacca"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2025-01-01"
   }
 ]

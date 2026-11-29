@@ -608,5 +608,73 @@
         }
       }
     ]
+  },
+  {
+    "id": "pol-009",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le Conseil de l'Europe et la CEDH",
+      "en": "The Council of Europe and the ECHR"
+    },
+    "body": {
+      "fr": "Fondé en 1949, le Conseil de l'Europe, distinct de l'Union européenne, siège à Strasbourg. Ses États membres ont adopté en 1950, à Rome, la Convention européenne des droits de l'homme. Toute personne peut saisir la Cour européenne des droits de l'homme après avoir épuisé les recours nationaux. La Russie en a été exclue en 2022.",
+      "en": "Founded in 1949, the Council of Europe, distinct from the European Union, sits in Strasbourg. Its member states adopted the European Convention on Human Rights in Rome in 1950. Anyone can bring a case before the European Court of Human Rights after exhausting national remedies. Russia was expelled in 2022."
+    },
+    "takeaway": {
+      "fr": "Le Conseil de l'Europe n'est pas une institution de l'UE.",
+      "en": "The Council of Europe is not an EU institution."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Où siège la Cour européenne des droits de l'homme ?",
+        "en": "Where does the European Court of Human Rights sit?"
+      },
+      "options": [
+        {
+          "fr": "Bruxelles",
+          "en": "Brussels"
+        },
+        {
+          "fr": "Luxembourg",
+          "en": "Luxembourg"
+        },
+        {
+          "fr": "Strasbourg",
+          "en": "Strasbourg"
+        },
+        {
+          "fr": "La Haye",
+          "en": "The Hague"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Luxembourg accueille la Cour de justice de l'Union européenne, une autre juridiction.",
+        "en": "Luxembourg hosts the Court of Justice of the European Union, a different court."
+      }
+    },
+    "tags": [
+      "europe",
+      "droits de l'homme",
+      "institutions"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Conseil de l'Europe",
+          "publisher": "Conseil de l'Europe",
+          "url": "https://www.coe.int"
+        },
+        {
+          "title": "Cour européenne des droits de l'homme",
+          "publisher": "CEDH",
+          "url": "https://www.echr.coe.int"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

@@ -714,5 +714,180 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-009",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Vermeer, La Jeune Fille à la perle",
+      "en": "Vermeer, Girl with a Pearl Earring"
+    },
+    "body": {
+      "fr": "Peinte vers 1665 par Johannes Vermeer à Delft, La Jeune Fille à la perle n'est pas un portrait mais une « tronie », une étude de visage et d'expression. Sur un fond sombre presque noir, la lumière accroche le turban bleu, le regard tourné vers nous et la grande perle. Le tableau est conservé au Mauritshuis, à La Haye.",
+      "en": "Painted around 1665 by Johannes Vermeer in Delft, Girl with a Pearl Earring is not a portrait but a “tronie”, a study of a face and an expression. Against a dark, almost black background, light catches the blue turban, the gaze turned towards us and the large pearl. The painting hangs in the Mauritshuis in The Hague."
+    },
+    "takeaway": {
+      "fr": "Une « tronie » : un visage imaginaire, non un portrait commandé.",
+      "en": "A “tronie”: an imagined face, not a commissioned portrait."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Dans quel musée voir La Jeune Fille à la perle ?",
+        "en": "Where can you see Girl with a Pearl Earring?"
+      },
+      "options": [
+        {
+          "fr": "Rijksmuseum, Amsterdam",
+          "en": "Rijksmuseum, Amsterdam"
+        },
+        {
+          "fr": "Mauritshuis, La Haye",
+          "en": "Mauritshuis, The Hague"
+        },
+        {
+          "fr": "Musée du Louvre",
+          "en": "Musée du Louvre"
+        },
+        {
+          "fr": "National Gallery, Londres",
+          "en": "National Gallery, London"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Le Rijksmuseum possède d'autres Vermeer, dont La Laitière.",
+        "en": "The Rijksmuseum holds other Vermeers, including The Milkmaid."
+      }
+    },
+    "tags": [
+      "baroque",
+      "pays-bas",
+      "peinture"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Girl with a Pearl Earring",
+          "publisher": "Mauritshuis",
+          "url": "https://www.mauritshuis.nl"
+        },
+        {
+          "title": "Johannes Vermeer",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Johannes-Vermeer"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/086f1a92-1a07-1805-3321-d238009fcda0/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Dutch; Delft, The Terrace, c. 1660 — Art Institute of Chicago (Robert A. Waller Memorial Fund)",
+      "sourcePage": "https://www.artic.edu/artworks/62460",
+      "altText": {
+        "fr": "La Terrasse, Delft, vers 1660 : la ville et l'époque de Vermeer",
+        "en": "The Terrace, Delft, c. 1660: Vermeer's city and time"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/56909e17-e34d-9c18-d0b9-2a08ceff911c/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Dutch, Portrait of a Woman, c. 1655 — Art Institute of Chicago (Max and Leola Epstein Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/110559",
+        "altText": {
+          "fr": "Portrait de femme, Pays-Bas, vers 1655",
+          "en": "Portrait of a Woman, Netherlands, c. 1655"
+        }
+      }
+    ]
+  },
+  {
+    "id": "art-010",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Le Bernin, L'Extase de sainte Thérèse",
+      "en": "Bernini, The Ecstasy of Saint Teresa"
+    },
+    "body": {
+      "fr": "Dans la chapelle Cornaro de Santa Maria della Vittoria, à Rome, Gian Lorenzo Bernini sculpte entre 1647 et 1652 la vision mystique de Thérèse d'Avila. Le marbre semble fondre en étoffes et en nuées, éclairé par une fenêtre cachée et des rayons de bronze doré. Sur les côtés, les membres de la famille Cornaro regardent la scène comme depuis des loges de théâtre : c'est l'art total du baroque.",
+      "en": "In the Cornaro Chapel of Santa Maria della Vittoria in Rome, Gian Lorenzo Bernini carved between 1647 and 1652 the mystical vision of Teresa of Ávila. The marble seems to melt into drapery and clouds, lit by a hidden window and gilded bronze rays. On either side, members of the Cornaro family watch the scene as if from theatre boxes: this is the total art of the Baroque."
+    },
+    "takeaway": {
+      "fr": "Sculpture, architecture et lumière réunies en un seul spectacle.",
+      "en": "Sculpture, architecture and light united in a single spectacle."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Dans quelle ville se trouve L'Extase de sainte Thérèse ?",
+        "en": "In which city is The Ecstasy of Saint Teresa?"
+      },
+      "options": [
+        {
+          "fr": "Florence",
+          "en": "Florence"
+        },
+        {
+          "fr": "Rome",
+          "en": "Rome"
+        },
+        {
+          "fr": "Venise",
+          "en": "Venice"
+        },
+        {
+          "fr": "Madrid",
+          "en": "Madrid"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Dans l'église Santa Maria della Vittoria.",
+        "en": "In the church of Santa Maria della Vittoria."
+      }
+    },
+    "tags": [
+      "baroque",
+      "sculpture",
+      "rome"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Gian Lorenzo Bernini",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Gian-Lorenzo-Bernini"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/ebb340d1-3efa-c013-9882-af53d9280d6e/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Gian Lorenzo Bernini, Putti Carrying the Cross (recto); Studies of a Hand (verso), 1672/75 — Art Institute of Chicago (Margaret Day Blake Endowment and Harold Joachim Memorial Endowment Fund)",
+      "sourcePage": "https://www.artic.edu/artworks/122042",
+      "altText": {
+        "fr": "Gian Lorenzo Bernini, Putti portant la Croix (1672–1675), dessin",
+        "en": "Gian Lorenzo Bernini, Putti Carrying the Cross (1672–75), drawing"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/4ab6e84e-cf32-4838-8f01-725095f62bcb/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Recto after Gian Lorenzo Bernini (Italian, 1598-1680), Study after Bernini's Angel sculpture at Ponte Sant'Angelo (recto); Copy of Africa Group (verso), n.d. — Art Institute of Chicago (The Leonora Hall Gurley Memorial Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/112736",
+        "altText": {
+          "fr": "Étude d'après l'Ange du Bernin, pont Saint-Ange, Rome",
+          "en": "Study after Bernini's Angel, Ponte Sant'Angelo, Rome"
+        }
+      }
+    ]
   }
 ]

@@ -983,5 +983,100 @@
       "year": "1647",
       "originalTitle": "Oráculo manual y arte de prudencia"
     }
+  },
+  {
+    "id": "bk-013",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Saint-Simon, Mémoires",
+      "en": "Saint-Simon, Memoirs"
+    },
+    "body": {
+      "fr": "Duc et pair, Louis de Rouvroy, duc de Saint-Simon, a vécu à la cour de Louis XIV puis sous la Régence. Retiré, il rédige à partir de 1739 d'immenses Mémoires, publiés intégralement seulement au XIXe siècle. Portraits féroces, querelles de préséance, intrigues de Versailles : c'est le tableau le plus vivant, et le plus partial, de la haute société du Grand Siècle.",
+      "en": "A duke and peer, Louis de Rouvroy, Duke of Saint-Simon, lived at the court of Louis XIV and then under the Regency. In retirement he began writing, from 1739, vast Memoirs, published in full only in the 19th century. Ferocious portraits, quarrels over precedence, Versailles intrigue: it is the most vivid, and the most partisan, picture of high society in the Grand Siècle."
+    },
+    "takeaway": {
+      "fr": "Versailles vu de l'intérieur, par un témoin aussi brillant que partial.",
+      "en": "Versailles seen from within, by a witness as brilliant as he is partisan."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Sous quel roi Saint-Simon a-t-il vécu à la cour ?",
+        "en": "Under which king did Saint-Simon live at court?"
+      },
+      "options": [
+        {
+          "fr": "Henri IV",
+          "en": "Henry IV"
+        },
+        {
+          "fr": "Louis XIII",
+          "en": "Louis XIII"
+        },
+        {
+          "fr": "Louis XIV",
+          "en": "Louis XIV"
+        },
+        {
+          "fr": "Louis XVI",
+          "en": "Louis XVI"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Ses Mémoires couvrent la fin du règne de Louis XIV et la Régence.",
+        "en": "His Memoirs cover the end of Louis XIV's reign and the Regency."
+      }
+    },
+    "tags": [
+      "haute société",
+      "versailles",
+      "xviiie"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        },
+        {
+          "title": "Louis de Rouvroy, duke de Saint-Simon",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Louis-de-Rouvroy-duc-de-Saint-Simon"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Louis de Rouvroy, duc de Saint-Simon",
+      "year": "rédigés à partir de 1739",
+      "originalTitle": "Mémoires"
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/f128dcac-ab8d-0fb7-89a3-d54a560b1723/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Robert Nanteuil, Louis XIV, 1663 — Art Institute of Chicago (Gift of Mr. J. J. Glessner and the Avery Fund)",
+      "sourcePage": "https://www.artic.edu/artworks/10876",
+      "altText": {
+        "fr": "Robert Nanteuil, Louis XIV (1663)",
+        "en": "Robert Nanteuil, Louis XIV (1663)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/996ec22d-9a86-dc32-b495-8fece030368e/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Jean-Eugène-Auguste Atget, Versailles, Grand Trianon, 1905 — Art Institute of Chicago (Gift of Mrs. Everett Kovler)",
+        "sourcePage": "https://www.artic.edu/artworks/124050",
+        "altText": {
+          "fr": "Eugène Atget, Versailles, le Grand Trianon (1905), photographie",
+          "en": "Eugène Atget, Versailles, Grand Trianon (1905), photograph"
+        }
+      }
+    ]
   }
 ]
