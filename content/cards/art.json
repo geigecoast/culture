@@ -610,7 +610,7 @@
         }
       },
       {
-        "url": "https://www.artic.edu/iiif/2/d2529576-bbf0-c631-6f8c-659e825c552d/full/843,/0/default.jpg",
+        "url": "https://www.artic.edu/iiif/2/982b219e-8c76-6870-23a1-292dcbb4347a/full/843,/0/default.jpg",
         "license": "Domaine public — CC0 (Art Institute of Chicago)",
         "credit": "Albrecht Dürer, Young Bull, c. 1496, erroneously inscribed in another hand 1508 — Art Institute of Chicago (Clarence Buckingham Collection)",
         "sourcePage": "https://www.artic.edu/artworks/23506",
@@ -886,6 +886,96 @@
         "altText": {
           "fr": "Étude d'après l'Ange du Bernin, pont Saint-Ange, Rome",
           "en": "Study after Bernini's Angel, Ponte Sant'Angelo, Rome"
+        }
+      }
+    ]
+  },
+  {
+    "id": "art-011",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Poussin et le classicisme",
+      "en": "Poussin and Classicism"
+    },
+    "body": {
+      "fr": "Né en 1594 aux Andelys, en Normandie, Nicolas Poussin s'installe à Rome en 1624 et y passe presque toute sa carrière ; appelé à Paris par Louis XIII et Richelieu en 1640, il regagne Rome dès 1642 et y meurt en 1665. Sujets antiques, bibliques ou mythologiques, compositions méditées, dessin rigoureux : sa peinture s'adresse à la raison autant qu'aux yeux. L'Académie royale de peinture fera de lui le modèle du classicisme français, et Les Bergers d'Arcadie, au Louvre, en demeurent l'emblème.",
+      "en": "Born in 1594 at Les Andelys in Normandy, Nicolas Poussin settled in Rome in 1624 and spent almost his whole career there; summoned to Paris by Louis XIII and Richelieu in 1640, he returned to Rome as early as 1642 and died there in 1665. Ancient, biblical or mythological subjects, carefully pondered compositions, rigorous drawing: his painting speaks to reason as much as to the eye. The Royal Academy of Painting made him the model of French Classicism, and The Arcadian Shepherds, in the Louvre, remains its emblem."
+    },
+    "takeaway": {
+      "fr": "Le plus français des peintres a vécu à Rome.",
+      "en": "The most French of painters lived in Rome."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Dans quelle ville Poussin a-t-il passé l'essentiel de sa carrière ?",
+        "en": "In which city did Poussin spend most of his career?"
+      },
+      "options": [
+        {
+          "fr": "Paris",
+          "en": "Paris"
+        },
+        {
+          "fr": "Rome",
+          "en": "Rome"
+        },
+        {
+          "fr": "Venise",
+          "en": "Venice"
+        },
+        {
+          "fr": "Anvers",
+          "en": "Antwerp"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Son séjour parisien, de 1640 à 1642, fut bref.",
+        "en": "His stay in Paris, from 1640 to 1642, was brief."
+      }
+    },
+    "tags": [
+      "grand siècle",
+      "peinture",
+      "classicisme"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Nicolas Poussin",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Nicolas-Poussin"
+        },
+        {
+          "title": "Les Bergers d'Arcadie",
+          "publisher": "Musée du Louvre",
+          "url": "https://www.louvre.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/aa870b0d-5a1b-660a-6dc6-56c12109cf6e/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Nicolas Poussin (French, 1594–1665), Landscape with Saint John on Patmos, 1640 — Art Institute of Chicago (A. A. Munger Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/5848",
+      "altText": {
+        "fr": "Nicolas Poussin, Paysage avec saint Jean à Patmos (1640)",
+        "en": "Nicolas Poussin, Landscape with Saint John on Patmos (1640)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/396d2808-93ec-c045-003c-c9c148e0daa3/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Nicolas Poussin, Birth of Alexander, 1640s — Art Institute of Chicago (The Leonora Hall Gurley Memorial Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/81892",
+        "altText": {
+          "fr": "Nicolas Poussin, La Naissance d'Alexandre (années 1640), dessin",
+          "en": "Nicolas Poussin, Birth of Alexander (1640s), drawing"
         }
       }
     ]

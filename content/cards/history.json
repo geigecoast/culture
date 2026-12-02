@@ -923,5 +923,79 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "his-011",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "La chute de Constantinople (1453)",
+      "en": "The Fall of Constantinople (1453)"
+    },
+    "body": {
+      "fr": "Le 29 mai 1453, après un siège de près de deux mois, le sultan ottoman Mehmed II s'empare de Constantinople. Le dernier empereur byzantin, Constantin XI Paléologue, meurt dans les combats : l'Empire romain d'Orient, héritier de Rome depuis plus de mille ans, disparaît. La ville devient la capitale ottomane, et Sainte-Sophie est transformée en mosquée ; la date sert souvent de borne entre le Moyen Âge et les Temps modernes.",
+      "en": "On 29 May 1453, after a siege of nearly two months, the Ottoman sultan Mehmed II took Constantinople. The last Byzantine emperor, Constantine XI Palaiologos, died in the fighting: the Eastern Roman Empire, heir to Rome for over a thousand years, came to an end. The city became the Ottoman capital, and Hagia Sophia was turned into a mosque; the date is often used as the boundary between the Middle Ages and the early modern era."
+    },
+    "takeaway": {
+      "fr": "La fin de Byzance, et pour beaucoup la fin du Moyen Âge.",
+      "en": "The end of Byzantium, and for many the end of the Middle Ages."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel sultan s'empare de Constantinople en 1453 ?",
+        "en": "Which sultan took Constantinople in 1453?"
+      },
+      "options": [
+        {
+          "fr": "Soliman le Magnifique",
+          "en": "Suleiman the Magnificent"
+        },
+        {
+          "fr": "Mehmed II",
+          "en": "Mehmed II"
+        },
+        {
+          "fr": "Sélim Ier",
+          "en": "Selim I"
+        },
+        {
+          "fr": "Osman Ier",
+          "en": "Osman I"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Mehmed II y gagna le surnom de « Conquérant ».",
+        "en": "Mehmed II earned the name “the Conqueror”."
+      }
+    },
+    "tags": [
+      "moyen âge",
+      "byzance",
+      "empire ottoman"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Fall of Constantinople",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Fall-of-Constantinople-1453"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/f886dea8-100f-16b0-ef00-d1ef546c7990/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Byzantine; minted in Constantinople (now Istanbul), Solidus (Coin) of Emperor Theodosius I, 383 (25 August)-388 (28 August) — Art Institute of Chicago (Gift of Martin A. Ryerson)",
+      "sourcePage": "https://www.artic.edu/artworks/5723",
+      "altText": {
+        "fr": "Solidus de l'empereur Théodose Ier, frappé à Constantinople (383–388)",
+        "en": "Solidus of Emperor Theodosius I, minted in Constantinople (383–388)"
+      }
+    },
+    "gallery": []
   }
 ]

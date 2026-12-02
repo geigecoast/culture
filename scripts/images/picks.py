@@ -79,6 +79,12 @@ CARDS = {
              ("aic", 117277, "Empereur Charlemagne ou Henri II, sculpture, Bavière (vers 1500)", "Emperor Charlemagne or Henry II, sculpture, Bavaria (c. 1500)")],
  "bk-013": [("aic", 10876, "Robert Nanteuil, Louis XIV (1663)", "Robert Nanteuil, Louis XIV (1663)"),
             ("aic", 124050, "Eugène Atget, Versailles, le Grand Trianon (1905), photographie", "Eugène Atget, Versailles, Grand Trianon (1905), photograph")],
+ "art-011": [("aic", 5848, "Nicolas Poussin, Paysage avec saint Jean à Patmos (1640)", "Nicolas Poussin, Landscape with Saint John on Patmos (1640)"),
+             ("aic", 81892, "Nicolas Poussin, La Naissance d'Alexandre (années 1640), dessin", "Nicolas Poussin, Birth of Alexander (1640s), drawing")],
+ "pol-010": [("aic", 16584, "Claude Monet, Le Parlement, Londres (1900–1901)", "Claude Monet, Houses of Parliament, London (1900–01)"),
+             ("aic", 192879, "Camille Pissarro, Le Parlement, Londres (vers 1897), lithographie", "Camille Pissarro, The Houses of Parliament, London (c. 1897), lithograph")],
+ "his-011": [("aic", 5723, "Solidus de l'empereur Théodose Ier, frappé à Constantinople (383–388)", "Solidus of Emperor Theodosius I, minted in Constantinople (383–388)")],
+ "mus-011": [("aic", 10876, "Robert Nanteuil, Louis XIV (1663), le roi que servit Lully", "Robert Nanteuil, Louis XIV (1663), the king Lully served")],
 }
 
 # Events: illustrations only (never presented as the production itself).

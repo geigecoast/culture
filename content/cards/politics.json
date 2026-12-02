@@ -676,5 +676,95 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-010",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le modèle de Westminster",
+      "en": "The Westminster model"
+    },
+    "body": {
+      "fr": "Né au Royaume-Uni, le régime parlementaire de Westminster repose sur un principe simple : le gouvernement est issu de la majorité de la Chambre des communes et responsable devant elle, tandis que le souverain règne sans gouverner. Le Premier ministre, chef du parti majoritaire, dispose ainsi de leviers puissants, sans constitution écrite codifiée en un texte unique. Ses partisans louent la stabilité et la clarté des responsabilités, que le Canada, l'Australie ou l'Inde ont reprises ; ses critiques y voient, selon le mot de Lord Hailsham, une « dictature élective ».",
+      "en": "Born in the United Kingdom, the Westminster parliamentary system rests on a simple principle: the government is drawn from the majority in the House of Commons and answerable to it, while the sovereign reigns but does not govern. The Prime Minister, as leader of the majority party, thus holds powerful levers, with no constitution codified in a single document. Its supporters praise its stability and clear lines of accountability, adopted by Canada, Australia and India; its critics see in it, in Lord Hailsham's phrase, an “elective dictatorship”."
+    },
+    "takeaway": {
+      "fr": "Le pouvoir procède d'une majorité aux Communes.",
+      "en": "Power flows from a majority in the Commons."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Devant quelle chambre le gouvernement britannique est-il responsable ?",
+        "en": "To which chamber is the British government answerable?"
+      },
+      "options": [
+        {
+          "fr": "La Chambre des lords",
+          "en": "The House of Lords"
+        },
+        {
+          "fr": "La Chambre des communes",
+          "en": "The House of Commons"
+        },
+        {
+          "fr": "La Cour suprême",
+          "en": "The Supreme Court"
+        },
+        {
+          "fr": "Le Conseil privé",
+          "en": "The Privy Council"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Les Lords, non élus, peuvent retarder la plupart des lois, non les bloquer durablement.",
+        "en": "The unelected Lords can delay most bills but not block them for good."
+      }
+    },
+    "tags": [
+      "royaume-uni",
+      "institutions",
+      "débat"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "How Parliament works",
+          "publisher": "UK Parliament",
+          "url": "https://www.parliament.uk"
+        },
+        {
+          "title": "Parliament",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/topic/Parliament-British-government"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/03930df3-1e6c-eeca-8660-c0b22ca477ff/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Claude Monet (French, 1840–1926), Houses of Parliament, London, 1900–1 — Art Institute of Chicago (Mr. and Mrs. Martin A. Ryerson Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/16584",
+      "altText": {
+        "fr": "Claude Monet, Le Parlement, Londres (1900–1901)",
+        "en": "Claude Monet, Houses of Parliament, London (1900–01)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/246c69ff-5e57-ae0c-b5cd-faee4d5c975d/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Camille Pissarro, The Houses of Parliament, London, c. 1897 — Art Institute of Chicago (Gift of Celia and David Hilliard)",
+        "sourcePage": "https://www.artic.edu/artworks/192879",
+        "altText": {
+          "fr": "Camille Pissarro, Le Parlement, Londres (vers 1897), lithographie",
+          "en": "Camille Pissarro, The Houses of Parliament, London (c. 1897), lithograph"
+        }
+      }
+    ]
   }
 ]

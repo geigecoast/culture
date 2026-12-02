@@ -828,5 +828,84 @@
         }
       }
     ]
+  },
+  {
+    "id": "mus-011",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Lully, la musique du Roi-Soleil",
+      "en": "Lully, the Sun King's composer"
+    },
+    "body": {
+      "fr": "Né à Florence en 1632, Jean-Baptiste Lully arrive en France adolescent et devient en 1661 surintendant de la musique de la chambre de Louis XIV. Après les comédies-ballets écrites avec Molière, dont Le Bourgeois gentilhomme (1670), il obtient le privilège de l'Académie royale de musique et invente avec le librettiste Quinault la tragédie en musique, l'opéra à la française. Il meurt en 1687 de la gangrène, après s'être frappé le pied avec le bâton qui lui servait à battre la mesure.",
+      "en": "Born in Florence in 1632, Jean-Baptiste Lully came to France as a youth and in 1661 became superintendent of the music of Louis XIV's chamber. After the comédies-ballets written with Molière, including The Bourgeois Gentleman (1670), he secured the privilege of the Royal Academy of Music and, with the librettist Quinault, invented the tragédie en musique, opera in the French manner. He died in 1687 of gangrene, after striking his foot with the staff he used to beat time."
+    },
+    "takeaway": {
+      "fr": "Un Florentin a donné à la France son opéra.",
+      "en": "A Florentine gave France its own opera."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel genre Lully crée-t-il avec Quinault ?",
+        "en": "Which genre did Lully create with Quinault?"
+      },
+      "options": [
+        {
+          "fr": "L'opéra bouffe",
+          "en": "Opera buffa"
+        },
+        {
+          "fr": "La tragédie en musique",
+          "en": "The tragédie en musique"
+        },
+        {
+          "fr": "L'opéra-comique",
+          "en": "Opéra-comique"
+        },
+        {
+          "fr": "L'oratorio",
+          "en": "The oratorio"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Cadmus et Hermione (1673) en est le premier exemple.",
+        "en": "Cadmus et Hermione (1673) is the first example."
+      }
+    },
+    "tags": [
+      "grand siècle",
+      "opéra",
+      "versailles"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Jean-Baptiste Lully",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Jean-Baptiste-Lully"
+        },
+        {
+          "title": "Centre de musique baroque de Versailles",
+          "publisher": "CMBV",
+          "url": "https://cmbv.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/f128dcac-ab8d-0fb7-89a3-d54a560b1723/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Robert Nanteuil, Louis XIV, 1663 — Art Institute of Chicago (Gift of Mr. J. J. Glessner and the Avery Fund)",
+      "sourcePage": "https://www.artic.edu/artworks/10876",
+      "altText": {
+        "fr": "Robert Nanteuil, Louis XIV (1663), le roi que servit Lully",
+        "en": "Robert Nanteuil, Louis XIV (1663), the king Lully served"
+      }
+    },
+    "gallery": []
   }
 ]

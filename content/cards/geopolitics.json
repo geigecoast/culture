@@ -642,5 +642,74 @@
       "reviewer": null
     },
     "factsAsOf": "2025-01-01"
+  },
+  {
+    "id": "geo-010",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le canal de Panama",
+      "en": "The Panama Canal"
+    },
+    "body": {
+      "fr": "Long d'environ 80 km, le canal de Panama relie l'Atlantique, par la mer des Caraïbes, au Pacifique. Après l'échec de la compagnie française de Ferdinand de Lesseps dans les années 1880, les États-Unis l'achèvent et l'ouvrent en 1914 ; les traités Torrijos-Carter de 1977 en transfèrent le contrôle au Panama le 31 décembre 1999. Ses écluses hissent les navires jusqu'au lac Gatún, un réservoir d'eau douce : les sécheresses peuvent donc y restreindre le trafic, ce qui rappelle la fragilité de ce raccourci du commerce mondial.",
+      "en": "Some 80 km long, the Panama Canal links the Atlantic, through the Caribbean Sea, to the Pacific. After the failure of Ferdinand de Lesseps's French company in the 1880s, the United States completed it and opened it in 1914; the Torrijos–Carter Treaties of 1977 transferred control to Panama on 31 December 1999. Its locks lift ships up to Gatún Lake, a freshwater reservoir: droughts can therefore restrict traffic, a reminder of how fragile this shortcut of world trade is."
+    },
+    "takeaway": {
+      "fr": "Un raccourci entre deux océans, rendu au Panama en 1999.",
+      "en": "A shortcut between two oceans, handed to Panama in 1999."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui a dirigé la tentative française de percement dans les années 1880 ?",
+        "en": "Who led the French attempt to dig the canal in the 1880s?"
+      },
+      "options": [
+        {
+          "fr": "Jules Ferry",
+          "en": "Jules Ferry"
+        },
+        {
+          "fr": "Ferdinand de Lesseps",
+          "en": "Ferdinand de Lesseps"
+        },
+        {
+          "fr": "Le baron Haussmann",
+          "en": "Baron Haussmann"
+        },
+        {
+          "fr": "Napoléon III",
+          "en": "Napoleon III"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Lesseps avait auparavant mené à bien le canal de Suez, ouvert en 1869.",
+        "en": "Lesseps had earlier completed the Suez Canal, opened in 1869."
+      }
+    },
+    "tags": [
+      "amériques",
+      "commerce",
+      "détroits"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Panama Canal Authority",
+          "publisher": "Autoridad del Canal de Panamá",
+          "url": "https://pancanal.com"
+        },
+        {
+          "title": "Panama Canal",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/topic/Panama-Canal"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-02"
   }
 ]
