@@ -907,5 +907,95 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "mus-012",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Haendel, Le Messie",
+      "en": "Handel, Messiah"
+    },
+    "body": {
+      "fr": "Né à Halle en 1685 et installé à Londres, Georg Friedrich Haendel compose Le Messie en 1741, en un peu plus de trois semaines, sur un livret tiré de la Bible par Charles Jennens. L'oratorio est créé à Dublin le 13 avril 1742, au profit d'œuvres de charité. Son chœur « Alléluia » est devenu si célèbre que, selon une tradition à l'origine incertaine, le public se lève pour l'écouter.",
+      "en": "Born in Halle in 1685 and settled in London, George Frideric Handel composed Messiah in 1741, in just over three weeks, to a libretto drawn from the Bible by Charles Jennens. The oratorio was first performed in Dublin on 13 April 1742, in aid of charities. Its “Hallelujah” chorus became so famous that, by a tradition of uncertain origin, audiences stand to hear it."
+    },
+    "takeaway": {
+      "fr": "Un oratorio écrit en trois semaines, chanté depuis près de trois siècles.",
+      "en": "An oratorio written in three weeks, sung for nearly three centuries."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Dans quelle ville Le Messie fut-il créé ?",
+        "en": "In which city was Messiah first performed?"
+      },
+      "options": [
+        {
+          "fr": "Londres",
+          "en": "London"
+        },
+        {
+          "fr": "Dublin",
+          "en": "Dublin"
+        },
+        {
+          "fr": "Hambourg",
+          "en": "Hamburg"
+        },
+        {
+          "fr": "Halle",
+          "en": "Halle"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Haendel vivait à Londres, mais la création eut lieu à Dublin.",
+        "en": "Handel lived in London, but the premiere took place in Dublin."
+      }
+    },
+    "tags": [
+      "baroque",
+      "oratorio",
+      "londres"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "George Frideric Handel",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/George-Frideric-Handel"
+        },
+        {
+          "title": "Handel & Hendrix in London",
+          "publisher": "Handel House Trust",
+          "url": "https://handelhendrix.org"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/bec72e2c-cb71-0411-510c-e89567ec85ab/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "William Prewitt (English, active 1733–c. 1750), Portrait of Georg Friedrich Handel, c. 1735/50 — Art Institute of Chicago (Colonel Alexander F. and Jeannie C. Stevenson Memorial Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/20845",
+      "altText": {
+        "fr": "William Prewitt, Portrait de Georg Friedrich Haendel (vers 1735–1750), émail",
+        "en": "William Prewitt, Portrait of George Frideric Handel (c. 1735–50), enamel"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/9e8a9b83-627e-0a12-8cb4-7b327ca276db/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Unknown Artist, Monument to Handel, n.d. — Art Institute of Chicago (The Leonora Hall Gurley Memorial Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/85466",
+        "altText": {
+          "fr": "Artiste britannique anonyme, Monument à Haendel (XVIIIe siècle), dessin",
+          "en": "Unknown British artist, Monument to Handel (18th century), drawing"
+        }
+      }
+    ]
   }
 ]

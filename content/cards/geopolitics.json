@@ -711,5 +711,85 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-02"
+  },
+  {
+    "id": "geo-011",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Les détroits turcs et la convention de Montreux",
+      "en": "The Turkish Straits and the Montreux Convention"
+    },
+    "body": {
+      "fr": "Le Bosphore et les Dardanelles, reliés par la mer de Marmara, sont le seul passage entre la mer Noire et la Méditerranée, et tous deux sont sous souveraineté turque. Signée en 1936, la convention de Montreux y garantit en temps de paix la libre circulation des navires marchands, mais limite le passage des navires de guerre des États non riverains de la mer Noire. En 2022, après l'invasion de l'Ukraine par la Russie, la Turquie l'a appliquée pour fermer les détroits aux navires de guerre des belligérants, sauf à ceux qui regagnent leur port d'attache.",
+      "en": "The Bosporus and the Dardanelles, linked by the Sea of Marmara, are the only passage between the Black Sea and the Mediterranean, and both lie under Turkish sovereignty. Signed in 1936, the Montreux Convention guarantees merchant ships free passage in peacetime, but restricts the passage of warships belonging to states that do not border the Black Sea. In 2022, after Russia's invasion of Ukraine, Turkey applied it to close the straits to the belligerents' warships, except those returning to their home ports."
+    },
+    "takeaway": {
+      "fr": "Ankara tient la clé de la mer Noire.",
+      "en": "Ankara holds the key to the Black Sea."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quelle mer les détroits turcs relient-ils à la Méditerranée ?",
+        "en": "Which sea do the Turkish Straits link to the Mediterranean?"
+      },
+      "options": [
+        {
+          "fr": "La mer Caspienne",
+          "en": "The Caspian Sea"
+        },
+        {
+          "fr": "La mer Noire",
+          "en": "The Black Sea"
+        },
+        {
+          "fr": "La mer Rouge",
+          "en": "The Red Sea"
+        },
+        {
+          "fr": "La mer Adriatique",
+          "en": "The Adriatic Sea"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "La Caspienne est une mer fermée, sans accès à l'océan.",
+        "en": "The Caspian is landlocked, with no outlet to the ocean."
+      }
+    },
+    "tags": [
+      "détroits",
+      "mer noire",
+      "turquie"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Bosporus",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Bosporus"
+        },
+        {
+          "title": "Dardanelles",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Dardanelles"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-03",
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/1a58d93a-9978-e018-04f0-380bf21dc8a1/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Frank M. Good, Contantinople - Fountain of Sweet Waters on the Asiatic Shore of the Bosphorus, stereo, No. 237 from \"Good's Eastern Series\", 1860/90 — Art Institute of Chicago (Gift of Harold Allen)",
+      "sourcePage": "https://www.artic.edu/artworks/198741",
+      "altText": {
+        "fr": "Frank M. Good, Constantinople, fontaine des Eaux-Douces sur la rive asiatique du Bosphore (1860–1890), photographie",
+        "en": "Frank M. Good, Constantinople, Fountain of Sweet Waters on the Asiatic Shore of the Bosporus (1860–90), photograph"
+      }
+    },
+    "gallery": []
   }
 ]

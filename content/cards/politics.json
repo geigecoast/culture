@@ -766,5 +766,84 @@
         }
       }
     ]
+  },
+  {
+    "id": "pol-011",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le Sénat",
+      "en": "The French Senate"
+    },
+    "body": {
+      "fr": "Siégeant au palais du Luxembourg, le Sénat compte 348 sénateurs élus pour six ans au suffrage indirect, par des élus locaux pour l'essentiel ; il se renouvelle par moitié tous les trois ans et représente les collectivités territoriales. Il vote la loi avec l'Assemblée nationale, mais en cas de désaccord persistant le gouvernement peut donner le dernier mot aux députés. Ses défenseurs y voient une chambre de réflexion et la voix des territoires ; ses critiques, une surreprésentation du monde rural. En 1969, le général de Gaulle, qui voulait le réformer, perdit son référendum et démissionna.",
+      "en": "Sitting in the Luxembourg Palace, the Senate has 348 senators elected for six years by indirect suffrage, mostly by local elected officials; half of it is renewed every three years and it represents local government. It passes laws together with the National Assembly, but if disagreement persists the government can give the deputies the last word. Its defenders see it as a chamber of reflection and the voice of the regions; its critics, as over-representing rural France. In 1969 General de Gaulle, who wanted to reform it, lost his referendum and resigned."
+    },
+    "takeaway": {
+      "fr": "La chambre des territoires, et de la seconde lecture.",
+      "en": "The chamber of the regions, and of second thoughts."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui assure l'intérim en cas de vacance de la présidence de la République ?",
+        "en": "Who acts as head of state if the French presidency falls vacant?"
+      },
+      "options": [
+        {
+          "fr": "Le Premier ministre",
+          "en": "The Prime Minister"
+        },
+        {
+          "fr": "Le président de l'Assemblée nationale",
+          "en": "The President of the National Assembly"
+        },
+        {
+          "fr": "Le président du Sénat",
+          "en": "The President of the Senate"
+        },
+        {
+          "fr": "Le président du Conseil constitutionnel",
+          "en": "The President of the Constitutional Council"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "C'est l'article 7 de la Constitution ; Alain Poher l'exerça en 1969 et en 1974.",
+        "en": "So says Article 7 of the Constitution; Alain Poher did so in 1969 and 1974."
+      }
+    },
+    "tags": [
+      "france",
+      "institutions",
+      "débat"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Le rôle du Sénat",
+          "publisher": "Sénat",
+          "url": "https://www.senat.fr"
+        },
+        {
+          "title": "Constitution du 4 octobre 1958",
+          "publisher": "Conseil constitutionnel",
+          "url": "https://www.conseil-constitutionnel.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/a9ff9ce8-65ad-2de2-bdba-47f06b8d8c03/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Donald Shaw MacLaughlan, Luxembourg Gardens, Paris, 1900 — Art Institute of Chicago (Gift of Walter S. Brewster)",
+      "sourcePage": "https://www.artic.edu/artworks/11760",
+      "altText": {
+        "fr": "Donald Shaw MacLaughlan, Le Jardin du Luxembourg, Paris (1900), eau-forte ; le Sénat siège au palais du Luxembourg",
+        "en": "Donald Shaw MacLaughlan, Luxembourg Gardens, Paris (1900), etching; the Senate sits in the Luxembourg Palace"
+      }
+    },
+    "gallery": []
   }
 ]

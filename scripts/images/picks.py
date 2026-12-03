@@ -85,6 +85,14 @@ CARDS = {
              ("aic", 192879, "Camille Pissarro, Le Parlement, Londres (vers 1897), lithographie", "Camille Pissarro, The Houses of Parliament, London (c. 1897), lithograph")],
  "his-011": [("aic", 5723, "Solidus de l'empereur Théodose Ier, frappé à Constantinople (383–388)", "Solidus of Emperor Theodosius I, minted in Constantinople (383–388)")],
  "mus-011": [("aic", 10876, "Robert Nanteuil, Louis XIV (1663), le roi que servit Lully", "Robert Nanteuil, Louis XIV (1663), the king Lully served")],
+ "art-012": [("aic", 181616, "Rembrandt, Autoportrait gravant à une fenêtre (1648), eau-forte", "Rembrandt, Self-Portrait Etching at a Window (1648), etching"),
+             ("aic", 95998, "Rembrandt, Vieillard à la chaîne d'or (1631)", "Rembrandt, Old Man with a Gold Chain (1631)")],
+ "geo-011": [("aic", 198741, "Frank M. Good, Constantinople, fontaine des Eaux-Douces sur la rive asiatique du Bosphore (1860–1890), photographie", "Frank M. Good, Constantinople, Fountain of Sweet Waters on the Asiatic Shore of the Bosporus (1860–90), photograph")],
+ "his-012": [("aic", 53525, "Robert Nanteuil, Le Cardinal Mazarin (vers 1654), gravure", "Robert Nanteuil, Cardinal Mazarin (c. 1654), engraving"),
+             ("aic", 94134, "Attribué à Jean Warin, médaillon d'Anne d'Autriche et de son fils, le futur Louis XIV (1638–1648)", "Attributed to Jean Warin, portrait medallion of Anne of Austria and her son, the future Louis XIV (1638–48)")],
+ "mus-012": [("aic", 20845, "William Prewitt, Portrait de Georg Friedrich Haendel (vers 1735–1750), émail", "William Prewitt, Portrait of George Frideric Handel (c. 1735–50), enamel"),
+             ("aic", 85466, "Artiste britannique anonyme, Monument à Haendel (XVIIIe siècle), dessin", "Unknown British artist, Monument to Handel (18th century), drawing")],
+ "pol-011": [("aic", 11760, "Donald Shaw MacLaughlan, Le Jardin du Luxembourg, Paris (1900), eau-forte ; le Sénat siège au palais du Luxembourg", "Donald Shaw MacLaughlan, Luxembourg Gardens, Paris (1900), etching; the Senate sits in the Luxembourg Palace")],
 }
 
 # Events: illustrations only (never presented as the production itself).

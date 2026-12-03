@@ -979,5 +979,95 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-012",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Rembrandt, La Ronde de nuit",
+      "en": "Rembrandt, The Night Watch"
+    },
+    "body": {
+      "fr": "Achevée en 1642, La Ronde de nuit représente la compagnie de la milice d'Amsterdam du capitaine Frans Banninck Cocq. Là où les portraits de groupe alignaient sagement leurs modèles, Rembrandt saisit la troupe en mouvement, au moment où elle se met en marche, dans un jeu puissant d'ombre et de lumière. Le titre est venu plus tard : le vernis assombri faisait croire à une scène nocturne. Le tableau est l'orgueil du Rijksmuseum d'Amsterdam.",
+      "en": "Completed in 1642, The Night Watch depicts the Amsterdam militia company of Captain Frans Banninck Cocq. Where group portraits used to line up their sitters neatly, Rembrandt catches the company in motion, just as it sets off, in a powerful play of shadow and light. The title came later: darkened varnish made it look like a night scene. The painting is the pride of the Rijksmuseum in Amsterdam."
+    },
+    "takeaway": {
+      "fr": "Un portrait de groupe devenu scène d'action.",
+      "en": "A group portrait turned into a scene of action."
+    },
+    "quiz": {
+      "question": {
+        "fr": "D'où vient le titre de « Ronde de nuit » ?",
+        "en": "Where does the title “The Night Watch” come from?"
+      },
+      "options": [
+        {
+          "fr": "Rembrandt l'a peint de nuit",
+          "en": "Rembrandt painted it at night"
+        },
+        {
+          "fr": "Le vernis assombri faisait croire à une scène nocturne",
+          "en": "Darkened varnish made it look like a night scene"
+        },
+        {
+          "fr": "La milice ne patrouillait que la nuit",
+          "en": "The militia patrolled only at night"
+        },
+        {
+          "fr": "Le commanditaire l'a exigé",
+          "en": "The patron demanded it"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "La scène se déroule en réalité de jour.",
+        "en": "The scene actually takes place in daylight."
+      }
+    },
+    "tags": [
+      "baroque",
+      "pays-bas",
+      "peinture"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "The Night Watch",
+          "publisher": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl"
+        },
+        {
+          "title": "Rembrandt van Rijn",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Rembrandt-van-Rijn"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/a7c1f371-c9e9-7ff3-6e7e-949ae12dc939/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Rembrandt van Rijn, Self-Portrait Etching at a Window, 1648 — Art Institute of Chicago (Amanda S. Johnson and Marion J. Livingston Endowment and Clarence Buckingham Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/181616",
+      "altText": {
+        "fr": "Rembrandt, Autoportrait gravant à une fenêtre (1648), eau-forte",
+        "en": "Rembrandt, Self-Portrait Etching at a Window (1648), etching"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/3eaab3a3-2b47-9fdd-121c-050f6b8d9ccb/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Rembrandt van Rijn (Dutch, 1606–1669), Old Man with a Gold Chain, 1631 — Art Institute of Chicago (Mr. and Mrs. W. W. Kimball Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/95998",
+        "altText": {
+          "fr": "Rembrandt, Vieillard à la chaîne d'or (1631)",
+          "en": "Rembrandt, Old Man with a Gold Chain (1631)"
+        }
+      }
+    ]
   }
 ]

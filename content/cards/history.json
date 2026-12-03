@@ -997,5 +997,95 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "his-012",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "La Fronde (1648–1653)",
+      "en": "The Fronde (1648–1653)"
+    },
+    "body": {
+      "fr": "Pendant la minorité de Louis XIV, sous la régence d'Anne d'Autriche et le ministère du cardinal Mazarin, la France se soulève : d'abord le parlement de Paris, hostile aux nouveaux impôts, puis les grands seigneurs, Condé en tête. Dans la nuit du 5 au 6 janvier 1649, la famille royale doit fuir Paris pour Saint-Germain-en-Laye. Le mot vient de la fronde, ce lance-pierres des gamins de Paris ; le jeune roi n'oubliera jamais l'humiliation, et sa méfiance envers Paris et la noblesse éclaire l'absolutisme et Versailles.",
+      "en": "During Louis XIV's minority, under the regency of Anne of Austria and the ministry of Cardinal Mazarin, France rose up: first the Parlement of Paris, hostile to new taxes, then the great nobles, led by Condé. On the night of 5–6 January 1649 the royal family had to flee Paris for Saint-Germain-en-Laye. The word comes from the fronde, the sling of Parisian street boys; the young king never forgot the humiliation, and his distrust of Paris and the nobility helps explain absolutism and Versailles."
+    },
+    "takeaway": {
+      "fr": "La révolte qui a fait de Louis XIV un roi absolu.",
+      "en": "The revolt that made Louis XIV an absolute king."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel ministre la Fronde visait-elle ?",
+        "en": "Which minister was the Fronde aimed at?"
+      },
+      "options": [
+        {
+          "fr": "Richelieu",
+          "en": "Richelieu"
+        },
+        {
+          "fr": "Mazarin",
+          "en": "Mazarin"
+        },
+        {
+          "fr": "Colbert",
+          "en": "Colbert"
+        },
+        {
+          "fr": "Fouquet",
+          "en": "Fouquet"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Richelieu était mort en 1642, six ans avant la Fronde.",
+        "en": "Richelieu had died in 1642, six years before the Fronde."
+      }
+    },
+    "tags": [
+      "grand siècle",
+      "france",
+      "révolte"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Jules Mazarin",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Jules-Cardinal-Mazarin"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/241d4c8e-7afd-9a70-42b0-de7b04a07a94/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Robert Nanteuil, Cardinal Mazarin, c. 1654 — Art Institute of Chicago (Gift of Mrs. J. Sanford Otis)",
+      "sourcePage": "https://www.artic.edu/artworks/53525",
+      "altText": {
+        "fr": "Robert Nanteuil, Le Cardinal Mazarin (vers 1654), gravure",
+        "en": "Robert Nanteuil, Cardinal Mazarin (c. 1654), engraving"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/6974e66f-24dd-521e-c505-d0f06b3355c7/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Attributed to Jean Warin, II (French, 1607–1672), Portrait Medallion: Anne of Austria and her Son, the future King Louis XIV, 1638/48 — Art Institute of Chicago (Purchased with funds provided by Dr. Maxwell Reed Mowry and Mr. and Mrs. George O. Klotter; and the Russell Tyson Fund)",
+        "sourcePage": "https://www.artic.edu/artworks/94134",
+        "altText": {
+          "fr": "Attribué à Jean Warin, médaillon d'Anne d'Autriche et de son fils, le futur Louis XIV (1638–1648)",
+          "en": "Attributed to Jean Warin, portrait medallion of Anne of Austria and her son, the future Louis XIV (1638–48)"
+        }
+      }
+    ]
   }
 ]
