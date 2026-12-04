@@ -845,5 +845,73 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "pol-012",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le 49.3",
+      "en": "Article 49.3"
+    },
+    "body": {
+      "fr": "L'article 49, alinéa 3, de la Constitution de 1958 permet au Premier ministre d'engager la responsabilité du gouvernement sur un texte devant l'Assemblée nationale : le texte est alors considéré comme adopté sans vote, sauf si une motion de censure est votée par la majorité des députés, ce qui renverse le gouvernement. Depuis la révision constitutionnelle de 2008, son usage est limité aux lois de finances et de financement de la sécurité sociale, plus un autre texte par session. Ses défenseurs y voient un outil de stabilité hérité de l'instabilité de la IVe République ; ses critiques, un moyen de contourner le débat parlementaire.",
+      "en": "Article 49, paragraph 3, of the 1958 Constitution allows the Prime Minister to stake the government's responsibility on a bill before the National Assembly: the bill is then deemed adopted without a vote, unless a motion of censure is passed by a majority of deputies, which brings down the government. Since the 2008 constitutional revision, its use has been limited to budget and social security financing bills, plus one other bill per session. Its defenders see it as a tool of stability, born of the Fourth Republic's instability; its critics, as a way of bypassing parliamentary debate."
+    },
+    "takeaway": {
+      "fr": "Adopter sans vote, au risque d'être renversé.",
+      "en": "Passing a law without a vote, at the risk of being brought down."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Que doivent faire les députés pour rejeter un texte engagé par le 49.3 ?",
+        "en": "What must deputies do to reject a bill pushed through with 49.3?"
+      },
+      "options": [
+        {
+          "fr": "Voter contre le texte",
+          "en": "Vote against the bill"
+        },
+        {
+          "fr": "Adopter une motion de censure",
+          "en": "Pass a motion of censure"
+        },
+        {
+          "fr": "Saisir le Sénat",
+          "en": "Refer it to the Senate"
+        },
+        {
+          "fr": "Demander un référendum",
+          "en": "Call for a referendum"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "La censure adoptée, le gouvernement doit démissionner.",
+        "en": "If censure passes, the government must resign."
+      }
+    },
+    "tags": [
+      "france",
+      "institutions",
+      "débat"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Constitution du 4 octobre 1958",
+          "publisher": "Conseil constitutionnel",
+          "url": "https://www.conseil-constitutionnel.fr"
+        },
+        {
+          "title": "L'Assemblée nationale et le contrôle du gouvernement",
+          "publisher": "Assemblée nationale",
+          "url": "https://www.assemblee-nationale.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

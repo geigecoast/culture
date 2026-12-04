@@ -791,5 +791,85 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "geo-012",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le détroit de Gibraltar",
+      "en": "The Strait of Gibraltar"
+    },
+    "body": {
+      "fr": "Large d'environ 14 km en son point le plus étroit, le détroit de Gibraltar sépare l'Espagne du Maroc et constitue la seule ouverture de la Méditerranée sur l'Atlantique. Sur la rive nord, le rocher de Gibraltar est britannique depuis sa prise en 1704 et sa cession par l'Espagne au traité d'Utrecht (1713) ; Madrid en revendique la souveraineté, tandis que ses habitants ont voté massivement pour rester britanniques aux référendums de 1967 et 2002. Sur la rive sud, Ceuta, ville espagnole, est revendiquée par le Maroc.",
+      "en": "About 14 km wide at its narrowest, the Strait of Gibraltar separates Spain from Morocco and is the Mediterranean's only opening onto the Atlantic. On the northern shore, the Rock of Gibraltar has been British since its capture in 1704 and its cession by Spain under the Treaty of Utrecht (1713); Madrid claims sovereignty over it, while its inhabitants voted overwhelmingly to remain British in the referendums of 1967 and 2002. On the southern shore, Ceuta, a Spanish city, is claimed by Morocco."
+    },
+    "takeaway": {
+      "fr": "Deux continents, deux revendications, un seul passage.",
+      "en": "Two continents, two claims, a single passage."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Par quel traité l'Espagne a-t-elle cédé Gibraltar à la Grande-Bretagne ?",
+        "en": "Under which treaty did Spain cede Gibraltar to Great Britain?"
+      },
+      "options": [
+        {
+          "fr": "Les traités de Westphalie",
+          "en": "The Peace of Westphalia"
+        },
+        {
+          "fr": "Le traité des Pyrénées",
+          "en": "The Treaty of the Pyrenees"
+        },
+        {
+          "fr": "Le congrès de Vienne",
+          "en": "The Congress of Vienna"
+        },
+        {
+          "fr": "Le traité d'Utrecht",
+          "en": "The Treaty of Utrecht"
+        }
+      ],
+      "answerIndex": 3,
+      "explanation": {
+        "fr": "Signé en 1713, il met fin à la guerre de Succession d'Espagne.",
+        "en": "Signed in 1713, it ended the War of the Spanish Succession."
+      }
+    },
+    "tags": [
+      "détroits",
+      "méditerranée",
+      "souveraineté"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Strait of Gibraltar",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Strait-of-Gibraltar"
+        },
+        {
+          "title": "Gibraltar",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Gibraltar"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-04",
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/5e5276ab-737a-db8f-1d41-b6acce2fff34/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "John Singleton Copley, Sketch for \"Siege of Gibraltar\", 1785–89 — Art Institute of Chicago (Gift of Dorothy Braude Edinburg to the Harry B. and Bessie K. Braude Memorial Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/149044",
+      "altText": {
+        "fr": "John Singleton Copley, esquisse pour Le Siège de Gibraltar (1785–1789), sur le siège de 1779–1783",
+        "en": "John Singleton Copley, sketch for The Siege of Gibraltar (1785–89), on the siege of 1779–83"
+      }
+    },
+    "gallery": []
   }
 ]

@@ -1087,5 +1087,90 @@
         }
       }
     ]
+  },
+  {
+    "id": "his-013",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "La bataille de Lépante (1571)",
+      "en": "The Battle of Lepanto (1571)"
+    },
+    "body": {
+      "fr": "Le 7 octobre 1571, dans le golfe de Patras, au large de la Grèce, la flotte de la Sainte Ligue, réunie par le pape Pie V avec l'Espagne et Venise, écrase la flotte ottomane. Elle est commandée par don Juan d'Autriche, demi-frère du roi Philippe II. Ce fut l'une des dernières grandes batailles de galères ; le jeune Cervantès y combattit et y perdit l'usage de la main gauche. Victoire immense dans les esprits, Lépante n'empêcha pourtant pas Venise de céder Chypre aux Ottomans deux ans plus tard.",
+      "en": "On 7 October 1571, in the Gulf of Patras off Greece, the fleet of the Holy League, brought together by Pope Pius V with Spain and Venice, crushed the Ottoman fleet. It was commanded by Don John of Austria, half-brother of King Philip II. It was one of the last great galley battles; the young Cervantes fought there and lost the use of his left hand. A huge victory in people's minds, Lepanto nonetheless did not stop Venice from ceding Cyprus to the Ottomans two years later."
+    },
+    "takeaway": {
+      "fr": "Une victoire éclatante, aux effets plus symboliques que durables.",
+      "en": "A dazzling victory, more symbolic than lasting in its effects."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel écrivain a combattu à Lépante ?",
+        "en": "Which writer fought at Lepanto?"
+      },
+      "options": [
+        {
+          "fr": "Cervantès",
+          "en": "Cervantes"
+        },
+        {
+          "fr": "Shakespeare",
+          "en": "Shakespeare"
+        },
+        {
+          "fr": "Montaigne",
+          "en": "Montaigne"
+        },
+        {
+          "fr": "Rabelais",
+          "en": "Rabelais"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Il y perdit l'usage de la main gauche.",
+        "en": "He lost the use of his left hand there."
+      }
+    },
+    "tags": [
+      "xvie",
+      "méditerranée",
+      "empire ottoman"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Battle of Lepanto",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Battle-of-Lepanto-1571"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/b978b0e6-455e-8800-40c4-fe044f8196fe/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Alonso Sánchez Coello (Spanish, 1531/32–1588), Portrait of Don Juan of Austria, 1559–60 — Art Institute of Chicago (Max and Leola Epstein Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/80540",
+      "altText": {
+        "fr": "Alonso Sánchez Coello, Portrait de don Juan d'Autriche (1559–1560), futur vainqueur de Lépante",
+        "en": "Alonso Sánchez Coello, Portrait of Don John of Austria (1559–60), the future victor of Lepanto"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/9d70a710-cb90-4d0f-0819-df2a26d0a367/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Stefano della Bella, A Tuscan Galley and Other Vessels Near the Shore, 1634/37 — Art Institute of Chicago (The Leonora Hall Gurley Memorial Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/82094",
+        "altText": {
+          "fr": "Stefano della Bella, Une galère toscane et d'autres navires près du rivage (1634–1637), dessin",
+          "en": "Stefano della Bella, A Tuscan Galley and Other Vessels Near the Shore (1634–37), drawing"
+        }
+      }
+    ]
   }
 ]

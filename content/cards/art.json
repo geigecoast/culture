@@ -1069,5 +1069,95 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-013",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Claude Lorrain, le paysage idéal",
+      "en": "Claude Lorrain and the ideal landscape"
+    },
+    "body": {
+      "fr": "Né en Lorraine vers 1600, Claude Gellée, dit le Lorrain, fait presque toute sa carrière à Rome, où il meurt en 1682. Ports baignés de soleil levant ou couchant, campagnes romaines peuplées de figures antiques ou bibliques : il invente le paysage idéal, où la lumière devient le véritable sujet. Pour déjouer les faussaires, il consigne ses tableaux en dessins dans le Liber Veritatis, aujourd'hui au British Museum ; Turner exigera que deux de ses propres toiles soient accrochées à côté de deux Claude à la National Gallery.",
+      "en": "Born in Lorraine around 1600, Claude Gellée, known as Claude Lorrain, spent almost his whole career in Rome, where he died in 1682. Harbours bathed in rising or setting sun, Roman countryside peopled with ancient or biblical figures: he invented the ideal landscape, in which light becomes the true subject. To foil forgers, he recorded his paintings in drawings in the Liber Veritatis, now in the British Museum; Turner would insist that two of his own canvases hang beside two Claudes in the National Gallery."
+    },
+    "takeaway": {
+      "fr": "Chez le Lorrain, le sujet véritable, c'est la lumière.",
+      "en": "In Claude, the true subject is light."
+    },
+    "quiz": {
+      "question": {
+        "fr": "À quoi servait le Liber Veritatis ?",
+        "en": "What was the Liber Veritatis for?"
+      },
+      "options": [
+        {
+          "fr": "C'était un traité de perspective",
+          "en": "It was a treatise on perspective"
+        },
+        {
+          "fr": "C'était son journal intime",
+          "en": "It was his private diary"
+        },
+        {
+          "fr": "À garder trace de ses tableaux contre les faussaires",
+          "en": "To keep a record of his paintings against forgers"
+        },
+        {
+          "fr": "C'était le catalogue d'une vente",
+          "en": "It was a sale catalogue"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Ce « livre de vérité » réunit près de deux cents dessins.",
+        "en": "This “book of truth” gathers some two hundred drawings."
+      }
+    },
+    "tags": [
+      "grand siècle",
+      "paysage",
+      "rome"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Claude Lorrain",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Claude-Lorrain"
+        },
+        {
+          "title": "Liber Veritatis",
+          "publisher": "British Museum",
+          "url": "https://www.britishmuseum.org"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/2e7e28aa-a77b-c7f8-852b-708c1171f928/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Claude Lorrain (Claude Gellée; French, 1600-1682), View of Delphi with a Procession, 1673 — Art Institute of Chicago (Robert A. Waller Memorial Fund)",
+      "sourcePage": "https://www.artic.edu/artworks/43145",
+      "altText": {
+        "fr": "Claude Lorrain, Vue de Delphes avec une procession (1673)",
+        "en": "Claude Lorrain, View of Delphi with a Procession (1673)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/4ef47b26-9cb3-2c4d-48a6-524bf01b1040/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Claude Lorrain, Harbor Scene with Rising Sun, 1634 — Art Institute of Chicago (Clarence Buckingham Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/28407",
+        "altText": {
+          "fr": "Claude Lorrain, Port au soleil levant (1634), eau-forte",
+          "en": "Claude Lorrain, Harbor Scene with Rising Sun (1634), etching"
+        }
+      }
+    ]
   }
 ]

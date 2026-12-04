@@ -882,5 +882,68 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "ph-012",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Épicure et le plaisir",
+      "en": "Epicurus and pleasure"
+    },
+    "body": {
+      "fr": "Né à Samos en 341 av. J.-C., Épicure fonde à Athènes une école installée dans un jardin, d'où son nom : le Jardin. Loin de l'image de débauche qu'on lui prête, il définit le plaisir comme l'absence de douleur du corps et de trouble de l'âme, l'ataraxie, que l'on atteint en se contentant des désirs naturels et nécessaires. Dans la Lettre à Ménécée, il enseigne que « la mort n'est rien pour nous », puisque là où elle est, nous ne sommes plus ; à Rome, Lucrèce chantera sa doctrine dans De la nature.",
+      "en": "Born on Samos in 341 BC, Epicurus founded a school in Athens set in a garden, hence its name: the Garden. Far from the image of debauchery attached to him, he defined pleasure as the absence of pain in the body and of disturbance in the soul, ataraxia, reached by contenting oneself with natural and necessary desires. In the Letter to Menoeceus he taught that “death is nothing to us”, since where death is, we are not; in Rome, Lucretius would sing his doctrine in On the Nature of Things."
+    },
+    "takeaway": {
+      "fr": "Le vrai plaisir est sobre : la paix du corps et de l'âme.",
+      "en": "True pleasure is sober: peace of body and soul."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Comment s'appelait l'école d'Épicure ?",
+        "en": "What was Epicurus's school called?"
+      },
+      "options": [
+        {
+          "fr": "L'Académie",
+          "en": "The Academy"
+        },
+        {
+          "fr": "Le Lycée",
+          "en": "The Lyceum"
+        },
+        {
+          "fr": "Le Portique",
+          "en": "The Stoa"
+        },
+        {
+          "fr": "Le Jardin",
+          "en": "The Garden"
+        }
+      ],
+      "answerIndex": 3,
+      "explanation": {
+        "fr": "L'Académie est celle de Platon, le Lycée d'Aristote, le Portique des stoïciens.",
+        "en": "The Academy was Plato's, the Lyceum Aristotle's, the Stoa the Stoics'."
+      }
+    },
+    "tags": [
+      "antiquité",
+      "grèce",
+      "bonheur"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Epicurus",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/epicurus/"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

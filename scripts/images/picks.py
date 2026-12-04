@@ -93,6 +93,11 @@ CARDS = {
  "mus-012": [("aic", 20845, "William Prewitt, Portrait de Georg Friedrich Haendel (vers 1735–1750), émail", "William Prewitt, Portrait of George Frideric Handel (c. 1735–50), enamel"),
              ("aic", 85466, "Artiste britannique anonyme, Monument à Haendel (XVIIIe siècle), dessin", "Unknown British artist, Monument to Handel (18th century), drawing")],
  "pol-011": [("aic", 11760, "Donald Shaw MacLaughlan, Le Jardin du Luxembourg, Paris (1900), eau-forte ; le Sénat siège au palais du Luxembourg", "Donald Shaw MacLaughlan, Luxembourg Gardens, Paris (1900), etching; the Senate sits in the Luxembourg Palace")],
+ "art-013": [("aic", 43145, "Claude Lorrain, Vue de Delphes avec une procession (1673)", "Claude Lorrain, View of Delphi with a Procession (1673)"),
+             ("aic", 28407, "Claude Lorrain, Port au soleil levant (1634), eau-forte", "Claude Lorrain, Harbor Scene with Rising Sun (1634), etching")],
+ "geo-012": [("aic", 149044, "John Singleton Copley, esquisse pour Le Siège de Gibraltar (1785–1789), sur le siège de 1779–1783", "John Singleton Copley, sketch for The Siege of Gibraltar (1785–89), on the siege of 1779–83")],
+ "his-013": [("aic", 80540, "Alonso Sánchez Coello, Portrait de don Juan d'Autriche (1559–1560), futur vainqueur de Lépante", "Alonso Sánchez Coello, Portrait of Don John of Austria (1559–60), the future victor of Lepanto"),
+             ("aic", 82094, "Stefano della Bella, Une galère toscane et d'autres navires près du rivage (1634–1637), dessin", "Stefano della Bella, A Tuscan Galley and Other Vessels Near the Shore (1634–37), drawing")],
 }
 
 # Events: illustrations only (never presented as the production itself).
