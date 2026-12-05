@@ -913,5 +913,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-013",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "La cohabitation",
+      "en": "Cohabitation"
+    },
+    "body": {
+      "fr": "Sous la Ve République, on parle de cohabitation quand le président et la majorité de l'Assemblée nationale appartiennent à des camps opposés : le président doit alors nommer un Premier ministre issu de cette majorité, et le gouvernement conduit la politique de la nation. Il y en eut trois : Mitterrand et Chirac (1986–1988), Mitterrand et Balladur (1993–1995), Chirac et Jospin (1997–2002). Pour les uns, elle montre la souplesse des institutions ; pour d'autres, elle brouille les responsabilités. Le quinquennat, adopté par référendum en 2000, et l'élection des députés dans la foulée de la présidentielle l'ont rendue plus improbable.",
+      "en": "Under the Fifth Republic, cohabitation occurs when the President and the majority in the National Assembly belong to opposing camps: the President must then appoint a Prime Minister from that majority, and the government directs national policy. There have been three: Mitterrand and Chirac (1986–88), Mitterrand and Balladur (1993–95), Chirac and Jospin (1997–2002). For some it shows the flexibility of the institutions; for others it blurs accountability. The five-year presidential term, adopted by referendum in 2000, and the election of deputies right after the presidential election have made it less likely."
+    },
+    "takeaway": {
+      "fr": "Un président, une majorité adverse : la Ve République à deux têtes.",
+      "en": "One president, a hostile majority: the Fifth Republic with two heads."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui était Premier ministre pendant la cohabitation de 1997 à 2002 ?",
+        "en": "Who was Prime Minister during the 1997–2002 cohabitation?"
+      },
+      "options": [
+        {
+          "fr": "Édouard Balladur",
+          "en": "Édouard Balladur"
+        },
+        {
+          "fr": "Alain Juppé",
+          "en": "Alain Juppé"
+        },
+        {
+          "fr": "Lionel Jospin",
+          "en": "Lionel Jospin"
+        },
+        {
+          "fr": "Michel Rocard",
+          "en": "Michel Rocard"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Balladur fut le Premier ministre de la cohabitation de 1993–1995.",
+        "en": "Balladur was Prime Minister in the 1993–95 cohabitation."
+      }
+    },
+    "tags": [
+      "france",
+      "institutions",
+      "débat"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Constitution du 4 octobre 1958",
+          "publisher": "Conseil constitutionnel",
+          "url": "https://www.conseil-constitutionnel.fr"
+        },
+        {
+          "title": "Vie publique",
+          "publisher": "Direction de l'information légale et administrative",
+          "url": "https://www.vie-publique.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

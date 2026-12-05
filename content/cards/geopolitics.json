@@ -871,5 +871,74 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "geo-013",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le traité sur l'Antarctique",
+      "en": "The Antarctic Treaty"
+    },
+    "body": {
+      "fr": "Signé à Washington le 1er décembre 1959 par douze États et entré en vigueur en 1961, le traité sur l'Antarctique réserve le continent blanc à des fins pacifiques : toute activité militaire y est interdite et la recherche scientifique y est libre. Il gèle les revendications territoriales de sept États, dont la France pour la Terre Adélie, sans les reconnaître ni les annuler. Le protocole de Madrid (1991) y interdit en outre toute exploitation des ressources minérales autre que scientifique.",
+      "en": "Signed in Washington on 1 December 1959 by twelve states and in force since 1961, the Antarctic Treaty reserves the white continent for peaceful purposes: all military activity is banned and scientific research is free. It freezes the territorial claims of seven states, including France for Adélie Land, without recognising or cancelling them. The Madrid Protocol (1991) also bans any mineral resource activity there other than scientific research."
+    },
+    "takeaway": {
+      "fr": "Un continent entier gelé par le droit, et pas seulement par la glace.",
+      "en": "A whole continent frozen by law, not just by ice."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel territoire antarctique la France revendique-t-elle ?",
+        "en": "Which Antarctic territory does France claim?"
+      },
+      "options": [
+        {
+          "fr": "La Terre de la Reine-Maud",
+          "en": "Queen Maud Land"
+        },
+        {
+          "fr": "La Terre Victoria",
+          "en": "Victoria Land"
+        },
+        {
+          "fr": "La Terre Adélie",
+          "en": "Adélie Land"
+        },
+        {
+          "fr": "La Terre de Feu",
+          "en": "Tierra del Fuego"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "La Terre de la Reine-Maud est revendiquée par la Norvège.",
+        "en": "Queen Maud Land is claimed by Norway."
+      }
+    },
+    "tags": [
+      "pôles",
+      "droit international",
+      "science"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "The Antarctic Treaty",
+          "publisher": "Secretariat of the Antarctic Treaty",
+          "url": "https://www.ats.aq"
+        },
+        {
+          "title": "Antarctica",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Antarctica"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-05"
   }
 ]

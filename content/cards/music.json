@@ -997,5 +997,73 @@
         }
       }
     ]
+  },
+  {
+    "id": "mus-013",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Rameau et la querelle des Bouffons",
+      "en": "Rameau and the Querelle des Bouffons"
+    },
+    "body": {
+      "fr": "Né à Dijon en 1683, Jean-Philippe Rameau est d'abord un théoricien : son Traité de l'harmonie (1722) fonde l'harmonie tonale sur des principes rationnels. Il n'aborde l'opéra qu'à cinquante ans, avec Hippolyte et Aricie (1733), puis Les Indes galantes (1735), et devient le maître de la tragédie lyrique après Lully. En 1752, une troupe italienne joue à Paris La serva padrona de Pergolèse : c'est la querelle des Bouffons, où Rousseau, dans sa Lettre sur la musique française (1753), exalte la mélodie italienne contre le style français dont Rameau est le champion.",
+      "en": "Born in Dijon in 1683, Jean-Philippe Rameau was first a theorist: his Treatise on Harmony (1722) grounded tonal harmony in rational principles. He turned to opera only at fifty, with Hippolyte et Aricie (1733), then Les Indes galantes (1735), and became the master of the tragédie lyrique after Lully. In 1752 an Italian troupe performed Pergolesi's La serva padrona in Paris: so began the Querelle des Bouffons, in which Rousseau, in his Letter on French Music (1753), extolled Italian melody against the French style that Rameau championed."
+    },
+    "takeaway": {
+      "fr": "Un savant devenu, à cinquante ans, le roi de l'opéra français.",
+      "en": "A scholar who, at fifty, became the king of French opera."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui publia la Lettre sur la musique française en 1753 ?",
+        "en": "Who published the Letter on French Music in 1753?"
+      },
+      "options": [
+        {
+          "fr": "Voltaire",
+          "en": "Voltaire"
+        },
+        {
+          "fr": "Rousseau",
+          "en": "Rousseau"
+        },
+        {
+          "fr": "Montesquieu",
+          "en": "Montesquieu"
+        },
+        {
+          "fr": "Rameau lui-même",
+          "en": "Rameau himself"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Rousseau, aussi compositeur, y défend la mélodie italienne.",
+        "en": "Rousseau, also a composer, defends Italian melody in it."
+      }
+    },
+    "tags": [
+      "baroque",
+      "opéra",
+      "lumières"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Jean-Philippe Rameau",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Jean-Philippe-Rameau"
+        },
+        {
+          "title": "Centre de musique baroque de Versailles",
+          "publisher": "CMBV",
+          "url": "https://cmbv.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

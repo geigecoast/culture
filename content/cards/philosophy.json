@@ -945,5 +945,79 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "ph-013",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Leibniz, le meilleur des mondes possibles",
+      "en": "Leibniz, the best of all possible worlds"
+    },
+    "body": {
+      "fr": "Philosophe et mathématicien allemand, Gottfried Wilhelm Leibniz (1646–1716) invente le calcul infinitésimal indépendamment de Newton, ce qui provoque une âpre querelle de priorité. Dans ses Essais de théodicée (1710), écrits en français, il soutient que Dieu, parfaitement bon et sage, a choisi parmi tous les mondes possibles le meilleur : le mal y a sa place parce qu'il contribue à la perfection de l'ensemble. Voltaire raillera cet optimisme dans Candide (1759), à travers le précepteur Pangloss.",
+      "en": "German philosopher and mathematician Gottfried Wilhelm Leibniz (1646–1716) invented the calculus independently of Newton, which sparked a bitter priority dispute. In his Essays of Theodicy (1710), written in French, he argued that God, perfectly good and wise, chose the best among all possible worlds: evil has its place there because it contributes to the perfection of the whole. Voltaire mocked this optimism in Candide (1759) through the tutor Pangloss."
+    },
+    "takeaway": {
+      "fr": "Le mal, une ombre nécessaire au tableau.",
+      "en": "Evil, a shadow the picture needs."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel personnage de Candide caricature Leibniz ?",
+        "en": "Which character in Candide caricatures Leibniz?"
+      },
+      "options": [
+        {
+          "fr": "Cunégonde",
+          "en": "Cunégonde"
+        },
+        {
+          "fr": "Martin",
+          "en": "Martin"
+        },
+        {
+          "fr": "Cacambo",
+          "en": "Cacambo"
+        },
+        {
+          "fr": "Pangloss",
+          "en": "Pangloss"
+        }
+      ],
+      "answerIndex": 3,
+      "explanation": {
+        "fr": "Pangloss répète que « tout est au mieux ».",
+        "en": "Pangloss keeps repeating that “all is for the best”."
+      }
+    },
+    "tags": [
+      "xviie",
+      "allemagne",
+      "optimisme"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Gottfried Wilhelm Leibniz",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/leibniz/"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/43736c55-5a7e-0d1b-ad45-72c8e1535a15/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Etienne Ficquet (French, 1719-1794), Voltaire, 1762 — Art Institute of Chicago (Gift of Mrs. Morris Woolf)",
+      "sourcePage": "https://www.artic.edu/artworks/41646",
+      "altText": {
+        "fr": "Étienne Ficquet d'après Maurice-Quentin de La Tour, Voltaire (1762), gravure ; Voltaire raille Leibniz dans Candide",
+        "en": "Étienne Ficquet after Maurice-Quentin de La Tour, Voltaire (1762), engraving; Voltaire mocks Leibniz in Candide"
+      }
+    },
+    "gallery": []
   }
 ]

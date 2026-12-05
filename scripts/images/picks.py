@@ -98,6 +98,8 @@ CARDS = {
  "geo-012": [("aic", 149044, "John Singleton Copley, esquisse pour Le Siège de Gibraltar (1785–1789), sur le siège de 1779–1783", "John Singleton Copley, sketch for The Siege of Gibraltar (1785–89), on the siege of 1779–83")],
  "his-013": [("aic", 80540, "Alonso Sánchez Coello, Portrait de don Juan d'Autriche (1559–1560), futur vainqueur de Lépante", "Alonso Sánchez Coello, Portrait of Don John of Austria (1559–60), the future victor of Lepanto"),
              ("aic", 82094, "Stefano della Bella, Une galère toscane et d'autres navires près du rivage (1634–1637), dessin", "Stefano della Bella, A Tuscan Galley and Other Vessels Near the Shore (1634–37), drawing")],
+ "bk-014": [("aic", 126205, "Francesco Bartolozzi d'après Hans Holbein le Jeune, Sir Thomas More, lord chancelier (1793), gravure", "Francesco Bartolozzi after Hans Holbein the Younger, Sir Thomas More, Lord Chancellor (1793), engraving")],
+ "ph-013": [("aic", 41646, "Étienne Ficquet d'après Maurice-Quentin de La Tour, Voltaire (1762), gravure ; Voltaire raille Leibniz dans Candide", "Étienne Ficquet after Maurice-Quentin de La Tour, Voltaire (1762), engraving; Voltaire mocks Leibniz in Candide")],
 }
 
 # Events: illustrations only (never presented as the production itself).
