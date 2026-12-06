@@ -981,5 +981,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-014",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "La Cour suprême des États-Unis",
+      "en": "The US Supreme Court"
+    },
+    "body": {
+      "fr": "Composée de neuf juges depuis 1869, la Cour suprême des États-Unis est la plus haute juridiction du pays. Ses membres sont nommés à vie par le président, avec l'accord du Sénat. Depuis l'arrêt Marbury v. Madison (1803), elle peut écarter une loi contraire à la Constitution, ce qui lui donne un rôle décisif sur les grandes questions de société. Les « originalistes » veulent lire la Constitution selon son sens d'origine, leurs adversaires comme un texte vivant ; et chaque nomination devient un enjeu politique majeur.",
+      "en": "Made up of nine justices since 1869, the Supreme Court of the United States is the country's highest court. Its members are appointed for life by the President, with the consent of the Senate. Since Marbury v. Madison (1803), it can strike down a law that conflicts with the Constitution, which gives it a decisive role on the great social questions. “Originalists” want to read the Constitution according to its original meaning, their opponents as a living document; and every appointment becomes a major political battle."
+    },
+    "takeaway": {
+      "fr": "Neuf juges à vie, gardiens et interprètes de la Constitution.",
+      "en": "Nine justices for life, guardians and interpreters of the Constitution."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel arrêt fonde le contrôle de constitutionnalité aux États-Unis ?",
+        "en": "Which decision established judicial review in the United States?"
+      },
+      "options": [
+        {
+          "fr": "Brown v. Board of Education",
+          "en": "Brown v. Board of Education"
+        },
+        {
+          "fr": "Miranda v. Arizona",
+          "en": "Miranda v. Arizona"
+        },
+        {
+          "fr": "Marbury v. Madison",
+          "en": "Marbury v. Madison"
+        },
+        {
+          "fr": "Roe v. Wade",
+          "en": "Roe v. Wade"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Il fut rendu en 1803 sous la présidence du juge John Marshall.",
+        "en": "It was handed down in 1803 under Chief Justice John Marshall."
+      }
+    },
+    "tags": [
+      "états-unis",
+      "droit",
+      "débat"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "About the Court",
+          "publisher": "Supreme Court of the United States",
+          "url": "https://www.supremecourt.gov"
+        },
+        {
+          "title": "Supreme Court of the United States",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/topic/Supreme-Court-of-the-United-States"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

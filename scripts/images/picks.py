@@ -100,6 +100,9 @@ CARDS = {
              ("aic", 82094, "Stefano della Bella, Une galère toscane et d'autres navires près du rivage (1634–1637), dessin", "Stefano della Bella, A Tuscan Galley and Other Vessels Near the Shore (1634–37), drawing")],
  "bk-014": [("aic", 126205, "Francesco Bartolozzi d'après Hans Holbein le Jeune, Sir Thomas More, lord chancelier (1793), gravure", "Francesco Bartolozzi after Hans Holbein the Younger, Sir Thomas More, Lord Chancellor (1793), engraving")],
  "ph-013": [("aic", 41646, "Étienne Ficquet d'après Maurice-Quentin de La Tour, Voltaire (1762), gravure ; Voltaire raille Leibniz dans Candide", "Étienne Ficquet after Maurice-Quentin de La Tour, Voltaire (1762), engraving; Voltaire mocks Leibniz in Candide")],
+ "art-014": [("aic", 12007, "Antoine Watteau, La Rêveuse (1712–1714)", "Antoine Watteau, The Dreamer (1712–14)"),
+             ("aic", 107938, "Antoine Watteau, assisté de Jean-Baptiste Pater, Fête champêtre (1718–1721)", "Antoine Watteau, assisted by Jean-Baptiste Pater, Pastoral Gathering (1718–21)")],
+ "his-014": [("aic", 87763, "Peinture anglaise, Henri VIII, Élisabeth Ire et Édouard VI (1597)", "English painting, Henry VIII, Elizabeth I and Edward VI (1597)")],
 }
 
 # Events: illustrations only (never presented as the production itself).

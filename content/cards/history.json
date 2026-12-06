@@ -1172,5 +1172,84 @@
         }
       }
     ]
+  },
+  {
+    "id": "his-014",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "Le Camp du Drap d'or (1520)",
+      "en": "The Field of the Cloth of Gold (1520)"
+    },
+    "body": {
+      "fr": "En juin 1520, près de Calais, alors possession anglaise, François Ier et Henri VIII se rencontrent pendant près de trois semaines. Tentes tendues d'étoffes d'or, palais éphémères, tournois et banquets : chaque roi cherche à éblouir l'autre, au point que la rencontre donne son nom à ce faste. Le résultat politique est mince : peu après, Henri VIII se rapproche de l'empereur Charles Quint, le grand rival de François Ier.",
+      "en": "In June 1520, near Calais, then an English possession, Francis I and Henry VIII met for nearly three weeks. Tents hung with cloth of gold, temporary palaces, tournaments and banquets: each king sought to dazzle the other, so much that the meeting took its name from the display. The political result was slight: soon afterwards Henry VIII drew closer to Emperor Charles V, Francis I's great rival."
+    },
+    "takeaway": {
+      "fr": "Le sommet le plus fastueux de la Renaissance, et l'un des plus vains.",
+      "en": "The most lavish summit of the Renaissance, and one of the most futile."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Près de quelle ville se tint le Camp du Drap d'or ?",
+        "en": "Near which town was the Field of the Cloth of Gold held?"
+      },
+      "options": [
+        {
+          "fr": "Boulogne",
+          "en": "Boulogne"
+        },
+        {
+          "fr": "Reims",
+          "en": "Reims"
+        },
+        {
+          "fr": "Rouen",
+          "en": "Rouen"
+        },
+        {
+          "fr": "Calais",
+          "en": "Calais"
+        }
+      ],
+      "answerIndex": 3,
+      "explanation": {
+        "fr": "Calais resta anglaise jusqu'en 1558.",
+        "en": "Calais remained English until 1558."
+      }
+    },
+    "tags": [
+      "renaissance",
+      "diplomatie",
+      "angleterre"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Field of Cloth of Gold",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Field-of-Cloth-of-Gold"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/73e55d5b-8076-f5d9-1dd6-309d29b1fdea/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "English, Henry VIII, Elizabeth I, and Edward VI, 1597 — Art Institute of Chicago (Gift of Kate S. Buckingham)",
+      "sourcePage": "https://www.artic.edu/artworks/87763",
+      "altText": {
+        "fr": "Peinture anglaise, Henri VIII, Élisabeth Ire et Édouard VI (1597)",
+        "en": "English painting, Henry VIII, Elizabeth I and Edward VI (1597)"
+      }
+    },
+    "gallery": []
   }
 ]

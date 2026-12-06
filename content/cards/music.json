@@ -1065,5 +1065,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "mus-014",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Bach, la Passion selon saint Matthieu",
+      "en": "Bach, the St Matthew Passion"
+    },
+    "body": {
+      "fr": "Créée à Leipzig pour le Vendredi saint, probablement en 1727, la Passion selon saint Matthieu de Jean-Sébastien Bach met en musique le récit de l'Évangile, entrecoupé d'airs méditatifs et de chorals, sur des textes de Picander. Écrite pour deux chœurs et deux orchestres, elle est l'une des œuvres les plus vastes de Bach. Oubliée après sa mort, elle est ressuscitée à Berlin en 1829 par Felix Mendelssohn, âgé de vingt ans : ce concert lance la redécouverte de Bach.",
+      "en": "First performed in Leipzig on Good Friday, probably in 1727, Johann Sebastian Bach's St Matthew Passion sets the Gospel narrative to music, interspersed with meditative arias and chorales, to texts by Picander. Written for two choirs and two orchestras, it is one of Bach's largest works. Forgotten after his death, it was revived in Berlin in 1829 by the twenty-year-old Felix Mendelssohn: that concert launched the rediscovery of Bach."
+    },
+    "takeaway": {
+      "fr": "Le chef-d'œuvre oublié qui a ressuscité Bach.",
+      "en": "The forgotten masterpiece that brought Bach back to life."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui fit redécouvrir la Passion selon saint Matthieu en 1829 ?",
+        "en": "Who revived the St Matthew Passion in 1829?"
+      },
+      "options": [
+        {
+          "fr": "Felix Mendelssohn",
+          "en": "Felix Mendelssohn"
+        },
+        {
+          "fr": "Robert Schumann",
+          "en": "Robert Schumann"
+        },
+        {
+          "fr": "Johannes Brahms",
+          "en": "Johannes Brahms"
+        },
+        {
+          "fr": "Franz Liszt",
+          "en": "Franz Liszt"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Mendelssohn la dirigea à Berlin, à vingt ans.",
+        "en": "Mendelssohn conducted it in Berlin, aged twenty."
+      }
+    },
+    "tags": [
+      "baroque",
+      "bach",
+      "leipzig"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Johann Sebastian Bach",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Johann-Sebastian-Bach"
+        },
+        {
+          "title": "Bach-Archiv Leipzig",
+          "publisher": "Bach-Archiv Leipzig",
+          "url": "https://www.bach-leipzig.de"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

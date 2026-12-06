@@ -940,5 +940,69 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-05"
+  },
+  {
+    "id": "geo-014",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Kaliningrad, l'enclave russe",
+      "en": "Kaliningrad, Russia's exclave"
+    },
+    "body": {
+      "fr": "Ancienne Königsberg, capitale de la Prusse-Orientale et ville de Kant, Kaliningrad est annexée par l'URSS en 1945 et rebaptisée en 1946. Depuis la dissolution de l'Union soviétique, ce territoire russe sur la Baltique est séparé du reste de la Russie, enclavé entre la Pologne et la Lituanie, membres de l'OTAN et de l'Union européenne depuis 2004. Moscou y voit un avant-poste militaire, où stationne la flotte de la Baltique ; ses voisins, une menace à leurs portes, et le transit entre l'enclave et la Russie reste un sujet de tensions.",
+      "en": "Formerly Königsberg, capital of East Prussia and Kant's city, Kaliningrad was annexed by the USSR in 1945 and renamed in 1946. Since the dissolution of the Soviet Union, this Russian territory on the Baltic has been cut off from the rest of Russia, wedged between Poland and Lithuania, members of NATO and the European Union since 2004. Moscow sees it as a military outpost, home to the Baltic Fleet; its neighbours, as a threat on their doorstep, and transit between the exclave and Russia remains a source of tension."
+    },
+    "takeaway": {
+      "fr": "Un morceau de Russie au cœur de l'Union européenne.",
+      "en": "A piece of Russia in the heart of the European Union."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Entre quels pays l'enclave de Kaliningrad est-elle située ?",
+        "en": "Between which countries does the Kaliningrad exclave lie?"
+      },
+      "options": [
+        {
+          "fr": "La Lettonie et l'Estonie",
+          "en": "Latvia and Estonia"
+        },
+        {
+          "fr": "La Pologne et la Lituanie",
+          "en": "Poland and Lithuania"
+        },
+        {
+          "fr": "La Biélorussie et l'Ukraine",
+          "en": "Belarus and Ukraine"
+        },
+        {
+          "fr": "La Finlande et l'Estonie",
+          "en": "Finland and Estonia"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Elle s'ouvre au nord-ouest sur la mer Baltique.",
+        "en": "To the north-west it opens onto the Baltic Sea."
+      }
+    },
+    "tags": [
+      "russie",
+      "baltique",
+      "otan"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Kaliningrad",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Kaliningrad-Russia"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-06"
   }
 ]

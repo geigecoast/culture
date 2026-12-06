@@ -1159,5 +1159,95 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-014",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Watteau et la fête galante",
+      "en": "Watteau and the fête galante"
+    },
+    "body": {
+      "fr": "Né à Valenciennes en 1684, Antoine Watteau peint des couples élégants qui conversent, jouent de la musique ou rêvent dans des parcs ombragés, entre théâtre et songe. En 1717, il présente à l'Académie royale Le Pèlerinage à l'île de Cythère ; faute de catégorie existante, l'Académie le reçoit comme peintre de « fêtes galantes », un genre créé pour lui. Mort de la tuberculose en 1721, à trente-six ans, il laisse un art délicat et mélancolique qui ouvre le XVIIIe siècle.",
+      "en": "Born in Valenciennes in 1684, Antoine Watteau painted elegant couples conversing, making music or dreaming in shady parks, somewhere between theatre and reverie. In 1717 he presented The Embarkation for Cythera to the Royal Academy; lacking an existing category, the Academy received him as a painter of “fêtes galantes”, a genre created for him. Dead of tuberculosis in 1721, at thirty-six, he left a delicate, melancholy art that opens the 18th century."
+    },
+    "takeaway": {
+      "fr": "Un genre inventé pour un seul peintre.",
+      "en": "A genre invented for a single painter."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Pour quel tableau l'Académie créa-t-elle la catégorie de « fête galante » ?",
+        "en": "For which painting did the Academy create the category of “fête galante”?"
+      },
+      "options": [
+        {
+          "fr": "L'Enseigne de Gersaint",
+          "en": "Gersaint's Shopsign"
+        },
+        {
+          "fr": "Pierrot",
+          "en": "Pierrot"
+        },
+        {
+          "fr": "Le Pèlerinage à l'île de Cythère",
+          "en": "The Embarkation for Cythera"
+        },
+        {
+          "fr": "Les Bergers d'Arcadie",
+          "en": "The Arcadian Shepherds"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Les Bergers d'Arcadie sont de Poussin, un siècle plus tôt.",
+        "en": "The Arcadian Shepherds is by Poussin, a century earlier."
+      }
+    },
+    "tags": [
+      "xviiie",
+      "peinture",
+      "rococo"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Antoine Watteau",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Antoine-Watteau"
+        },
+        {
+          "title": "Le Pèlerinage à l'île de Cythère",
+          "publisher": "Musée du Louvre",
+          "url": "https://www.louvre.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/40bf35ab-2898-650e-9e27-d38c4cf39a30/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Jean Antoine Watteau (French, 1684–1721), The Dreamer (La Rêveuse), 1712–14 — Art Institute of Chicago (Mr. and Mrs. Lewis Larned Coburn Memorial Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/12007",
+      "altText": {
+        "fr": "Antoine Watteau, La Rêveuse (1712–1714)",
+        "en": "Antoine Watteau, The Dreamer (1712–14)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/f6eddea6-5789-b6f9-315c-50a08a7c4adc/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Jean Antoine Watteau (French, 1684–1721), Fête champêtre (Pastoral Gathering), 1718–21 — Art Institute of Chicago (Max and Leola Epstein Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/107938",
+        "altText": {
+          "fr": "Antoine Watteau, assisté de Jean-Baptiste Pater, Fête champêtre (1718–1721)",
+          "en": "Antoine Watteau, assisted by Jean-Baptiste Pater, Pastoral Gathering (1718–21)"
+        }
+      }
+    ]
   }
 ]
