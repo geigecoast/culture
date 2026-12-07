@@ -1019,5 +1019,79 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "ph-014",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Hume et le problème de l'induction",
+      "en": "Hume and the problem of induction"
+    },
+    "body": {
+      "fr": "Le philosophe écossais David Hume (1711–1776) observe que nous ne voyons jamais la cause produire l'effet : nous constatons seulement que deux événements se suivent régulièrement. Rien ne garantit donc, en raison, que le soleil se lèvera demain ; c'est l'habitude qui nous le fait attendre. Ce scepticisme, exposé dans le Traité de la nature humaine (1739–1740) puis l'Enquête sur l'entendement humain (1748), ébranla la philosophie : Kant écrira que Hume l'a tiré de son « sommeil dogmatique ».",
+      "en": "The Scottish philosopher David Hume (1711–1776) observed that we never see a cause produce its effect: we only notice that two events regularly follow one another. Nothing in reason, then, guarantees that the sun will rise tomorrow; it is habit that makes us expect it. This scepticism, set out in the Treatise of Human Nature (1739–40) and then the Enquiry concerning Human Understanding (1748), shook philosophy: Kant would write that Hume woke him from his “dogmatic slumber”."
+    },
+    "takeaway": {
+      "fr": "Nous croyons à la causalité par habitude, non par raison.",
+      "en": "We believe in causation out of habit, not reason."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Selon Kant, de quoi Hume l'a-t-il tiré ?",
+        "en": "According to Kant, what did Hume wake him from?"
+      },
+      "options": [
+        {
+          "fr": "De son erreur cartésienne",
+          "en": "His Cartesian error"
+        },
+        {
+          "fr": "De son pessimisme",
+          "en": "His pessimism"
+        },
+        {
+          "fr": "De sa foi religieuse",
+          "en": "His religious faith"
+        },
+        {
+          "fr": "De son « sommeil dogmatique »",
+          "en": "His “dogmatic slumber”"
+        }
+      ],
+      "answerIndex": 3,
+      "explanation": {
+        "fr": "Kant l'écrit dans les Prolégomènes (1783).",
+        "en": "Kant says so in the Prolegomena (1783)."
+      }
+    },
+    "tags": [
+      "lumières",
+      "écosse",
+      "scepticisme"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "David Hume",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/hume/"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/fa626a9f-ce82-fb44-7816-56b6c95c5675/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "William Holl Sr (British, 1771-1838), David Hume, Date unknown — Art Institute of Chicago (The Art Institute of Chicago)",
+      "sourcePage": "https://www.artic.edu/artworks/274479",
+      "altText": {
+        "fr": "William Holl l'Ancien, d'après Allan Ramsay, David Hume, gravure",
+        "en": "William Holl the Elder, after Allan Ramsay, David Hume, engraving"
+      }
+    },
+    "gallery": []
   }
 ]

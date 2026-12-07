@@ -1249,5 +1249,95 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-015",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Le Greco, de la Crète à Tolède",
+      "en": "El Greco, from Crete to Toledo"
+    },
+    "body": {
+      "fr": "Né en Crète en 1541, Domínikos Theotokópoulos se forme d'abord comme peintre d'icônes, puis à Venise et à Rome, avant de s'installer en 1577 à Tolède, où il vivra jusqu'à sa mort en 1614 ; les Espagnols l'appellent simplement « le Grec ». Figures étirées, couleurs froides et lumières surnaturelles : sa peinture religieuse semble tendue vers le ciel. Son chef-d'œuvre, L'Enterrement du comte d'Orgaz, se trouve toujours dans l'église Santo Tomé de Tolède. Longtemps jugé bizarre, il fut redécouvert à la fin du XIXe siècle et admiré par les modernes.",
+      "en": "Born in Crete in 1541, Doménikos Theotokópoulos trained first as an icon painter, then in Venice and Rome, before settling in Toledo in 1577, where he lived until his death in 1614; the Spanish simply called him “the Greek”. Elongated figures, cool colours and unearthly light: his religious painting seems to strain towards heaven. His masterpiece, The Burial of the Count of Orgaz, still hangs in the church of Santo Tomé in Toledo. Long judged strange, he was rediscovered at the end of the 19th century and admired by the moderns."
+    },
+    "takeaway": {
+      "fr": "Un Grec de Venise devenu le plus espagnol des peintres.",
+      "en": "A Greek from Venice who became the most Spanish of painters."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Dans quelle ville le Greco s'installe-t-il en 1577 ?",
+        "en": "In which city did El Greco settle in 1577?"
+      },
+      "options": [
+        {
+          "fr": "Madrid",
+          "en": "Madrid"
+        },
+        {
+          "fr": "Séville",
+          "en": "Seville"
+        },
+        {
+          "fr": "Tolède",
+          "en": "Toledo"
+        },
+        {
+          "fr": "Valence",
+          "en": "Valencia"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Il y peint L'Enterrement du comte d'Orgaz.",
+        "en": "There he painted The Burial of the Count of Orgaz."
+      }
+    },
+    "tags": [
+      "renaissance",
+      "espagne",
+      "peinture"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "El Greco",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/El-Greco"
+        },
+        {
+          "title": "The Assumption of the Virgin",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/87479"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/47fd1564-93f5-f30b-7786-013421133b4a/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "El Greco (Doménikos Theotokópoulos; Greek, active in Spain, 1541–1614), The Assumption of the Virgin, 1577–79 — Art Institute of Chicago (Gift of Nancy Atwood Sprague in memory of Albert Arnold Sprague)",
+      "sourcePage": "https://www.artic.edu/artworks/87479",
+      "altText": {
+        "fr": "Le Greco, L'Assomption de la Vierge (1577–1579), sa première grande commande à Tolède",
+        "en": "El Greco, The Assumption of the Virgin (1577–79), his first major commission in Toledo"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/52098776-6e2e-9683-e258-7b1cec8660dd/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "El Greco (Doménikos Theotokópoulos; Greek, active in Spain, 1541–1614), Saint Martin and the Beggar, c. 1597–c. 1600 — Art Institute of Chicago (Gift of Mr. and Mrs. Chauncey McCormick)",
+        "sourcePage": "https://www.artic.edu/artworks/67362",
+        "altText": {
+          "fr": "Le Greco, Saint Martin et le mendiant (vers 1597–1600)",
+          "en": "El Greco, Saint Martin and the Beggar (c. 1597–1600)"
+        }
+      }
+    ]
   }
 ]

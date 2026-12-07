@@ -1004,5 +1004,74 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-06"
+  },
+  {
+    "id": "geo-015",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le détroit de Bab-el-Mandeb",
+      "en": "The Bab-el-Mandeb Strait"
+    },
+    "body": {
+      "fr": "Large d'une trentaine de kilomètres entre le Yémen et la corne de l'Afrique, le détroit de Bab-el-Mandeb, la « porte des Lamentations », relie la mer Rouge au golfe d'Aden. Avec le canal de Suez, il forme la route maritime la plus courte entre l'Asie et l'Europe. Sur sa rive africaine, Djibouti accueille des bases militaires de plusieurs puissances, dont la France, les États-Unis et, depuis 2017, la Chine. Depuis la fin de 2023, les attaques des rebelles houthis du Yémen contre des navires marchands ont poussé de nombreux armateurs à contourner l'Afrique par le cap de Bonne-Espérance.",
+      "en": "Some thirty kilometres wide between Yemen and the Horn of Africa, the Bab-el-Mandeb Strait, the “Gate of Lamentation”, links the Red Sea to the Gulf of Aden. Together with the Suez Canal, it forms the shortest sea route between Asia and Europe. On its African shore, Djibouti hosts military bases of several powers, including France, the United States and, since 2017, China. Since late 2023, attacks by Yemen's Houthi rebels on merchant ships have led many shipowners to sail round Africa via the Cape of Good Hope."
+    },
+    "takeaway": {
+      "fr": "Le verrou sud de la route de Suez.",
+      "en": "The southern lock on the Suez route."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quelles mers le détroit de Bab-el-Mandeb relie-t-il ?",
+        "en": "Which waters does the Bab-el-Mandeb Strait connect?"
+      },
+      "options": [
+        {
+          "fr": "La mer Rouge et le golfe d'Aden",
+          "en": "The Red Sea and the Gulf of Aden"
+        },
+        {
+          "fr": "Le golfe Persique et la mer d'Oman",
+          "en": "The Persian Gulf and the Gulf of Oman"
+        },
+        {
+          "fr": "La Méditerranée et la mer Rouge",
+          "en": "The Mediterranean and the Red Sea"
+        },
+        {
+          "fr": "La mer d'Arabie et l'océan Indien",
+          "en": "The Arabian Sea and the Indian Ocean"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Le golfe Persique s'ouvre, lui, par le détroit d'Ormuz.",
+        "en": "The Persian Gulf opens instead through the Strait of Hormuz."
+      }
+    },
+    "tags": [
+      "détroits",
+      "mer rouge",
+      "commerce"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Bab el-Mandeb",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Bab-el-Mandeb"
+        },
+        {
+          "title": "World Oil Transit Chokepoints",
+          "publisher": "U.S. Energy Information Administration",
+          "url": "https://www.eia.gov"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-07"
   }
 ]

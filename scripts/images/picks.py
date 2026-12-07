@@ -103,6 +103,9 @@ CARDS = {
  "art-014": [("aic", 12007, "Antoine Watteau, La Rêveuse (1712–1714)", "Antoine Watteau, The Dreamer (1712–14)"),
              ("aic", 107938, "Antoine Watteau, assisté de Jean-Baptiste Pater, Fête champêtre (1718–1721)", "Antoine Watteau, assisted by Jean-Baptiste Pater, Pastoral Gathering (1718–21)")],
  "his-014": [("aic", 87763, "Peinture anglaise, Henri VIII, Élisabeth Ire et Édouard VI (1597)", "English painting, Henry VIII, Elizabeth I and Edward VI (1597)")],
+ "art-015": [("aic", 87479, "Le Greco, L'Assomption de la Vierge (1577–1579), sa première grande commande à Tolède", "El Greco, The Assumption of the Virgin (1577–79), his first major commission in Toledo"),
+             ("aic", 67362, "Le Greco, Saint Martin et le mendiant (vers 1597–1600)", "El Greco, Saint Martin and the Beggar (c. 1597–1600)")],
+ "ph-014": [("aic", 274479, "William Holl l'Ancien, d'après Allan Ramsay, David Hume, gravure", "William Holl the Elder, after Allan Ramsay, David Hume, engraving")],
 }
 
 # Events: illustrations only (never presented as the production itself).

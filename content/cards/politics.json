@@ -1049,5 +1049,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-015",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "La défiance constructive en Allemagne",
+      "en": "Germany's constructive vote of no confidence"
+    },
+    "body": {
+      "fr": "Instruits par l'instabilité de la république de Weimar, les auteurs de la Loi fondamentale de 1949 ont prévu, à l'article 67, que le Bundestag ne peut renverser le chancelier qu'en élisant à la majorité de ses membres un successeur. Une opposition ne peut donc pas seulement s'unir pour défaire : elle doit s'accorder pour gouverner. La procédure n'a réussi qu'une fois, en 1982, quand Helmut Kohl remplaça Helmut Schmidt. Ses partisans y voient un gage de stabilité ; ses critiques notent qu'elle peut maintenir au pouvoir un gouvernement affaibli.",
+      "en": "Taught by the instability of the Weimar Republic, the authors of the 1949 Basic Law provided, in Article 67, that the Bundestag can bring down the Chancellor only by electing a successor by a majority of its members. An opposition therefore cannot merely unite to defeat: it must agree to govern. The procedure has succeeded only once, in 1982, when Helmut Kohl replaced Helmut Schmidt. Its supporters see it as a guarantee of stability; its critics note that it can keep a weakened government in office."
+    },
+    "takeaway": {
+      "fr": "Pour renverser, il faut d'abord savoir qui gouvernera.",
+      "en": "To topple a government, you must first agree on who will govern."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui devint chancelier en 1982 grâce à une motion de défiance constructive ?",
+        "en": "Who became Chancellor in 1982 through a constructive vote of no confidence?"
+      },
+      "options": [
+        {
+          "fr": "Willy Brandt",
+          "en": "Willy Brandt"
+        },
+        {
+          "fr": "Konrad Adenauer",
+          "en": "Konrad Adenauer"
+        },
+        {
+          "fr": "Helmut Kohl",
+          "en": "Helmut Kohl"
+        },
+        {
+          "fr": "Gerhard Schröder",
+          "en": "Gerhard Schröder"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Il remplaça Helmut Schmidt et resta chancelier jusqu'en 1998.",
+        "en": "He replaced Helmut Schmidt and remained Chancellor until 1998."
+      }
+    },
+    "tags": [
+      "allemagne",
+      "institutions",
+      "débat"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Grundgesetz für die Bundesrepublik Deutschland",
+          "publisher": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de"
+        },
+        {
+          "title": "Helmut Kohl",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Helmut-Kohl"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

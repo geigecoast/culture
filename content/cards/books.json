@@ -1162,5 +1162,78 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "bk-015",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "La Bruyère, Les Caractères",
+      "en": "La Bruyère, The Characters"
+    },
+    "body": {
+      "fr": "En 1688, Jean de La Bruyère publie, à la suite de sa traduction des Caractères du Grec Théophraste, ses propres Caractères ou les Mœurs de ce siècle. Précepteur d'un petit-fils du Grand Condé, il observe de près la cour et la ville et en tire des portraits aux noms antiques, comme Giton le riche ou Phédon le pauvre, et des maximes acérées sur les grands, l'argent et la mode. Le livre, enrichi d'édition en édition, lui vaut un immense succès et son élection à l'Académie française en 1693.",
+      "en": "In 1688 Jean de La Bruyère published, after his translation of the Greek Theophrastus's Characters, his own Characters, or the Manners of This Age. Tutor to a grandson of the Great Condé, he watched court and town at close quarters and drew from them portraits with ancient names, such as Giton the rich man and Phédon the poor one, and sharp maxims on the great, money and fashion. Enlarged from edition to edition, the book brought him immense success and election to the Académie française in 1693."
+    },
+    "takeaway": {
+      "fr": "La comédie sociale du Grand Siècle, croquée sur le vif.",
+      "en": "The social comedy of the Grand Siècle, sketched from life."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel auteur grec La Bruyère a-t-il traduit en tête de ses Caractères ?",
+        "en": "Which Greek author did La Bruyère translate at the head of his Characters?"
+      },
+      "options": [
+        {
+          "fr": "Plutarque",
+          "en": "Plutarch"
+        },
+        {
+          "fr": "Théophraste",
+          "en": "Theophrastus"
+        },
+        {
+          "fr": "Aristote",
+          "en": "Aristotle"
+        },
+        {
+          "fr": "Lucien",
+          "en": "Lucian"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Théophraste était le disciple et successeur d'Aristote.",
+        "en": "Theophrastus was Aristotle's pupil and successor."
+      }
+    },
+    "tags": [
+      "moralistes",
+      "xviie",
+      "haute société"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Jean de La Bruyère",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Jean-de-La-Bruyere"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Jean de La Bruyère",
+      "year": "1688",
+      "originalTitle": "Les Caractères ou les Mœurs de ce siècle"
+    }
   }
 ]
