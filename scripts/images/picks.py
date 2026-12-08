@@ -106,6 +106,12 @@ CARDS = {
  "art-015": [("aic", 87479, "Le Greco, L'Assomption de la Vierge (1577–1579), sa première grande commande à Tolède", "El Greco, The Assumption of the Virgin (1577–79), his first major commission in Toledo"),
              ("aic", 67362, "Le Greco, Saint Martin et le mendiant (vers 1597–1600)", "El Greco, Saint Martin and the Beggar (c. 1597–1600)")],
  "ph-014": [("aic", 274479, "William Holl l'Ancien, d'après Allan Ramsay, David Hume, gravure", "William Holl the Elder, after Allan Ramsay, David Hume, engraving")],
+ "art-016": [("aic", 44743, "Goya, Le sommeil de la raison engendre des monstres, planche 43 des Caprichos (1797–1799), eau-forte et aquatinte", "Goya, The Sleep of Reason Produces Monsters, plate 43 of Los Caprichos (1797–99), etching and aquatint"),
+             ("aic", 44617, "Goya, autoportrait, planche 1 des Caprichos (1797–1799)", "Goya, self-portrait, plate 1 of Los Caprichos (1797–99)")],
+ "bk-016": [("aic", 4118, "Albrecht Dürer, Érasme de Rotterdam (1526), gravure", "Albrecht Dürer, Erasmus of Rotterdam (1526), engraving")],
+ "his-015": [("aic", 71762, "Fragment de soie aux armes des Nasrides, émirat de Grenade (vers 1400)", "Silk fragment with the Nasrid coat of arms, Emirate of Granada (c. 1400)")],
+ "mus-015": [("aic", 55490, "Artiste français anonyme, Didon abandonnée par Énée (vers 1650), sanguine", "Unknown French artist, Dido Abandoned by Aeneas (c. 1650), red chalk"),
+             ("aic", 52803, "Giovanni Domenico Tiepolo d'après Giambattista Tiepolo, Énée présente son fils Ascagne à Didon, eau-forte", "Giovanni Domenico Tiepolo after Giambattista Tiepolo, Aeneas Introduces His Son Ascanius to Dido, etching")],
 }
 
 # Events: illustrations only (never presented as the production itself).

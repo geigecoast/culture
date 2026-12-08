@@ -1133,5 +1133,95 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "mus-015",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Purcell, Didon et Énée",
+      "en": "Purcell, Dido and Aeneas"
+    },
+    "body": {
+      "fr": "Organiste de l'abbaye de Westminster, Henry Purcell (1659–1695) est le plus grand compositeur anglais de son siècle. Son opéra Didon et Énée, sur un livret de Nahum Tate d'après le quatrième chant de l'Énéide, fut joué au plus tard en 1689 dans un pensionnat de jeunes filles de Chelsea. Abandonnée par Énée, la reine de Carthage meurt en chantant « When I am laid in earth », lamento bâti sur une basse obstinée qui descend inlassablement : l'une des pages les plus bouleversantes du baroque.",
+      "en": "Organist of Westminster Abbey, Henry Purcell (1659–1695) was the greatest English composer of his century. His opera Dido and Aeneas, to a libretto by Nahum Tate after the fourth book of the Aeneid, was performed by 1689 at the latest at a girls' boarding school in Chelsea. Abandoned by Aeneas, the Queen of Carthage dies singing “When I am laid in earth”, a lament built on a ground bass that descends relentlessly: one of the most moving pages of the Baroque."
+    },
+    "takeaway": {
+      "fr": "Un opéra d'une heure, une plainte pour l'éternité.",
+      "en": "An hour-long opera, a lament for eternity."
+    },
+    "quiz": {
+      "question": {
+        "fr": "De quelle œuvre antique le livret est-il tiré ?",
+        "en": "Which ancient work is the libretto drawn from?"
+      },
+      "options": [
+        {
+          "fr": "L'Iliade",
+          "en": "The Iliad"
+        },
+        {
+          "fr": "L'Odyssée",
+          "en": "The Odyssey"
+        },
+        {
+          "fr": "Les Métamorphoses",
+          "en": "The Metamorphoses"
+        },
+        {
+          "fr": "L'Énéide",
+          "en": "The Aeneid"
+        }
+      ],
+      "answerIndex": 3,
+      "explanation": {
+        "fr": "Virgile y raconte la passion de Didon pour Énée.",
+        "en": "In it Virgil tells of Dido's passion for Aeneas."
+      }
+    },
+    "tags": [
+      "baroque",
+      "opéra",
+      "angleterre"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Henry Purcell",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Henry-Purcell"
+        },
+        {
+          "title": "Henry Purcell",
+          "publisher": "Westminster Abbey",
+          "url": "https://www.westminster-abbey.org"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/8366cfb2-9b29-d237-0f68-db174a491dc1/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Unknown artist, Dido Abandonded by Aeneas, c. 1650 — Art Institute of Chicago (The Charles Deering Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/55490",
+      "altText": {
+        "fr": "Artiste français anonyme, Didon abandonnée par Énée (vers 1650), sanguine",
+        "en": "Unknown French artist, Dido Abandoned by Aeneas (c. 1650), red chalk"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/6d302c94-e1bc-ea7f-3fbc-b9af78fa267c/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Giovanni Domenico Tiepolo (Italian, 1727-1804), Aeneas Introduces His Son Ascanius to Dido, after 1757 — Art Institute of Chicago (Joseph Brooks Fair Fund)",
+        "sourcePage": "https://www.artic.edu/artworks/52803",
+        "altText": {
+          "fr": "Giovanni Domenico Tiepolo d'après Giambattista Tiepolo, Énée présente son fils Ascagne à Didon, eau-forte",
+          "en": "Giovanni Domenico Tiepolo after Giambattista Tiepolo, Aeneas Introduces His Son Ascanius to Dido, etching"
+        }
+      }
+    ]
   }
 ]

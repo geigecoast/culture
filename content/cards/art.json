@@ -1339,5 +1339,95 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-016",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Goya, du peintre du roi aux Peintures noires",
+      "en": "Goya, from court painter to the Black Paintings"
+    },
+    "body": {
+      "fr": "Francisco de Goya (1746–1828) devient en 1799 premier peintre de la chambre du roi d'Espagne, mais une grave maladie l'a laissé sourd quelques années plus tôt. La même année, il publie Los Caprichos, quatre-vingts gravures qui raillent les vices et les superstitions de son temps. Témoin de la guerre contre Napoléon, il en grave les horreurs, puis couvre vers 1819–1823 les murs de sa maison près de Madrid de visions sombres, comme Saturne dévorant son fils : les Peintures noires, aujourd'hui au Prado. Il meurt en exil à Bordeaux.",
+      "en": "Francisco de Goya (1746–1828) became first painter of the chamber to the King of Spain in 1799, though a serious illness had left him deaf a few years earlier. That same year he published Los Caprichos, eighty prints mocking the vices and superstitions of his time. A witness to the war against Napoleon, he etched its horrors, then around 1819–23 covered the walls of his house near Madrid with dark visions, such as Saturn Devouring His Son: the Black Paintings, now in the Prado. He died in exile in Bordeaux."
+    },
+    "takeaway": {
+      "fr": "Le peintre des rois devenu le peintre des cauchemars.",
+      "en": "The painter of kings who became the painter of nightmares."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Où sont aujourd'hui conservées les Peintures noires ?",
+        "en": "Where are the Black Paintings kept today?"
+      },
+      "options": [
+        {
+          "fr": "Au musée du Prado",
+          "en": "In the Prado Museum"
+        },
+        {
+          "fr": "Au Louvre",
+          "en": "In the Louvre"
+        },
+        {
+          "fr": "À l'Escorial",
+          "en": "At the Escorial"
+        },
+        {
+          "fr": "À Bordeaux",
+          "en": "In Bordeaux"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Peintes sur les murs, elles furent transposées sur toile à la fin du XIXe siècle.",
+        "en": "Painted on walls, they were transferred to canvas in the late 19th century."
+      }
+    },
+    "tags": [
+      "espagne",
+      "peinture",
+      "gravure"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Francisco Goya",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Francisco-Goya"
+        },
+        {
+          "title": "Francisco de Goya",
+          "publisher": "Museo Nacional del Prado",
+          "url": "https://www.museodelprado.es"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/b2272f4e-1221-9321-6973-2d93d5babbf0/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Francisco José de Goya y Lucientes, The Sleep of Reason Produces Monsters, plate 43 from Los Caprichos, 1797/99 — Art Institute of Chicago (The Charles Deering Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/44743",
+      "altText": {
+        "fr": "Goya, Le sommeil de la raison engendre des monstres, planche 43 des Caprichos (1797–1799), eau-forte et aquatinte",
+        "en": "Goya, The Sleep of Reason Produces Monsters, plate 43 of Los Caprichos (1797–99), etching and aquatint"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/3adea549-8221-9e65-9802-55b7135a7d3a/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Francisco José de Goya y Lucientes, Francisco de Goya y Lucientes, Painter, plate one from Los Caprichos, 1797/99 — Art Institute of Chicago (The Charles Deering Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/44617",
+        "altText": {
+          "fr": "Goya, autoportrait, planche 1 des Caprichos (1797–1799)",
+          "en": "Goya, self-portrait, plate 1 of Los Caprichos (1797–99)"
+        }
+      }
+    ]
   }
 ]

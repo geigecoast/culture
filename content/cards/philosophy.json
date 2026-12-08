@@ -1093,5 +1093,68 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "ph-015",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Schopenhauer, le monde comme volonté",
+      "en": "Schopenhauer, the world as will"
+    },
+    "body": {
+      "fr": "Dans Le Monde comme volonté et comme représentation (1818), Arthur Schopenhauer (1788–1860) soutient que derrière le monde tel qu'il nous apparaît agit une volonté aveugle et insatiable. Toujours désirer, c'est toujours souffrir : la vie oscille, écrit-il, entre la douleur et l'ennui. On n'y échappe un temps que par l'art, et d'abord par la musique, puis par la compassion et le renoncement, idées qu'il rapproche de la pensée indienne. Longtemps ignoré, ce pessimisme fascinera Wagner et le jeune Nietzsche.",
+      "en": "In The World as Will and Representation (1818), Arthur Schopenhauer (1788–1860) argued that behind the world as it appears to us there works a blind, insatiable will. To desire endlessly is to suffer endlessly: life, he wrote, swings between pain and boredom. We escape it for a while only through art, music above all, then through compassion and renunciation, ideas he linked to Indian thought. Long ignored, this pessimism would fascinate Wagner and the young Nietzsche."
+    },
+    "takeaway": {
+      "fr": "La vie oscille entre la douleur et l'ennui ; la musique console.",
+      "en": "Life swings between pain and boredom; music consoles."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel art Schopenhauer place-t-il au-dessus de tous les autres ?",
+        "en": "Which art did Schopenhauer rank above all others?"
+      },
+      "options": [
+        {
+          "fr": "La peinture",
+          "en": "Painting"
+        },
+        {
+          "fr": "La musique",
+          "en": "Music"
+        },
+        {
+          "fr": "La poésie",
+          "en": "Poetry"
+        },
+        {
+          "fr": "L'architecture",
+          "en": "Architecture"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Pour lui, la musique exprime directement la volonté elle-même.",
+        "en": "For him, music directly expresses the will itself."
+      }
+    },
+    "tags": [
+      "xixe",
+      "allemagne",
+      "pessimisme"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Arthur Schopenhauer",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/schopenhauer/"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

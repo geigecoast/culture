@@ -1251,5 +1251,84 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "his-015",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "La prise de Grenade (1492)",
+      "en": "The fall of Granada (1492)"
+    },
+    "body": {
+      "fr": "Le 2 janvier 1492, après un long siège, l'émir Boabdil remet Grenade aux Rois catholiques, Isabelle de Castille et Ferdinand d'Aragon. Avec l'émirat nasride, héritier de l'Alhambra, disparaît le dernier État musulman de la péninsule Ibérique : la Reconquista s'achève. Les capitulations garantissaient aux musulmans la liberté de culte, promesse bientôt rompue par des conversions forcées. La même année, les Juifs sont expulsés d'Espagne et Christophe Colomb, financé par Isabelle, atteint l'Amérique.",
+      "en": "On 2 January 1492, after a long siege, Emir Boabdil handed Granada over to the Catholic Monarchs, Isabella of Castile and Ferdinand of Aragon. With the Nasrid emirate, builder of the Alhambra, the last Muslim state in the Iberian Peninsula disappeared: the Reconquista was over. The terms of surrender guaranteed Muslims freedom of worship, a promise soon broken by forced conversions. That same year the Jews were expelled from Spain and Christopher Columbus, funded by Isabella, reached America."
+    },
+    "takeaway": {
+      "fr": "1492 : la fin d'al-Andalus et le début d'un empire.",
+      "en": "1492: the end of al-Andalus and the start of an empire."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel souverain remit les clés de Grenade en 1492 ?",
+        "en": "Which ruler handed over Granada in 1492?"
+      },
+      "options": [
+        {
+          "fr": "Saladin",
+          "en": "Saladin"
+        },
+        {
+          "fr": "Boabdil",
+          "en": "Boabdil"
+        },
+        {
+          "fr": "Abd al-Rahman III",
+          "en": "Abd al-Rahman III"
+        },
+        {
+          "fr": "Almanzor",
+          "en": "Almanzor"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Boabdil, ou Muhammad XII, fut le dernier émir nasride.",
+        "en": "Boabdil, or Muhammad XII, was the last Nasrid emir."
+      }
+    },
+    "tags": [
+      "espagne",
+      "xve",
+      "al-andalus"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Granada",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Granada-Spain"
+        },
+        {
+          "title": "Reconquista",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Reconquista"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/98366f9a-0aae-b524-d49c-310521f2401b/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Probably Emirate of Granada (present-day southern Spain), Fragment with Nasrid Coat of Arms, Nasrid Dynasty (ruled 1232–1492), about 1400 — Art Institute of Chicago (Purchased with funds provided by Mrs. Edwin A. Seipp)",
+      "sourcePage": "https://www.artic.edu/artworks/71762",
+      "altText": {
+        "fr": "Fragment de soie aux armes des Nasrides, émirat de Grenade (vers 1400)",
+        "en": "Silk fragment with the Nasrid coat of arms, Emirate of Granada (c. 1400)"
+      }
+    },
+    "gallery": []
   }
 ]

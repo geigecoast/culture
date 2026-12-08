@@ -1235,5 +1235,89 @@
       "year": "1688",
       "originalTitle": "Les Caractères ou les Mœurs de ce siècle"
     }
+  },
+  {
+    "id": "bk-016",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Érasme, Éloge de la folie",
+      "en": "Erasmus, The Praise of Folly"
+    },
+    "body": {
+      "fr": "Écrit en 1509 chez son ami Thomas More, en Angleterre, et publié en 1511, l'Éloge de la folie d'Érasme est un éclat de rire humaniste. C'est la Folie elle-même qui parle : elle se vante de gouverner le monde et passe en revue théologiens, moines, princes et papes, tous ses fidèles serviteurs. Le titre latin, Moriae Encomium, joue sur le nom de More. Érasme écrira aussi, en 1516, L'Institution du prince chrétien pour le futur Charles Quint, contre-point grave au Prince de Machiavel.",
+      "en": "Written in 1509 at the home of his friend Thomas More in England, and published in 1511, Erasmus's Praise of Folly is a burst of humanist laughter. It is Folly herself who speaks: she boasts of ruling the world and reviews theologians, monks, princes and popes, all her faithful servants. The Latin title, Moriae Encomium, puns on More's name. In 1516 Erasmus also wrote The Education of a Christian Prince for the future Charles V, a sober counterpoint to Machiavelli's Prince."
+    },
+    "takeaway": {
+      "fr": "Faire parler la Folie pour dire leurs vérités aux puissants.",
+      "en": "Letting Folly speak, to tell the powerful some home truths."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui prend la parole dans l'Éloge de la folie ?",
+        "en": "Who speaks in The Praise of Folly?"
+      },
+      "options": [
+        {
+          "fr": "Érasme lui-même",
+          "en": "Erasmus himself"
+        },
+        {
+          "fr": "Thomas More",
+          "en": "Thomas More"
+        },
+        {
+          "fr": "La Folie en personne",
+          "en": "Folly herself"
+        },
+        {
+          "fr": "Un moine repenti",
+          "en": "A repentant monk"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Le livre est un long discours de la Folie à sa propre gloire.",
+        "en": "The book is a long speech by Folly in her own praise."
+      }
+    },
+    "tags": [
+      "renaissance",
+      "humanisme",
+      "pouvoir"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Desiderius Erasmus",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Desiderius-Erasmus"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Érasme",
+      "year": "1511",
+      "originalTitle": "Moriae Encomium"
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/4d06856a-ba89-07fa-68eb-2305246394c2/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Albrecht Dürer, Erasmus of Rotterdam, 1526 — Art Institute of Chicago (Bequest of Mrs. Potter Palmer, Jr.)",
+      "sourcePage": "https://www.artic.edu/artworks/4118",
+      "altText": {
+        "fr": "Albrecht Dürer, Érasme de Rotterdam (1526), gravure",
+        "en": "Albrecht Dürer, Erasmus of Rotterdam (1526), engraving"
+      }
+    },
+    "gallery": []
   }
 ]
