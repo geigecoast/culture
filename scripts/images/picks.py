@@ -110,6 +110,9 @@ CARDS = {
              ("aic", 44617, "Goya, autoportrait, planche 1 des Caprichos (1797–1799)", "Goya, self-portrait, plate 1 of Los Caprichos (1797–99)")],
  "bk-016": [("aic", 4118, "Albrecht Dürer, Érasme de Rotterdam (1526), gravure", "Albrecht Dürer, Erasmus of Rotterdam (1526), engraving")],
  "his-015": [("aic", 71762, "Fragment de soie aux armes des Nasrides, émirat de Grenade (vers 1400)", "Silk fragment with the Nasrid coat of arms, Emirate of Granada (c. 1400)")],
+ "his-016": [("aic", 110135, "Médaille pontificale de Clément VII (1523–1534), bronze", "Papal medal of Clement VII (1523–34), bronze"),
+             ("aic", 111870, "Alexander Cozens, Le château Saint-Ange (1746), eau-forte", "Alexander Cozens, Castel Sant'Angelo (1746), etching")],
+ "pol-016": [("aic", 17962, "Louis Léopold Boilly, Les Arcades du Palais-Royal (vers 1804) ; le Conseil d'État siège au Palais-Royal", "Louis Léopold Boilly, The Arcades at the Palais-Royal (c. 1804); the Conseil d'État sits in the Palais-Royal")],
  "mus-015": [("aic", 55490, "Artiste français anonyme, Didon abandonnée par Énée (vers 1650), sanguine", "Unknown French artist, Dido Abandoned by Aeneas (c. 1650), red chalk"),
              ("aic", 52803, "Giovanni Domenico Tiepolo d'après Giambattista Tiepolo, Énée présente son fils Ascagne à Didon, eau-forte", "Giovanni Domenico Tiepolo after Giambattista Tiepolo, Aeneas Introduces His Son Ascanius to Dido, etching")],
 }

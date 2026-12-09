@@ -1223,5 +1223,73 @@
         }
       }
     ]
+  },
+  {
+    "id": "mus-016",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Gluck et la réforme de l'opéra",
+      "en": "Gluck and the reform of opera"
+    },
+    "body": {
+      "fr": "Lassé des opéras où la virtuosité des chanteurs prime tout, Christoph Willibald Gluck (1714–1787) veut que la musique serve le drame. Son Orfeo ed Euridice, créé à Vienne en 1762 sur un livret de Calzabigi, frappe par sa simplicité ; la préface d'Alceste en fait un manifeste. À Paris, à partir d'Iphigénie en Aulide (1774), ses tragédies déchaînent une querelle entre « gluckistes » et partisans de l'Italien Piccinni. Berlioz et Wagner se réclameront de lui.",
+      "en": "Weary of operas in which singers' virtuosity outweighed everything, Christoph Willibald Gluck (1714–1787) wanted music to serve the drama. His Orfeo ed Euridice, first performed in Vienna in 1762 to a libretto by Calzabigi, was striking in its simplicity; the preface to Alceste turned it into a manifesto. In Paris, from Iphigénie en Aulide (1774) onwards, his tragedies set off a quarrel between “Gluckists” and supporters of the Italian Piccinni. Berlioz and Wagner would claim him as a forebear."
+    },
+    "takeaway": {
+      "fr": "Rendre l'opéra au drame, contre le culte de la voix.",
+      "en": "Giving opera back to drama, against the cult of the voice."
+    },
+    "quiz": {
+      "question": {
+        "fr": "À quel compositeur italien les Parisiens opposèrent-ils Gluck ?",
+        "en": "Which Italian composer did Parisians set against Gluck?"
+      },
+      "options": [
+        {
+          "fr": "Pergolèse",
+          "en": "Pergolesi"
+        },
+        {
+          "fr": "Vivaldi",
+          "en": "Vivaldi"
+        },
+        {
+          "fr": "Piccinni",
+          "en": "Piccinni"
+        },
+        {
+          "fr": "Scarlatti",
+          "en": "Scarlatti"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "La querelle des gluckistes et des piccinnistes agita Paris dans les années 1770.",
+        "en": "The quarrel between Gluckists and Piccinnists stirred Paris in the 1770s."
+      }
+    },
+    "tags": [
+      "classique",
+      "opéra",
+      "vienne"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Christoph Willibald Gluck",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Christoph-Willibald-Gluck"
+        },
+        {
+          "title": "Gluck",
+          "publisher": "Philharmonie de Paris",
+          "url": "https://philharmoniedeparis.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

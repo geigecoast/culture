@@ -1156,5 +1156,68 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "ph-016",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Pic de la Mirandole, la dignité de l'homme",
+      "en": "Pico della Mirandola, the dignity of man"
+    },
+    "body": {
+      "fr": "En 1486, le jeune humaniste Jean Pic de la Mirandole (1463–1494) propose de débattre publiquement à Rome de neuf cents thèses empruntées à toutes les traditions, de Platon à la Kabbale. Le pape Innocent VIII suspend la dispute et condamne plusieurs thèses. Le discours prévu pour l'ouvrir, connu sous le titre De la dignité de l'homme, est devenu le manifeste de la Renaissance : Dieu n'a assigné à l'homme aucune place fixe, il peut s'abaisser jusqu'aux bêtes ou s'élever jusqu'au divin.",
+      "en": "In 1486 the young humanist Giovanni Pico della Mirandola (1463–1494) proposed to debate publicly in Rome nine hundred theses drawn from every tradition, from Plato to the Kabbalah. Pope Innocent VIII suspended the disputation and condemned several theses. The speech meant to open it, known as the Oration on the Dignity of Man, became the manifesto of the Renaissance: God assigned man no fixed place; he can sink to the level of beasts or rise to the divine."
+    },
+    "takeaway": {
+      "fr": "L'homme n'a pas de nature fixe : il se fait lui-même.",
+      "en": "Man has no fixed nature: he makes himself."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Combien de thèses Pic voulait-il défendre à Rome ?",
+        "en": "How many theses did Pico want to defend in Rome?"
+      },
+      "options": [
+        {
+          "fr": "Quatre-vingt-quinze",
+          "en": "Ninety-five"
+        },
+        {
+          "fr": "Neuf cents",
+          "en": "Nine hundred"
+        },
+        {
+          "fr": "Douze",
+          "en": "Twelve"
+        },
+        {
+          "fr": "Trois cents",
+          "en": "Three hundred"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Les 95 thèses sont celles de Luther, en 1517.",
+        "en": "The 95 theses are Luther's, from 1517."
+      }
+    },
+    "tags": [
+      "renaissance",
+      "italie",
+      "humanisme"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Giovanni Pico della Mirandola",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/pico-della-mirandola/"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

@@ -1330,5 +1330,95 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "his-016",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "Le sac de Rome (1527)",
+      "en": "The Sack of Rome (1527)"
+    },
+    "body": {
+      "fr": "Le 6 mai 1527, les troupes impériales de Charles Quint, impayées et mutinées, parmi lesquelles de nombreux lansquenets allemands acquis à Luther, prennent d'assaut Rome ; leur chef, le connétable de Bourbon, est tué au pied des murailles. Le pape Clément VII se réfugie au château Saint-Ange, tandis que la garde suisse se sacrifie pour couvrir sa fuite. Pendant des mois, la ville est pillée. Le sac marque la fin de l'âge d'or de la Renaissance romaine ; chaque 6 mai, les nouvelles recrues de la garde suisse prêtent serment en mémoire de ce jour.",
+      "en": "On 6 May 1527, the imperial troops of Charles V, unpaid and mutinous, among them many German Landsknechte won over to Luther, stormed Rome; their commander, the Constable of Bourbon, was killed at the foot of the walls. Pope Clement VII took refuge in Castel Sant'Angelo while the Swiss Guard sacrificed itself to cover his flight. For months the city was plundered. The sack marked the end of the golden age of the Roman Renaissance; every 6 May, new Swiss Guard recruits take their oath in memory of that day."
+    },
+    "takeaway": {
+      "fr": "Le jour où l'armée d'un empereur catholique pilla la ville du pape.",
+      "en": "The day a Catholic emperor's army plundered the Pope's city."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Où le pape Clément VII se réfugia-t-il ?",
+        "en": "Where did Pope Clement VII take refuge?"
+      },
+      "options": [
+        {
+          "fr": "Au palais du Latran",
+          "en": "In the Lateran Palace"
+        },
+        {
+          "fr": "Au château Saint-Ange",
+          "en": "In Castel Sant'Angelo"
+        },
+        {
+          "fr": "À Avignon",
+          "en": "In Avignon"
+        },
+        {
+          "fr": "À Castel Gandolfo",
+          "en": "At Castel Gandolfo"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Un passage fortifié, le Passetto, relie le Vatican au château.",
+        "en": "A fortified passage, the Passetto, links the Vatican to the castle."
+      }
+    },
+    "tags": [
+      "renaissance",
+      "rome",
+      "xvie"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Sack of Rome",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Sack-of-Rome-1527"
+        },
+        {
+          "title": "La Garde suisse pontificale",
+          "publisher": "Saint-Siège",
+          "url": "https://www.vatican.va"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/cc7fffd7-4969-788d-5164-ef864535ae72/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Italian, Papal Medal of Clement VII, 1523/34 — Art Institute of Chicago (Gift of William F. Dunham)",
+      "sourcePage": "https://www.artic.edu/artworks/110135",
+      "altText": {
+        "fr": "Médaille pontificale de Clément VII (1523–1534), bronze",
+        "en": "Papal medal of Clement VII (1523–34), bronze"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/3c7551e6-1876-8613-989c-8fe72e4f5d1e/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Alexander Cozens, Castel Sant'Angelo, 1746 — Art Institute of Chicago (Everett D. Graff Endowment)",
+        "sourcePage": "https://www.artic.edu/artworks/111870",
+        "altText": {
+          "fr": "Alexander Cozens, Le château Saint-Ange (1746), eau-forte",
+          "en": "Alexander Cozens, Castel Sant'Angelo (1746), etching"
+        }
+      }
+    ]
   }
 ]

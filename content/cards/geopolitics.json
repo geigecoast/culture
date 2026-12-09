@@ -1073,5 +1073,74 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-07"
+  },
+  {
+    "id": "geo-016",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le Svalbard et le traité de 1920",
+      "en": "Svalbard and the 1920 Treaty"
+    },
+    "body": {
+      "fr": "Archipel arctique situé à mi-chemin entre la Norvège continentale et le pôle Nord, le Svalbard relève de la souveraineté norvégienne en vertu du traité signé à Paris en 1920. Ce traité garantit pourtant aux ressortissants de tous les États signataires un droit égal à y pêcher, chasser ou exploiter les mines : la Russie y extrait ainsi du charbon à Barentsburg. Il interdit aussi d'y installer des bases navales ou des fortifications. Entre souveraineté nationale et droits partagés, l'archipel est un poste d'observation des rivalités arctiques.",
+      "en": "An Arctic archipelago halfway between mainland Norway and the North Pole, Svalbard falls under Norwegian sovereignty by virtue of the treaty signed in Paris in 1920. Yet the treaty guarantees nationals of every signatory state an equal right to fish, hunt or mine there: Russia thus extracts coal at Barentsburg. It also forbids naval bases or fortifications. Between national sovereignty and shared rights, the archipelago is a vantage point on Arctic rivalries."
+    },
+    "takeaway": {
+      "fr": "Une souveraineté norvégienne, des droits partagés.",
+      "en": "Norwegian sovereignty, shared rights."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel pays exerce sa souveraineté sur le Svalbard ?",
+        "en": "Which country holds sovereignty over Svalbard?"
+      },
+      "options": [
+        {
+          "fr": "Le Danemark",
+          "en": "Denmark"
+        },
+        {
+          "fr": "La Russie",
+          "en": "Russia"
+        },
+        {
+          "fr": "L'Islande",
+          "en": "Iceland"
+        },
+        {
+          "fr": "La Norvège",
+          "en": "Norway"
+        }
+      ],
+      "answerIndex": 3,
+      "explanation": {
+        "fr": "Le Danemark exerce, lui, sa souveraineté sur le Groenland.",
+        "en": "Denmark, for its part, holds sovereignty over Greenland."
+      }
+    },
+    "tags": [
+      "arctique",
+      "norvège",
+      "droit international"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Svalbard",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Svalbard"
+        },
+        {
+          "title": "The Governor of Svalbard",
+          "publisher": "Sysselmesteren på Svalbard",
+          "url": "https://www.sysselmesteren.no"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-09"
   }
 ]

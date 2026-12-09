@@ -1117,5 +1117,84 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-016",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le Conseil d'État",
+      "en": "The Conseil d'État"
+    },
+    "body": {
+      "fr": "Créé par Bonaparte en 1799 et installé au Palais-Royal, le Conseil d'État joue un double rôle. Il conseille le gouvernement, qui doit le consulter sur les projets de loi et certains décrets ; et il est la plus haute juridiction administrative, qui juge en dernier ressort les litiges entre les citoyens et l'administration. Certains critiquent ce cumul des fonctions de conseiller et de juge ; ses défenseurs répondent que ces fonctions sont exercées par des formations distinctes et que l'institution a forgé une grande partie du droit administratif français.",
+      "en": "Created by Bonaparte in 1799 and housed in the Palais-Royal, the Conseil d'État plays a double role. It advises the government, which must consult it on bills and certain decrees; and it is the highest administrative court, ruling in the last instance on disputes between citizens and the administration. Some criticise this combination of adviser and judge; its defenders reply that the two functions are carried out by separate formations and that the institution shaped much of French administrative law."
+    },
+    "takeaway": {
+      "fr": "Conseiller du gouvernement et juge de l'administration.",
+      "en": "Adviser to the government and judge of the administration."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui a créé le Conseil d'État sous sa forme moderne ?",
+        "en": "Who created the Conseil d'État in its modern form?"
+      },
+      "options": [
+        {
+          "fr": "Bonaparte",
+          "en": "Bonaparte"
+        },
+        {
+          "fr": "Louis XIV",
+          "en": "Louis XIV"
+        },
+        {
+          "fr": "Napoléon III",
+          "en": "Napoleon III"
+        },
+        {
+          "fr": "Charles de Gaulle",
+          "en": "Charles de Gaulle"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Il fut institué par la Constitution de l'an VIII, en 1799.",
+        "en": "It was established by the Constitution of Year VIII, in 1799."
+      }
+    },
+    "tags": [
+      "france",
+      "institutions",
+      "droit"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Le Conseil d'État",
+          "publisher": "Conseil d'État",
+          "url": "https://www.conseil-etat.fr"
+        },
+        {
+          "title": "Vie publique",
+          "publisher": "Direction de l'information légale et administrative",
+          "url": "https://www.vie-publique.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/eb81c47b-2419-2dfd-cc0c-521cb2578a29/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Louis Léopold Boilly, The Arcades at the Palais-Royal, c. 1804 — Art Institute of Chicago (Worcester Sketch Fund)",
+      "sourcePage": "https://www.artic.edu/artworks/17962",
+      "altText": {
+        "fr": "Louis Léopold Boilly, Les Arcades du Palais-Royal (vers 1804) ; le Conseil d'État siège au Palais-Royal",
+        "en": "Louis Léopold Boilly, The Arcades at the Palais-Royal (c. 1804); the Conseil d'État sits in the Palais-Royal"
+      }
+    },
+    "gallery": []
   }
 ]
