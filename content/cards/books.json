@@ -1319,5 +1319,78 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "bk-017",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Plutarque, Vies parallèles",
+      "en": "Plutarch, Parallel Lives"
+    },
+    "body": {
+      "fr": "Grec de Chéronée et prêtre à Delphes, Plutarque (vers 46 – après 119) compose sous l'Empire romain des Vies parallèles qui mettent en regard un Grec et un Romain illustres : Alexandre et César, Démosthène et Cicéron. Il s'attache moins aux batailles qu'aux caractères, aux vertus et aux vices des hommes de pouvoir. Traduites en français par Jacques Amyot en 1559, admirées par Montaigne, elles inspirent, par la traduction anglaise de North, les tragédies romaines de Shakespeare.",
+      "en": "A Greek from Chaeronea and a priest at Delphi, Plutarch (c. 46 – after 119) wrote, under the Roman Empire, Parallel Lives that set an illustrious Greek beside a Roman: Alexander and Caesar, Demosthenes and Cicero. He cared less for battles than for character, for the virtues and vices of powerful men. Translated into French by Jacques Amyot in 1559 and admired by Montaigne, they inspired, through North's English translation, Shakespeare's Roman tragedies."
+    },
+    "takeaway": {
+      "fr": "Le grand miroir des hommes de pouvoir de l'Antiquité.",
+      "en": "The great mirror of the powerful men of Antiquity."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui traduisit les Vies parallèles en français en 1559 ?",
+        "en": "Who translated the Parallel Lives into French in 1559?"
+      },
+      "options": [
+        {
+          "fr": "Jacques Amyot",
+          "en": "Jacques Amyot"
+        },
+        {
+          "fr": "Montaigne",
+          "en": "Montaigne"
+        },
+        {
+          "fr": "Rabelais",
+          "en": "Rabelais"
+        },
+        {
+          "fr": "Joachim du Bellay",
+          "en": "Joachim du Bellay"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Montaigne admirait cette traduction et en fit son livre de chevet.",
+        "en": "Montaigne admired this translation and kept it at his bedside."
+      }
+    },
+    "tags": [
+      "antiquité",
+      "pouvoir",
+      "biographie"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Plutarch",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Plutarch"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Plutarque",
+      "year": "vers 100",
+      "originalTitle": "Βίοι Παράλληλοι"
+    }
   }
 ]

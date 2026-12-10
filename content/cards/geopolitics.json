@@ -1142,5 +1142,74 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-09"
+  },
+  {
+    "id": "geo-017",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Chypre, l'île divisée",
+      "en": "Cyprus, the divided island"
+    },
+    "body": {
+      "fr": "Indépendante du Royaume-Uni depuis 1960, Chypre est divisée depuis 1974 : après un coup d'État soutenu par la junte d'Athènes, qui visait l'union avec la Grèce, la Turquie intervient et occupe le nord de l'île. Ankara y voit une opération de protection des Chypriotes turcs ; la République de Chypre et la plupart des États, une occupation. La « République turque de Chypre du Nord », proclamée en 1983, n'est reconnue que par la Turquie, et une zone tampon de l'ONU sépare les deux parties. En 2004, le plan Annan de réunification est approuvé par les Chypriotes turcs mais rejeté par les Chypriotes grecs ; l'île entre dans l'Union européenne la même année.",
+      "en": "Independent from the United Kingdom since 1960, Cyprus has been divided since 1974: after a coup backed by the junta in Athens, which sought union with Greece, Turkey intervened and occupied the north of the island. Ankara sees it as an operation to protect the Turkish Cypriots; the Republic of Cyprus and most states, as an occupation. The “Turkish Republic of Northern Cyprus”, proclaimed in 1983, is recognised only by Turkey, and a UN buffer zone separates the two sides. In 2004 the Annan reunification plan was approved by Turkish Cypriots but rejected by Greek Cypriots; the island joined the European Union that same year."
+    },
+    "takeaway": {
+      "fr": "La dernière capitale divisée d'Europe : Nicosie.",
+      "en": "Europe's last divided capital: Nicosia."
+    },
+    "quiz": {
+      "question": {
+        "fr": "En 2004, quelle communauté rejeta le plan Annan par référendum ?",
+        "en": "In 2004, which community rejected the Annan Plan by referendum?"
+      },
+      "options": [
+        {
+          "fr": "Les Chypriotes turcs",
+          "en": "The Turkish Cypriots"
+        },
+        {
+          "fr": "Les Chypriotes grecs",
+          "en": "The Greek Cypriots"
+        },
+        {
+          "fr": "Les deux communautés",
+          "en": "Both communities"
+        },
+        {
+          "fr": "Aucune : il n'y eut pas de vote",
+          "en": "Neither: there was no vote"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Les Chypriotes turcs l'avaient approuvé.",
+        "en": "The Turkish Cypriots had approved it."
+      }
+    },
+    "tags": [
+      "méditerranée",
+      "turquie",
+      "europe"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Cyprus",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Cyprus"
+        },
+        {
+          "title": "UNFICYP",
+          "publisher": "Nations unies",
+          "url": "https://unficyp.unmissions.org"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-10"
   }
 ]

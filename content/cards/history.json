@@ -1420,5 +1420,73 @@
         }
       }
     ]
+  },
+  {
+    "id": "his-017",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "Azincourt (1415)",
+      "en": "Agincourt (1415)"
+    },
+    "body": {
+      "fr": "Le 25 octobre 1415, en Artois, l'armée épuisée d'Henri V d'Angleterre affronte une armée française bien plus nombreuse. Sur un champ labouré détrempé, les chevaliers français, lourdement armés, s'enlisent sous les flèches des archers anglais ; la fleur de la noblesse française est tuée ou capturée. Le poète Charles d'Orléans, fait prisonnier, passera vingt-cinq ans en Angleterre. Cinq ans plus tard, le traité de Troyes fait d'Henri V l'héritier du trône de France ; Shakespeare immortalisera la bataille dans Henri V.",
+      "en": "On 25 October 1415, in Artois, the exhausted army of Henry V of England faced a far larger French army. On a sodden ploughed field the heavily armoured French knights floundered under the arrows of the English archers; the flower of the French nobility was killed or captured. The poet Charles d'Orléans, taken prisoner, would spend twenty-five years in England. Five years later the Treaty of Troyes made Henry V heir to the throne of France; Shakespeare immortalised the battle in Henry V."
+    },
+    "takeaway": {
+      "fr": "La boue et l'arc long contre la chevalerie.",
+      "en": "Mud and the longbow against chivalry."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel roi d'Angleterre l'emporte à Azincourt ?",
+        "en": "Which English king won at Agincourt?"
+      },
+      "options": [
+        {
+          "fr": "Édouard III",
+          "en": "Edward III"
+        },
+        {
+          "fr": "Richard II",
+          "en": "Richard II"
+        },
+        {
+          "fr": "Henri V",
+          "en": "Henry V"
+        },
+        {
+          "fr": "Henri VIII",
+          "en": "Henry VIII"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Édouard III avait, lui, vaincu à Crécy en 1346.",
+        "en": "Edward III had won at Crécy in 1346."
+      }
+    },
+    "tags": [
+      "moyen âge",
+      "guerre de cent ans",
+      "angleterre"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Battle of Agincourt",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Battle-of-Agincourt"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

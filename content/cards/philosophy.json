@@ -1219,5 +1219,90 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "ph-017",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Saint Augustin, des Confessions à la Cité de Dieu",
+      "en": "Saint Augustine, from the Confessions to the City of God"
+    },
+    "body": {
+      "fr": "Né en 354 à Thagaste, en Afrique romaine, Augustin est professeur de rhétorique quand il se convertit au christianisme à Milan, en 386, sous l'influence de l'évêque Ambroise. Devenu évêque d'Hippone, il raconte dans ses Confessions son itinéraire intérieur : c'est la première grande autobiographie de l'Occident. Après le sac de Rome par Alaric en 410, il écrit La Cité de Dieu, qui distingue la cité terrestre, fondée sur l'amour de soi, et la cité céleste, fondée sur l'amour de Dieu. Il meurt en 430 pendant le siège d'Hippone par les Vandales.",
+      "en": "Born in 354 at Thagaste in Roman Africa, Augustine was a teacher of rhetoric when he converted to Christianity in Milan in 386, under the influence of Bishop Ambrose. Having become Bishop of Hippo, he told his inner journey in the Confessions: the first great autobiography of the West. After Alaric's sack of Rome in 410 he wrote The City of God, which distinguishes the earthly city, founded on love of self, from the heavenly city, founded on love of God. He died in 430 during the Vandal siege of Hippo."
+    },
+    "takeaway": {
+      "fr": "Deux amours ont fait deux cités.",
+      "en": "Two loves have made two cities."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel événement pousse Augustin à écrire La Cité de Dieu ?",
+        "en": "What event prompted Augustine to write The City of God?"
+      },
+      "options": [
+        {
+          "fr": "La conversion de Constantin",
+          "en": "Constantine's conversion"
+        },
+        {
+          "fr": "Le sac de Rome par Alaric en 410",
+          "en": "Alaric's sack of Rome in 410"
+        },
+        {
+          "fr": "Le concile de Nicée",
+          "en": "The Council of Nicaea"
+        },
+        {
+          "fr": "La chute de Constantinople",
+          "en": "The fall of Constantinople"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Les païens accusaient le christianisme d'avoir affaibli Rome.",
+        "en": "Pagans blamed Christianity for weakening Rome."
+      }
+    },
+    "tags": [
+      "antiquité",
+      "afrique romaine",
+      "foi"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Saint Augustine",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/augustine/"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/c8111709-059f-0a65-cc42-a7bee4cfd79e/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Matteo di Giovanni (Italian, c. 1430–1495), Saint Augustine's Vision of Saints Jerome and John the Baptist, 1476 — Art Institute of Chicago (Mr. and Mrs. Martin A. Ryerson Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/16183",
+      "altText": {
+        "fr": "Matteo di Giovanni, La Vision de saint Augustin (1476)",
+        "en": "Matteo di Giovanni, Saint Augustine's Vision of Saints Jerome and John the Baptist (1476)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/68ffbc67-05a4-397c-cca3-9da6ab40e017/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Paolo Veneziano (Italian, active 1333–1358), Saints Augustine and Peter, c. 1350 — Art Institute of Chicago (Gift of Mrs. Charles V. Hickox)",
+        "sourcePage": "https://www.artic.edu/artworks/8034",
+        "altText": {
+          "fr": "Paolo Veneziano, Saint Augustin et saint Pierre (vers 1350)",
+          "en": "Paolo Veneziano, Saints Augustine and Peter (c. 1350)"
+        }
+      }
+    ]
   }
 ]
