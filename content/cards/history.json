@@ -1488,5 +1488,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "his-018",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "Le sacre de Napoléon (1804)",
+      "en": "Napoleon's coronation (1804)"
+    },
+    "body": {
+      "fr": "Le 2 décembre 1804, à Notre-Dame de Paris, Napoléon Bonaparte est sacré empereur des Français en présence du pape Pie VII, venu de Rome pour l'occasion. Au moment décisif, il se couronne lui-même, puis couronne l'impératrice Joséphine : il ne doit son pouvoir qu'à lui-même. Le peintre Jacques-Louis David immortalise la scène dans une toile immense, aujourd'hui au Louvre, où il choisit de montrer le couronnement de Joséphine. Un an plus tard, jour pour jour, l'empereur triomphe à Austerlitz.",
+      "en": "On 2 December 1804, in Notre-Dame de Paris, Napoleon Bonaparte was crowned Emperor of the French in the presence of Pope Pius VII, who had come from Rome for the occasion. At the decisive moment he crowned himself, then crowned the Empress Joséphine: he owed his power to no one but himself. The painter Jacques-Louis David immortalised the scene in an immense canvas, now in the Louvre, in which he chose to show Joséphine's coronation. A year later to the day, the Emperor triumphed at Austerlitz."
+    },
+    "takeaway": {
+      "fr": "Un empereur qui se couronne lui-même.",
+      "en": "An emperor who crowns himself."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui posa la couronne sur la tête de Napoléon ?",
+        "en": "Who placed the crown on Napoleon's head?"
+      },
+      "options": [
+        {
+          "fr": "Le pape Pie VII",
+          "en": "Pope Pius VII"
+        },
+        {
+          "fr": "Napoléon lui-même",
+          "en": "Napoleon himself"
+        },
+        {
+          "fr": "L'archevêque de Paris",
+          "en": "The Archbishop of Paris"
+        },
+        {
+          "fr": "Joséphine",
+          "en": "Joséphine"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Le pape bénit, mais l'empereur se couronna seul.",
+        "en": "The Pope blessed, but the Emperor crowned himself."
+      }
+    },
+    "tags": [
+      "xixe",
+      "france",
+      "empire"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Napoleon I",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Napoleon-I"
+        },
+        {
+          "title": "Le Sacre de Napoléon",
+          "publisher": "Musée du Louvre",
+          "url": "https://www.louvre.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

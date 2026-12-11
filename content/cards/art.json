@@ -1519,5 +1519,95 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-018",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Velázquez, Les Ménines",
+      "en": "Velázquez, Las Meninas"
+    },
+    "body": {
+      "fr": "Peintre de la cour de Philippe IV d'Espagne pendant près de quarante ans, Diego Velázquez (1599–1660) achève en 1656 Les Ménines, aujourd'hui au Prado. Au centre, l'infante Marguerite entourée de ses demoiselles d'honneur, les « meninas », et de deux nains ; à gauche, le peintre lui-même devant sa toile ; au fond, un miroir reflète le roi et la reine, qui se tiennent là où nous sommes. Qui regarde qui ? Ce jeu vertigineux a fasciné les peintres, jusqu'à Picasso qui en tira en 1957 une série de cinquante-huit variations.",
+      "en": "Court painter to Philip IV of Spain for nearly forty years, Diego Velázquez (1599–1660) completed Las Meninas in 1656; it hangs today in the Prado. In the centre, the Infanta Margarita surrounded by her maids of honour, the “meninas”, and two dwarfs; on the left, the painter himself before his canvas; at the back, a mirror reflects the King and Queen, who stand where we stand. Who is looking at whom? This dizzying game has fascinated painters, down to Picasso, who drew from it a series of fifty-eight variations in 1957."
+    },
+    "takeaway": {
+      "fr": "Un tableau où le spectateur prend la place du roi.",
+      "en": "A painting in which the viewer takes the King's place."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Que montre le miroir au fond des Ménines ?",
+        "en": "What does the mirror at the back of Las Meninas show?"
+      },
+      "options": [
+        {
+          "fr": "Le peintre",
+          "en": "The painter"
+        },
+        {
+          "fr": "L'infante",
+          "en": "The Infanta"
+        },
+        {
+          "fr": "Le roi et la reine",
+          "en": "The King and Queen"
+        },
+        {
+          "fr": "Un dieu antique",
+          "en": "An ancient god"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Le couple royal pose, semble-t-il, là où se tient le spectateur.",
+        "en": "The royal couple seem to be posing where the viewer stands."
+      }
+    },
+    "tags": [
+      "baroque",
+      "espagne",
+      "peinture"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Diego Velázquez",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Diego-Velazquez"
+        },
+        {
+          "title": "Las Meninas",
+          "publisher": "Museo Nacional del Prado",
+          "url": "https://www.museodelprado.es"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/68452725-eba5-06e3-46d2-50c678a5d672/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Diego Velázquez (Spanish, 1599–1660), Kitchen Scene, 1618–20 — Art Institute of Chicago (Robert A. Waller Memorial Fund)",
+      "sourcePage": "https://www.artic.edu/artworks/21934",
+      "altText": {
+        "fr": "Diego Velázquez, Scène de cuisine (1618–1620)",
+        "en": "Diego Velázquez, Kitchen Scene (1618–20)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/da3e9da7-09ed-412c-16b0-8ceedd38571f/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Diego Velázquez (Spanish, 1599–1660), Saint John the Baptist in the Wilderness, c. 1622 — Art Institute of Chicago (Gift of Barbara Deering Danielson)",
+        "sourcePage": "https://www.artic.edu/artworks/6831",
+        "altText": {
+          "fr": "Diego Velázquez, Saint Jean-Baptiste au désert (vers 1622)",
+          "en": "Diego Velázquez, Saint John the Baptist in the Wilderness (c. 1622)"
+        }
+      }
+    ]
   }
 ]

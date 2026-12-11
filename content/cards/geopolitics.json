@@ -1211,5 +1211,80 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-10"
+  },
+  {
+    "id": "geo-018",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le Cachemire, région disputée",
+      "en": "Kashmir, a disputed region"
+    },
+    "body": {
+      "fr": "En 1947, lors de la partition de l'Inde britannique, le maharaja du Cachemire, à majorité musulmane, rattache son État à l'Inde alors que des combattants venus du Pakistan l'envahissent. Depuis, la région est partagée et disputée : l'Inde et le Pakistan s'y sont affrontés en 1947, en 1965 et en 1999, et la Chine en contrôle une partie, l'Aksai Chin. New Delhi tient le rattachement pour légal ; Islamabad réclame l'autodétermination promise par des résolutions de l'ONU. En 2019, l'Inde a supprimé l'autonomie particulière de sa partie du territoire.",
+      "en": "In 1947, at the partition of British India, the Maharaja of Muslim-majority Kashmir joined his state to India as fighters from Pakistan invaded it. Ever since, the region has been divided and disputed: India and Pakistan fought over it in 1947, 1965 and 1999, and China controls part of it, Aksai Chin. New Delhi regards the accession as legal; Islamabad calls for the self-determination promised by UN resolutions. In 2019 India abolished the special autonomy of its part of the territory."
+    },
+    "takeaway": {
+      "fr": "Une frontière disputée entre trois puissances nucléaires.",
+      "en": "A border disputed between three nuclear powers."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Comment s'appelle la ligne qui sépare les zones indienne et pakistanaise du Cachemire ?",
+        "en": "What is the line dividing the Indian- and Pakistani-held parts of Kashmir called?"
+      },
+      "options": [
+        {
+          "fr": "La ligne Durand",
+          "en": "The Durand Line"
+        },
+        {
+          "fr": "La ligne de contrôle",
+          "en": "The Line of Control"
+        },
+        {
+          "fr": "La ligne McMahon",
+          "en": "The McMahon Line"
+        },
+        {
+          "fr": "La ligne Radcliffe",
+          "en": "The Radcliffe Line"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Elle fut fixée par l'accord de Simla en 1972.",
+        "en": "It was set by the Simla Agreement in 1972."
+      }
+    },
+    "tags": [
+      "asie",
+      "inde",
+      "pakistan"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Kashmir",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Kashmir-region-Indian-subcontinent"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-11",
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/3ffa530f-c4cb-04a8-a683-8deeed1f1910/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Kashmir, India, Moon Shawl (Chand-Dar), Mughal period (1526–1858), late 18th century — Art Institute of Chicago (Louise Lutz Endowment)",
+      "sourcePage": "https://www.artic.edu/artworks/189598",
+      "altText": {
+        "fr": "Châle « lune » en pashmina, Cachemire (fin du XVIIIe siècle)",
+        "en": "Moon shawl in pashmina, Kashmir (late 18th century)"
+      }
+    },
+    "gallery": []
   }
 ]

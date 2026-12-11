@@ -1291,5 +1291,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "mus-017",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Haydn, père de la symphonie",
+      "en": "Haydn, father of the symphony"
+    },
+    "body": {
+      "fr": "Pendant près de trente ans, Joseph Haydn (1732–1809) est maître de chapelle des princes Esterházy, loin de Vienne : « coupé du monde, je fus contraint de devenir original », dira-t-il. Il y fixe la forme de la symphonie et du quatuor à cordes. Dans la symphonie « Les Adieux » (1772), les musiciens quittent la scène un à un pour faire comprendre au prince qu'ils veulent rentrer chez eux. Ses voyages à Londres lui valent la gloire, et la mélodie de son hymne à l'empereur sert aujourd'hui d'hymne national à l'Allemagne.",
+      "en": "For nearly thirty years Joseph Haydn (1732–1809) was music director to the Esterházy princes, far from Vienna: “cut off from the world, I was forced to become original”, he would say. There he shaped the symphony and the string quartet. In the “Farewell” Symphony (1772), the musicians leave the stage one by one to let the prince know they want to go home. His journeys to London brought him fame, and the melody of his Emperor's Hymn is today Germany's national anthem."
+    },
+    "takeaway": {
+      "fr": "Isolé chez un prince, il inventa le classicisme viennois.",
+      "en": "Isolated at a prince's court, he invented Viennese Classicism."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Que font les musiciens à la fin de la symphonie « Les Adieux » ?",
+        "en": "What do the musicians do at the end of the “Farewell” Symphony?"
+      },
+      "options": [
+        {
+          "fr": "Ils chantent",
+          "en": "They sing"
+        },
+        {
+          "fr": "Ils jouent de plus en plus fort",
+          "en": "They play louder and louder"
+        },
+        {
+          "fr": "Ils s'arrêtent net",
+          "en": "They stop dead"
+        },
+        {
+          "fr": "Ils quittent la scène un à un",
+          "en": "They leave the stage one by one"
+        }
+      ],
+      "answerIndex": 3,
+      "explanation": {
+        "fr": "Le prince comprit le message et accorda le congé demandé.",
+        "en": "The prince took the hint and granted the leave."
+      }
+    },
+    "tags": [
+      "classique",
+      "symphonie",
+      "autriche"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Joseph Haydn",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Joseph-Haydn"
+        },
+        {
+          "title": "Haydn et les Esterházy",
+          "publisher": "Esterházy",
+          "url": "https://esterhazy.at"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]
