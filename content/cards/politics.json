@@ -1264,5 +1264,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-018",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le Bill of Rights américain",
+      "en": "The US Bill of Rights"
+    },
+    "body": {
+      "fr": "Ratifiés en 1791 et rédigés pour l'essentiel par James Madison, les dix premiers amendements de la Constitution américaine forment le Bill of Rights. Le premier protège la liberté de religion, d'expression, de la presse et de réunion ; d'autres interdisent les perquisitions abusives, les peines cruelles ou l'obligation de témoigner contre soi-même. Le deuxième, sur le droit de détenir et de porter des armes, reste le plus disputé : les uns y lisent un droit individuel, ce que la Cour suprême a consacré en 2008, les autres un droit lié aux milices.",
+      "en": "Ratified in 1791 and drafted largely by James Madison, the first ten amendments to the US Constitution form the Bill of Rights. The First protects freedom of religion, speech, the press and assembly; others forbid unreasonable searches, cruel punishments or being compelled to testify against oneself. The Second, on the right to keep and bear arms, remains the most disputed: some read it as an individual right, as the Supreme Court held in 2008, others as a right tied to militias."
+    },
+    "takeaway": {
+      "fr": "Dix amendements qui bornent le pouvoir fédéral.",
+      "en": "Ten amendments that set limits on federal power."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel amendement protège la liberté d'expression aux États-Unis ?",
+        "en": "Which amendment protects freedom of speech in the United States?"
+      },
+      "options": [
+        {
+          "fr": "Le premier",
+          "en": "The First"
+        },
+        {
+          "fr": "Le deuxième",
+          "en": "The Second"
+        },
+        {
+          "fr": "Le cinquième",
+          "en": "The Fifth"
+        },
+        {
+          "fr": "Le dixième",
+          "en": "The Tenth"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Le cinquième permet de refuser de témoigner contre soi-même.",
+        "en": "The Fifth allows one to refuse to testify against oneself."
+      }
+    },
+    "tags": [
+      "états-unis",
+      "droits",
+      "débat"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "The Bill of Rights",
+          "publisher": "U.S. National Archives",
+          "url": "https://www.archives.gov"
+        },
+        {
+          "title": "Constitution Annotated",
+          "publisher": "Library of Congress",
+          "url": "https://www.loc.gov"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

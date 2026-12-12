@@ -1392,5 +1392,78 @@
       "year": "vers 100",
       "originalTitle": "Βίοι Παράλληλοι"
     }
+  },
+  {
+    "id": "bk-018",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Laclos, Les Liaisons dangereuses",
+      "en": "Laclos, Dangerous Liaisons"
+    },
+    "body": {
+      "fr": "Publié en 1782 par Pierre Choderlos de Laclos, officier d'artillerie, Les Liaisons dangereuses est un roman par lettres. La marquise de Merteuil et le vicomte de Valmont, anciens amants et libertins, y jouent avec les cœurs comme on mène une campagne militaire : séduire la jeune Cécile de Volanges, perdre la vertueuse présidente de Tourvel. Le jeu finit mal pour tous : Valmont meurt en duel et Merteuil, démasquée, est ruinée et défigurée. Sous l'élégance du style, une anatomie glaçante du pouvoir et de la manipulation.",
+      "en": "Published in 1782 by Pierre Choderlos de Laclos, an artillery officer, Dangerous Liaisons is a novel in letters. The Marquise de Merteuil and the Vicomte de Valmont, former lovers and libertines, toy with hearts as one wages a military campaign: seducing the young Cécile de Volanges, ruining the virtuous Présidente de Tourvel. The game ends badly for all: Valmont dies in a duel and Merteuil, unmasked, is ruined and disfigured. Beneath the elegance of the style lies a chilling anatomy of power and manipulation."
+    },
+    "takeaway": {
+      "fr": "La séduction comme stratégie, la société comme champ de bataille.",
+      "en": "Seduction as strategy, society as battlefield."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Sous quelle forme Les Liaisons dangereuses est-il écrit ?",
+        "en": "In what form is Dangerous Liaisons written?"
+      },
+      "options": [
+        {
+          "fr": "Un journal intime",
+          "en": "A diary"
+        },
+        {
+          "fr": "Des mémoires",
+          "en": "Memoirs"
+        },
+        {
+          "fr": "Des lettres",
+          "en": "Letters"
+        },
+        {
+          "fr": "Un dialogue de théâtre",
+          "en": "A stage dialogue"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Le lecteur découvre les intrigues à travers la correspondance des personnages.",
+        "en": "The reader discovers the intrigues through the characters' correspondence."
+      }
+    },
+    "tags": [
+      "xviiie",
+      "haute société",
+      "pouvoir"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Pierre Choderlos de Laclos",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Pierre-Choderlos-de-Laclos"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Pierre Choderlos de Laclos",
+      "year": "1782",
+      "originalTitle": "Les Liaisons dangereuses"
+    }
   }
 ]

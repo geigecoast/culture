@@ -1359,5 +1359,84 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "mus-018",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Chopin, le poète du piano",
+      "en": "Chopin, the poet of the piano"
+    },
+    "body": {
+      "fr": "Né en 1810 près de Varsovie, Frédéric Chopin quitte la Pologne en 1830 et s'installe à Paris, qu'il ne quittera plus guère. Il écrit presque exclusivement pour le piano : nocturnes, études, ballades, et ces polonaises et mazurkas où vibre la nostalgie de sa patrie. Adulé des salons, il partage près de dix ans la vie de la romancière George Sand, notamment à Nohant. Il meurt à Paris en 1849, à trente-neuf ans ; il repose au Père-Lachaise, mais son cœur fut rapporté à Varsovie.",
+      "en": "Born in 1810 near Warsaw, Frédéric Chopin left Poland in 1830 and settled in Paris, which he rarely left again. He wrote almost exclusively for the piano: nocturnes, études, ballades, and the polonaises and mazurkas that throb with longing for his homeland. Idolised in the salons, he shared nearly ten years of the novelist George Sand's life, notably at Nohant. He died in Paris in 1849, aged thirty-nine; he lies in Père-Lachaise, but his heart was taken back to Warsaw."
+    },
+    "takeaway": {
+      "fr": "Un Polonais de Paris qui fit chanter le piano.",
+      "en": "A Pole in Paris who made the piano sing."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Où repose le cœur de Chopin ?",
+        "en": "Where does Chopin's heart rest?"
+      },
+      "options": [
+        {
+          "fr": "À Paris",
+          "en": "In Paris"
+        },
+        {
+          "fr": "À Nohant",
+          "en": "At Nohant"
+        },
+        {
+          "fr": "À Varsovie",
+          "en": "In Warsaw"
+        },
+        {
+          "fr": "À Cracovie",
+          "en": "In Kraków"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Son corps est inhumé au Père-Lachaise, à Paris.",
+        "en": "His body is buried in Père-Lachaise, in Paris."
+      }
+    },
+    "tags": [
+      "romantisme",
+      "piano",
+      "pologne"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Frédéric Chopin",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Frederic-Chopin"
+        },
+        {
+          "title": "Fryderyk Chopin Institute",
+          "publisher": "Narodowy Instytut Fryderyka Chopina",
+          "url": "https://nifc.pl"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/ee99f208-e073-a1e6-56fb-99cdf6e0b271/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Nadar (Gaspard Félix Tournachon), George Sand (born Amantine Lucile Aurore Dupin, French novelist, 1804-1876), 1864 — Art Institute of Chicago (Photography Gallery Fund)",
+      "sourcePage": "https://www.artic.edu/artworks/144607",
+      "altText": {
+        "fr": "Nadar, George Sand (1864), photographie ; la romancière partagea près de dix ans la vie de Chopin",
+        "en": "Nadar, George Sand (1864), photograph; the novelist shared nearly ten years of Chopin's life"
+      }
+    },
+    "gallery": []
   }
 ]

@@ -1556,5 +1556,84 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "his-019",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "Waterloo (1815)",
+      "en": "Waterloo (1815)"
+    },
+    "body": {
+      "fr": "Le 18 juin 1815, au sud de Bruxelles, Napoléon, revenu de l'île d'Elbe pour les Cent-Jours, affronte l'armée de Wellington. La pluie de la veille retarde l'attaque française ; les assauts se brisent sur les carrés anglais, et l'arrivée des Prussiens de Blücher dans l'après-midi décide de la bataille. Napoléon abdique quatre jours plus tard et finit ses jours en exil à Sainte-Hélène, où il meurt en 1821. Le nom de Waterloo est resté synonyme de défaite sans appel.",
+      "en": "On 18 June 1815, south of Brussels, Napoleon, back from Elba for the Hundred Days, faced Wellington's army. The previous day's rain delayed the French attack; the assaults broke against the British squares, and the arrival of Blücher's Prussians in the afternoon decided the battle. Napoleon abdicated four days later and ended his days in exile on Saint Helena, where he died in 1821. The name Waterloo has become a byword for crushing defeat."
+    },
+    "takeaway": {
+      "fr": "La fin des Cent-Jours et de l'épopée napoléonienne.",
+      "en": "The end of the Hundred Days and of the Napoleonic epic."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel général prussien vint appuyer Wellington à Waterloo ?",
+        "en": "Which Prussian general came to Wellington's support at Waterloo?"
+      },
+      "options": [
+        {
+          "fr": "Blücher",
+          "en": "Blücher"
+        },
+        {
+          "fr": "Clausewitz",
+          "en": "Clausewitz"
+        },
+        {
+          "fr": "Moltke",
+          "en": "Moltke"
+        },
+        {
+          "fr": "Bismarck",
+          "en": "Bismarck"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Grouchy, chargé de retenir les Prussiens, n'arriva jamais sur le champ de bataille.",
+        "en": "Grouchy, sent to hold off the Prussians, never reached the battlefield."
+      }
+    },
+    "tags": [
+      "xixe",
+      "napoléon",
+      "guerre"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Battle of Waterloo",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Battle-of-Waterloo"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/7b1ba247-92d8-b6c4-93c7-7a6d16970a84/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "George Baxter, The Late Duke of Wellington (with Arm), 1853 — Art Institute of Chicago (Gift of Henry M. Huxley)",
+      "sourcePage": "https://www.artic.edu/artworks/54269",
+      "altText": {
+        "fr": "George Baxter, Le Duc de Wellington (1853), estampe en couleurs",
+        "en": "George Baxter, The Late Duke of Wellington (1853), colour print"
+      }
+    },
+    "gallery": []
   }
 ]

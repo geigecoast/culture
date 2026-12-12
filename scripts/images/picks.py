@@ -117,6 +117,8 @@ CARDS = {
  "art-018": [("aic", 21934, "Diego Velázquez, Scène de cuisine (1618–1620)", "Diego Velázquez, Kitchen Scene (1618–20)"),
              ("aic", 6831, "Diego Velázquez, Saint Jean-Baptiste au désert (vers 1622)", "Diego Velázquez, Saint John the Baptist in the Wilderness (c. 1622)")],
  "geo-018": [("aic", 189598, "Châle « lune » en pashmina, Cachemire (fin du XVIIIe siècle)", "Moon shawl in pashmina, Kashmir (late 18th century)")],
+ "his-019": [("aic", 54269, "George Baxter, Le Duc de Wellington (1853), estampe en couleurs", "George Baxter, The Late Duke of Wellington (1853), colour print")],
+ "mus-018": [("aic", 144607, "Nadar, George Sand (1864), photographie ; la romancière partagea près de dix ans la vie de Chopin", "Nadar, George Sand (1864), photograph; the novelist shared nearly ten years of Chopin's life")],
  "ph-017": [("aic", 16183, "Matteo di Giovanni, La Vision de saint Augustin (1476)", "Matteo di Giovanni, Saint Augustine's Vision of Saints Jerome and John the Baptist (1476)"),
             ("aic", 8034, "Paolo Veneziano, Saint Augustin et saint Pierre (vers 1350)", "Paolo Veneziano, Saints Augustine and Peter (c. 1350)")],
  "pol-016": [("aic", 17962, "Louis Léopold Boilly, Les Arcades du Palais-Royal (vers 1804) ; le Conseil d'État siège au Palais-Royal", "Louis Léopold Boilly, The Arcades at the Palais-Royal (c. 1804); the Conseil d'État sits in the Palais-Royal")],

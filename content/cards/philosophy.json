@@ -1304,5 +1304,68 @@
         }
       }
     ]
+  },
+  {
+    "id": "ph-018",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Hegel, le maître et l'esclave",
+      "en": "Hegel, master and slave"
+    },
+    "body": {
+      "fr": "Georg Wilhelm Friedrich Hegel (1770–1831) achève la Phénoménologie de l'esprit à Iéna en 1806, au moment où Napoléon y remporte sa victoire ; il écrit alors avoir vu passer « l'âme du monde » à cheval. Dans un passage célèbre, deux consciences luttent à mort pour être reconnues : celle qui craint la mort se soumet et devient esclave. Mais en travaillant et en transformant le monde, l'esclave prend conscience de lui-même, tandis que le maître dépend de lui. Cette dialectique nourrira Marx, puis la pensée française à travers les cours de Kojève.",
+      "en": "Georg Wilhelm Friedrich Hegel (1770–1831) finished the Phenomenology of Spirit in Jena in 1806, just as Napoleon won his victory there; he then wrote that he had seen “the world-soul” pass by on horseback. In a famous passage, two consciousnesses fight to the death to be recognised: the one that fears death submits and becomes a slave. But by working and transforming the world, the slave becomes conscious of himself, while the master comes to depend on him. This dialectic would nourish Marx, then French thought through Kojève's lectures."
+    },
+    "takeaway": {
+      "fr": "Par le travail, l'esclave finit par dominer son maître.",
+      "en": "Through work, the slave ends up mastering his master."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Par quoi l'esclave accède-t-il à la conscience de soi, selon Hegel ?",
+        "en": "Through what does the slave attain self-consciousness, according to Hegel?"
+      },
+      "options": [
+        {
+          "fr": "La prière",
+          "en": "Prayer"
+        },
+        {
+          "fr": "Le travail",
+          "en": "Work"
+        },
+        {
+          "fr": "La guerre",
+          "en": "War"
+        },
+        {
+          "fr": "La contemplation",
+          "en": "Contemplation"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "En façonnant le monde, il s'y reconnaît.",
+        "en": "In shaping the world, he recognises himself in it."
+      }
+    },
+    "tags": [
+      "xixe",
+      "allemagne",
+      "dialectique"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Georg Wilhelm Friedrich Hegel",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/hegel/"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]
