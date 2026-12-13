@@ -1609,5 +1609,95 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-019",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Michel-Ange et la chapelle Sixtine",
+      "en": "Michelangelo and the Sistine Chapel"
+    },
+    "body": {
+      "fr": "Construite sous le pape Sixte IV, dont elle porte le nom, la chapelle Sixtine reçoit de 1508 à 1512 le décor de sa voûte, commandé à Michel-Ange par Jules II. Le sculpteur, qui se disait peu peintre, y déploie neuf scènes de la Genèse, dont la Création d'Adam, entourées de prophètes, de sibylles et de nus athlétiques. Plus de vingt ans après, de 1536 à 1541, il peint pour Paul III le Jugement dernier sur le mur de l'autel. C'est dans cette chapelle que se réunissent les cardinaux pour élire le pape.",
+      "en": "Built under Pope Sixtus IV, after whom it is named, the Sistine Chapel received the decoration of its vault from 1508 to 1512, commissioned from Michelangelo by Julius II. The sculptor, who claimed to be no painter, spread across it nine scenes from Genesis, including the Creation of Adam, framed by prophets, sibyls and athletic nudes. More than twenty years later, from 1536 to 1541, he painted the Last Judgment on the altar wall for Paul III. It is in this chapel that the cardinals gather to elect the pope."
+    },
+    "takeaway": {
+      "fr": "Un sculpteur qui peignit le plafond le plus célèbre du monde.",
+      "en": "A sculptor who painted the world's most famous ceiling."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Pour quel pape Michel-Ange peignit-il la voûte de la Sixtine ?",
+        "en": "For which pope did Michelangelo paint the Sistine ceiling?"
+      },
+      "options": [
+        {
+          "fr": "Sixte IV",
+          "en": "Sixtus IV"
+        },
+        {
+          "fr": "Jules II",
+          "en": "Julius II"
+        },
+        {
+          "fr": "Paul III",
+          "en": "Paul III"
+        },
+        {
+          "fr": "Léon X",
+          "en": "Leo X"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Sixte IV a donné son nom à la chapelle ; Paul III commanda le Jugement dernier.",
+        "en": "Sixtus IV gave the chapel its name; Paul III commissioned the Last Judgment."
+      }
+    },
+    "tags": [
+      "renaissance",
+      "rome",
+      "fresque"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Sistine Chapel",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/topic/Sistine-Chapel"
+        },
+        {
+          "title": "Cappella Sistina",
+          "publisher": "Musei Vaticani",
+          "url": "https://www.museivaticani.va"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/b0fe008f-6347-4e42-ffd6-588b4c04d9b3/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Adamo Scultori (Italian, c. 1530–1585), Figures from the Ceiling of the Sistine Chapel, 1550/65 — Art Institute of Chicago (The Amanda S. Johnson and Marion J. Livingston Endowment Fund)",
+      "sourcePage": "https://www.artic.edu/artworks/271558",
+      "altText": {
+        "fr": "Adamo Scultori d'après Michel-Ange, Figures de la voûte de la chapelle Sixtine (1550–1565), gravures",
+        "en": "Adamo Scultori after Michelangelo, Figures from the Ceiling of the Sistine Chapel (1550–65), engravings"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/0b31dfb0-34e8-4985-a91f-cf5abfa2fbbd/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "After Michelangelo Buonarroti, Drunkenness of Noah, n.d. — Art Institute of Chicago (The Leonora Hall Gurley Memorial Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/6940",
+        "altText": {
+          "fr": "D'après Michel-Ange, L'Ivresse de Noé, scène de la voûte de la Sixtine, dessin",
+          "en": "After Michelangelo, The Drunkenness of Noah, a scene from the Sistine ceiling, drawing"
+        }
+      }
+    ]
   }
 ]

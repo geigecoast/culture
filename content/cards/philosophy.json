@@ -1367,5 +1367,84 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "ph-019",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Voltaire et l'affaire Calas",
+      "en": "Voltaire and the Calas affair"
+    },
+    "body": {
+      "fr": "En 1762, à Toulouse, le négociant protestant Jean Calas est roué vif, accusé sans preuve d'avoir tué son fils pour l'empêcher de se convertir au catholicisme. Voltaire (1694–1778) s'empare de l'affaire, mobilise l'opinion et publie en 1763 son Traité sur la tolérance contre le fanatisme religieux ; Calas est réhabilité en 1765. Le philosophe signe ses lettres « Écrasez l'infâme ». La célèbre formule « Je ne suis pas d'accord avec ce que vous dites… » n'est pourtant pas de lui : elle fut écrite en 1906 par sa biographe Evelyn Beatrice Hall.",
+      "en": "In 1762, in Toulouse, the Protestant merchant Jean Calas was broken on the wheel, accused without proof of killing his son to stop him converting to Catholicism. Voltaire (1694–1778) took up the case, roused public opinion and in 1763 published his Treatise on Tolerance against religious fanaticism; Calas was rehabilitated in 1765. The philosopher signed his letters “Crush the infamous thing”. The famous line “I disapprove of what you say…” is not his, however: it was written in 1906 by his biographer Evelyn Beatrice Hall."
+    },
+    "takeaway": {
+      "fr": "Le philosophe qui fit de la tolérance une cause publique.",
+      "en": "The philosopher who made tolerance a public cause."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quelle affaire inspira le Traité sur la tolérance (1763) ?",
+        "en": "Which affair inspired the Treatise on Tolerance (1763)?"
+      },
+      "options": [
+        {
+          "fr": "L'affaire des Poisons",
+          "en": "The Affair of the Poisons"
+        },
+        {
+          "fr": "L'affaire du Collier",
+          "en": "The Affair of the Necklace"
+        },
+        {
+          "fr": "L'affaire Dreyfus",
+          "en": "The Dreyfus affair"
+        },
+        {
+          "fr": "L'affaire Calas",
+          "en": "The Calas affair"
+        }
+      ],
+      "answerIndex": 3,
+      "explanation": {
+        "fr": "L'affaire Dreyfus éclata plus d'un siècle plus tard, en 1894.",
+        "en": "The Dreyfus affair broke out more than a century later, in 1894."
+      }
+    },
+    "tags": [
+      "lumières",
+      "france",
+      "tolérance"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Voltaire",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Voltaire"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/a6e8183f-760b-e8df-c146-ac90954795c9/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Charles-Etienne Gaucher (French, 1741-1804), Crowning of Voltaire, 1778–82 — Art Institute of Chicago (Purchased with funds provided by the Print & Drawing Club)",
+      "sourcePage": "https://www.artic.edu/artworks/30296",
+      "altText": {
+        "fr": "Charles-Étienne Gaucher d'après Jean-Michel Moreau, Le Couronnement de Voltaire (1778–1782), gravure",
+        "en": "Charles-Étienne Gaucher after Jean-Michel Moreau, The Crowning of Voltaire (1778–82), engraving"
+      }
+    },
+    "gallery": []
   }
 ]

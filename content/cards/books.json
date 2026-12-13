@@ -1465,5 +1465,100 @@
       "year": "1782",
       "originalTitle": "Les Liaisons dangereuses"
     }
+  },
+  {
+    "id": "bk-019",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Suétone, Vies des douze Césars",
+      "en": "Suetonius, The Twelve Caesars"
+    },
+    "body": {
+      "fr": "Secrétaire de l'empereur Hadrien, qui avait accès aux archives impériales, Suétone écrit vers 121 les Vies des douze Césars, de Jules César à Domitien. Loin de l'histoire solennelle, il rassemble anecdotes, présages, manies et vices : la cruauté de Caligula, les excès de Néron, l'avarice de Vespasien. Ces portraits sans fard ont fixé pour des siècles l'image des empereurs romains et servi de modèle à la biographie des puissants.",
+      "en": "Secretary to the Emperor Hadrian, with access to the imperial archives, Suetonius wrote around 121 the Lives of the Twelve Caesars, from Julius Caesar to Domitian. Far from solemn history, he gathered anecdotes, omens, habits and vices: Caligula's cruelty, Nero's excesses, Vespasian's thrift. These unvarnished portraits fixed the image of the Roman emperors for centuries and became a model for biographies of the powerful."
+    },
+    "takeaway": {
+      "fr": "Le pouvoir absolu vu par le trou de la serrure.",
+      "en": "Absolute power seen through the keyhole."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Par quel personnage s'ouvrent les Vies des douze Césars ?",
+        "en": "Which figure opens The Twelve Caesars?"
+      },
+      "options": [
+        {
+          "fr": "Auguste",
+          "en": "Augustus"
+        },
+        {
+          "fr": "Tibère",
+          "en": "Tiberius"
+        },
+        {
+          "fr": "Jules César",
+          "en": "Julius Caesar"
+        },
+        {
+          "fr": "Néron",
+          "en": "Nero"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "César n'était pas empereur, mais Suétone ouvre la série avec lui.",
+        "en": "Caesar was not an emperor, but Suetonius begins the series with him."
+      }
+    },
+    "tags": [
+      "antiquité",
+      "rome",
+      "pouvoir"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Suetonius",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Suetonius"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Suétone",
+      "year": "vers 121",
+      "originalTitle": "De vita Caesarum"
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/cdce82ac-b2ca-5c3e-9420-536a09899e21/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Roman; minted in Rome, Denarius (Coin) Portraying Julius Caesar, 42 BCE, issued by L. Mussidius Longus — Art Institute of Chicago (Gift of Martin A. Ryerson)",
+      "sourcePage": "https://www.artic.edu/artworks/5588",
+      "altText": {
+        "fr": "Denier à l'effigie de Jules César, frappé à Rome (42 av. J.-C.)",
+        "en": "Denarius portraying Julius Caesar, minted in Rome (42 BCE)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/e6a27f5f-2bb8-064e-31d5-947d0c1599f3/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Roman; minted in Spain, possibly Colonia Caesaraugusta (Zaragoza) or Colonia Patricia (Cordoba), Denarius (Coin) Portraying Emperor Augustus, 19-18 BCE, issued by Augustus — Art Institute of Chicago (Gift of Martin A. Ryerson)",
+        "sourcePage": "https://www.artic.edu/artworks/5600",
+        "altText": {
+          "fr": "Denier à l'effigie d'Auguste (19–18 av. J.-C.)",
+          "en": "Denarius portraying Augustus (19–18 BCE)"
+        }
+      }
+    ]
   }
 ]

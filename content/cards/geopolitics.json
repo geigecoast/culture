@@ -1286,5 +1286,69 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "geo-019",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "La Transnistrie",
+      "en": "Transnistria"
+    },
+    "body": {
+      "fr": "Étroite bande de terre sur la rive gauche du Dniestr, la Transnistrie a fait sécession de la Moldavie en 1990, à la fin de l'URSS. Après une brève guerre en 1992, un cessez-le-feu laisse sur place des troupes russes, toujours présentes. Aucun État membre de l'ONU ne reconnaît cette république autoproclamée, pas même la Russie, qui la soutient pourtant. Chișinău y voit une partie occupée de son territoire ; Tiraspol, la capitale séparatiste, revendique son indépendance. Depuis que la Moldavie est devenue candidate à l'Union européenne en 2022, la question pèse sur son avenir.",
+      "en": "A narrow strip of land on the left bank of the Dniester, Transnistria broke away from Moldova in 1990, at the end of the USSR. After a short war in 1992, a ceasefire left Russian troops in place, and they are still there. No UN member state recognises this self-proclaimed republic, not even Russia, which nonetheless supports it. Chișinău sees it as an occupied part of its territory; Tiraspol, the separatist capital, claims independence. Since Moldova became a candidate for the European Union in 2022, the question has weighed on its future."
+    },
+    "takeaway": {
+      "fr": "Un conflit gelé aux portes de l'Union européenne.",
+      "en": "A frozen conflict on the doorstep of the European Union."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel fleuve sépare la Transnistrie du reste de la Moldavie ?",
+        "en": "Which river separates Transnistria from the rest of Moldova?"
+      },
+      "options": [
+        {
+          "fr": "Le Prout",
+          "en": "The Prut"
+        },
+        {
+          "fr": "Le Dniestr",
+          "en": "The Dniester"
+        },
+        {
+          "fr": "Le Danube",
+          "en": "The Danube"
+        },
+        {
+          "fr": "Le Dniepr",
+          "en": "The Dnieper"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Le Prout marque, lui, la frontière avec la Roumanie.",
+        "en": "The Prut, for its part, marks the border with Romania."
+      }
+    },
+    "tags": [
+      "europe de l'est",
+      "russie",
+      "conflit gelé"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Transnistria",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Transnistria"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-13"
   }
 ]

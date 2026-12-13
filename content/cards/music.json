@@ -1438,5 +1438,84 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "mus-019",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Verdi et le Risorgimento",
+      "en": "Verdi and the Risorgimento"
+    },
+    "body": {
+      "fr": "Né en 1813 dans un village près de Busseto, Giuseppe Verdi triomphe à la Scala de Milan en 1842 avec Nabucco, dont le chœur des esclaves hébreux, « Va, pensiero », deviendra un chant de la nostalgie italienne. Pendant la lutte pour l'unité, les murs se couvrent de « Viva VERDI », qui se lit aussi « Vive Victor-Emmanuel, roi d'Italie ». Député au premier Parlement italien en 1861, puis sénateur, il signe Rigoletto, La traviata, Aida, et jusqu'à Falstaff, à près de quatre-vingts ans.",
+      "en": "Born in 1813 in a village near Busseto, Giuseppe Verdi triumphed at La Scala in Milan in 1842 with Nabucco, whose chorus of Hebrew slaves, “Va, pensiero”, would become a song of Italian longing. During the struggle for unity, walls were covered with “Viva VERDI”, which also read “Long live Victor Emmanuel, King of Italy”. A deputy in the first Italian Parliament in 1861, then a senator, he wrote Rigoletto, La traviata, Aida, and even Falstaff, at nearly eighty."
+    },
+    "takeaway": {
+      "fr": "Un compositeur devenu le chant d'une nation.",
+      "en": "A composer who became the song of a nation."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Que signifiait aussi le slogan « Viva VERDI » ?",
+        "en": "What else did the slogan “Viva VERDI” mean?"
+      },
+      "options": [
+        {
+          "fr": "Vive la victoire de l'Italie",
+          "en": "Long live Italy's victory"
+        },
+        {
+          "fr": "Vive Victor-Emmanuel, roi d'Italie",
+          "en": "Long live Victor Emmanuel, King of Italy"
+        },
+        {
+          "fr": "Vive Venise libre",
+          "en": "Long live free Venice"
+        },
+        {
+          "fr": "Vive la république",
+          "en": "Long live the republic"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "VERDI : Vittorio Emanuele Re D'Italia.",
+        "en": "VERDI: Vittorio Emanuele Re D'Italia."
+      }
+    },
+    "tags": [
+      "romantisme",
+      "opéra",
+      "italie"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Giuseppe Verdi",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Giuseppe-Verdi"
+        },
+        {
+          "title": "Teatro alla Scala",
+          "publisher": "Teatro alla Scala",
+          "url": "https://www.teatroallascala.org"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/d7ba693a-5bb6-0997-07c6-d0bdf5d5a1cc/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Ferdinand J. Mulnier, Giuseppe Verdi (Italian composer, 1813-1901), c. 1872 — Art Institute of Chicago (Photography Gallery Fund)",
+      "sourcePage": "https://www.artic.edu/artworks/86950",
+      "altText": {
+        "fr": "Ferdinand Mulnier, Giuseppe Verdi (vers 1872), photographie",
+        "en": "Ferdinand Mulnier, Giuseppe Verdi (c. 1872), photograph"
+      }
+    },
+    "gallery": []
   }
 ]
