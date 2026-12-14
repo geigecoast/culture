@@ -1332,5 +1332,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-019",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "D'où viennent la gauche et la droite ?",
+      "en": "Where do left and right come from?"
+    },
+    "body": {
+      "fr": "À la fin d'août 1789, l'Assemblée constituante débat du droit de veto à accorder au roi. Les députés favorables à un veto fort se regroupent à la droite du président de séance, ses adversaires à sa gauche. La disposition des bancs devient une géographie politique : la gauche associée au changement et à l'égalité, la droite à l'ordre et à la tradition. Le clivage s'est répandu dans le monde entier ; certains le jugent dépassé par de nouvelles lignes de fracture, d'autres y voient toujours la grille de lecture la plus utile.",
+      "en": "At the end of August 1789, the Constituent Assembly debated what veto power to grant the King. Deputies in favour of a strong veto gathered to the right of the presiding officer, its opponents to his left. The seating plan became a political geography: the left associated with change and equality, the right with order and tradition. The divide has spread across the world; some think it outdated by new fault lines, others still see it as the most useful lens."
+    },
+    "takeaway": {
+      "fr": "Une affaire de place dans une salle, devenue clivage universel.",
+      "en": "A matter of seating in a hall, turned into a universal divide."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Sur quelle question les députés se répartirent-ils à gauche et à droite en 1789 ?",
+        "en": "Over which question did deputies divide into left and right in 1789?"
+      },
+      "options": [
+        {
+          "fr": "L'abolition des privilèges",
+          "en": "The abolition of privileges"
+        },
+        {
+          "fr": "Le veto royal",
+          "en": "The royal veto"
+        },
+        {
+          "fr": "La Déclaration des droits de l'homme",
+          "en": "The Declaration of the Rights of Man"
+        },
+        {
+          "fr": "La constitution civile du clergé",
+          "en": "The Civil Constitution of the Clergy"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Les partisans du veto s'assirent à droite du président.",
+        "en": "Supporters of the veto sat to the president's right."
+      }
+    },
+    "tags": [
+      "france",
+      "révolution",
+      "débat"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Vie publique",
+          "publisher": "Direction de l'information légale et administrative",
+          "url": "https://www.vie-publique.fr"
+        },
+        {
+          "title": "Histoire de l'Assemblée",
+          "publisher": "Assemblée nationale",
+          "url": "https://www.assemblee-nationale.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

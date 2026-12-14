@@ -1699,5 +1699,95 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-020",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Canova, le marbre néoclassique",
+      "en": "Canova, neoclassical marble"
+    },
+    "body": {
+      "fr": "Né en 1757 à Possagno, en Vénétie, Antonio Canova devient le plus célèbre sculpteur de l'Europe néoclassique : son marbre, poli à l'extrême, semble avoir la douceur de la chair. Sa Psyché ranimée par le baiser de l'Amour est au Louvre ; il sculpte pour Napoléon et représente sa sœur Pauline Borghèse en Vénus victorieuse, à demi allongée. En 1815, le pape l'envoie à Paris récupérer les œuvres d'art enlevées à Rome par les armées françaises. Il meurt à Venise en 1822.",
+      "en": "Born in 1757 at Possagno in the Veneto, Antonio Canova became the most celebrated sculptor of Neoclassical Europe: his marble, polished to the extreme, seems to have the softness of flesh. His Psyche Revived by Cupid's Kiss is in the Louvre; he sculpted for Napoleon and portrayed his sister Pauline Borghese as a reclining Venus Victrix. In 1815 the Pope sent him to Paris to recover the works of art taken from Rome by the French armies. He died in Venice in 1822."
+    },
+    "takeaway": {
+      "fr": "Le marbre rendu aussi tendre que la peau.",
+      "en": "Marble made as tender as skin."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quelle sœur de Napoléon Canova représenta-t-il en Vénus ?",
+        "en": "Which of Napoleon's sisters did Canova portray as Venus?"
+      },
+      "options": [
+        {
+          "fr": "Caroline",
+          "en": "Caroline"
+        },
+        {
+          "fr": "Élisa",
+          "en": "Élisa"
+        },
+        {
+          "fr": "Hortense",
+          "en": "Hortense"
+        },
+        {
+          "fr": "Pauline",
+          "en": "Pauline"
+        }
+      ],
+      "answerIndex": 3,
+      "explanation": {
+        "fr": "La statue est conservée à la galerie Borghèse, à Rome.",
+        "en": "The statue is in the Galleria Borghese in Rome."
+      }
+    },
+    "tags": [
+      "néoclassicisme",
+      "sculpture",
+      "italie"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Antonio Canova",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Antonio-Canova"
+        },
+        {
+          "title": "Psyché ranimée par le baiser de l'Amour",
+          "publisher": "Musée du Louvre",
+          "url": "https://www.louvre.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/3e41420d-2bae-5863-1980-fd39a78e1ffe/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Antonio Canova (Italian, 1757–1822), Bust of Paris, 1809 — Art Institute of Chicago (Harold Stuart Endowment; purchased with funds provided by Mrs. Harold T. Martin)",
+      "sourcePage": "https://www.artic.edu/artworks/102591",
+      "altText": {
+        "fr": "Antonio Canova, Buste de Pâris (1809), marbre",
+        "en": "Antonio Canova, Bust of Paris (1809), marble"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/8aa44471-0c6e-1880-c642-53d57f47636e/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Antonio Canova (Italian, 1757–1822), Head of Medusa, c. 1801 — Art Institute of Chicago (Lacy Armour Endowment)",
+        "sourcePage": "https://www.artic.edu/artworks/160236",
+        "altText": {
+          "fr": "Antonio Canova, Tête de Méduse (vers 1801), plâtre",
+          "en": "Antonio Canova, Head of Medusa (c. 1801), plaster"
+        }
+      }
+    ]
   }
 ]

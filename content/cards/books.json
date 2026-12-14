@@ -1560,5 +1560,89 @@
         }
       }
     ]
+  },
+  {
+    "id": "bk-020",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Madame de La Fayette, La Princesse de Clèves",
+      "en": "Madame de La Fayette, The Princess of Cleves"
+    },
+    "body": {
+      "fr": "Publié sans nom d'auteur en 1678 et attribué à Madame de La Fayette, amie de La Rochefoucauld, La Princesse de Clèves se déroule à la cour d'Henri II, que le roman décrit comme le sommet de la magnificence et de la galanterie. Mariée au prince de Clèves, qu'elle estime sans l'aimer, Mlle de Chartres s'éprend du duc de Nemours ; elle avoue cette passion à son mari, puis, devenue veuve, refuse d'épouser Nemours. Ce roman des passions retenues, où tout se joue dans les regards et les silences, est souvent tenu pour le premier roman psychologique moderne.",
+      "en": "Published anonymously in 1678 and attributed to Madame de La Fayette, a friend of La Rochefoucauld, The Princess of Cleves is set at the court of Henry II, which the novel portrays as the height of magnificence and gallantry. Married to the Prince of Cleves, whom she esteems without loving, Mademoiselle de Chartres falls for the Duke of Nemours; she confesses this passion to her husband, then, once widowed, refuses to marry Nemours. This novel of restrained passions, where everything plays out in glances and silences, is often seen as the first modern psychological novel."
+    },
+    "takeaway": {
+      "fr": "À la cour, la passion se tait et se devine.",
+      "en": "At court, passion keeps silent and is guessed at."
+    },
+    "quiz": {
+      "question": {
+        "fr": "À la cour de quel roi se déroule La Princesse de Clèves ?",
+        "en": "At the court of which king is The Princess of Cleves set?"
+      },
+      "options": [
+        {
+          "fr": "Henri II",
+          "en": "Henry II"
+        },
+        {
+          "fr": "François Ier",
+          "en": "Francis I"
+        },
+        {
+          "fr": "Henri IV",
+          "en": "Henry IV"
+        },
+        {
+          "fr": "Louis XIV",
+          "en": "Louis XIV"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Le roman paraît sous Louis XIV mais se situe un siècle plus tôt.",
+        "en": "The novel appeared under Louis XIV but is set a century earlier."
+      }
+    },
+    "tags": [
+      "xviie",
+      "haute société",
+      "roman"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Madame de La Fayette",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Madame-de-La-Fayette"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Madame de La Fayette",
+      "year": "1678",
+      "originalTitle": "La Princesse de Clèves"
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/6f5b5c79-b950-1160-29fa-210aa1e93107/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Antoine Caron, Marriage of Henry II and Catherine de' Medici, The Dowry, c. 1562 — Art Institute of Chicago (Gift of Dorothy Braude Edinburg to the Harry B. and Bessie K. Braude Memorial Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/149021",
+      "altText": {
+        "fr": "Antoine Caron, Le Mariage d'Henri II et de Catherine de Médicis, la dot (vers 1562), dessin",
+        "en": "Antoine Caron, Marriage of Henry II and Catherine de' Medici, The Dowry (c. 1562), drawing"
+      }
+    },
+    "gallery": []
   }
 ]

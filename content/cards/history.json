@@ -1635,5 +1635,84 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "his-020",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "Le Grand Schisme d'Occident (1378–1417)",
+      "en": "The Western Schism (1378–1417)"
+    },
+    "body": {
+      "fr": "Après près de soixante-dix ans à Avignon, la papauté regagne Rome en 1377. L'année suivante, l'élection d'Urbain VI, contestée, pousse des cardinaux à élire un second pape, Clément VII, qui s'installe à Avignon. La chrétienté se divise : la France et ses alliés suivent Avignon, l'Empire et l'Angleterre Rome. Le concile de Pise, en 1409, ajoute même un troisième pape. Il faut le concile de Constance pour rétablir l'unité, avec l'élection de Martin V en 1417.",
+      "en": "After nearly seventy years in Avignon, the papacy returned to Rome in 1377. The following year the disputed election of Urban VI led cardinals to elect a second pope, Clement VII, who settled in Avignon. Christendom split: France and its allies followed Avignon, the Empire and England followed Rome. The Council of Pisa, in 1409, even added a third pope. It took the Council of Constance to restore unity, with the election of Martin V in 1417."
+    },
+    "takeaway": {
+      "fr": "Deux papes, puis trois : la crise qui ébranla l'Église.",
+      "en": "Two popes, then three: the crisis that shook the Church."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel concile mit fin au Grand Schisme ?",
+        "en": "Which council ended the Western Schism?"
+      },
+      "options": [
+        {
+          "fr": "Le concile de Trente",
+          "en": "The Council of Trent"
+        },
+        {
+          "fr": "Le concile de Constance",
+          "en": "The Council of Constance"
+        },
+        {
+          "fr": "Le concile de Nicée",
+          "en": "The Council of Nicaea"
+        },
+        {
+          "fr": "Le concile de Latran",
+          "en": "The Lateran Council"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Le concile de Trente, au XVIe siècle, répondit à la Réforme.",
+        "en": "The Council of Trent, in the 16th century, answered the Reformation."
+      }
+    },
+    "tags": [
+      "moyen âge",
+      "église",
+      "avignon"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Western Schism",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Western-Schism"
+        },
+        {
+          "title": "Palais des Papes",
+          "publisher": "Avignon Tourisme",
+          "url": "https://www.palais-des-papes.com"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/03c47dd1-4ec1-eafc-c0f1-08dedb97adad/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Charles Nègre (French, 1820–1880) and, The Pope's Palace, Avignon, c. 1851, printed 1970 — Art Institute of Chicago (Gift of Joel Snyder)",
+      "sourcePage": "https://www.artic.edu/artworks/36918",
+      "altText": {
+        "fr": "Charles Nègre, Le Palais des papes, Avignon (vers 1851, tirage de 1970), photographie",
+        "en": "Charles Nègre, The Pope's Palace, Avignon (c. 1851, printed 1970), photograph"
+      }
+    },
+    "gallery": []
   }
 ]
