@@ -1714,5 +1714,79 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "his-021",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "La peste noire (1347–1352)",
+      "en": "The Black Death (1347–1352)"
+    },
+    "body": {
+      "fr": "Venue des rivages de la mer Noire, la peste débarque en Sicile en 1347 avec des navires génois, puis gagne toute l'Europe en quelques années. Transmise notamment par les puces des rats, elle tue sans doute entre le tiers et la moitié de la population européenne. Processions de flagellants, persécutions de Juifs accusés d'empoisonner les puits, terres abandonnées et salaires en hausse : la société en sort bouleversée. À Florence, Boccace place les récits de son Décaméron dans ce décor d'épidémie.",
+      "en": "Coming from the shores of the Black Sea, the plague landed in Sicily in 1347 aboard Genoese ships, then spread across Europe within a few years. Carried notably by rat fleas, it killed probably between a third and a half of Europe's population. Processions of flagellants, persecution of Jews accused of poisoning wells, abandoned land and rising wages: society emerged transformed. In Florence, Boccaccio set the tales of his Decameron against this backdrop of epidemic."
+    },
+    "takeaway": {
+      "fr": "La plus grande catastrophe démographique de l'histoire européenne.",
+      "en": "The greatest demographic catastrophe in European history."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel recueil de nouvelles a pour cadre la peste de Florence ?",
+        "en": "Which collection of tales is framed by the plague in Florence?"
+      },
+      "options": [
+        {
+          "fr": "Les Contes de Canterbury",
+          "en": "The Canterbury Tales"
+        },
+        {
+          "fr": "L'Heptaméron",
+          "en": "The Heptameron"
+        },
+        {
+          "fr": "La Divine Comédie",
+          "en": "The Divine Comedy"
+        },
+        {
+          "fr": "Le Décaméron",
+          "en": "The Decameron"
+        }
+      ],
+      "answerIndex": 3,
+      "explanation": {
+        "fr": "Dix jeunes gens fuient la ville et se racontent cent histoires.",
+        "en": "Ten young people flee the city and tell each other a hundred stories."
+      }
+    },
+    "tags": [
+      "moyen âge",
+      "épidémie",
+      "europe"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Black Death",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Black-Death"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/c2d9955b-cd6b-2cce-1cfb-4a3124ee2863/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Attributed to Sante Peranda, Saint Roch and the Virgin Interceding with Christ on Behalf of Plague Victims, n.d. — Art Institute of Chicago (Gift from Mr. Thomas F. Flannery, Jr.)",
+      "sourcePage": "https://www.artic.edu/artworks/87554",
+      "altText": {
+        "fr": "Attribué à Sante Peranda, Saint Roch et la Vierge intercèdent pour les victimes de la peste, dessin ; la peste hanta l'Europe des siècles durant",
+        "en": "Attributed to Sante Peranda, Saint Roch and the Virgin Interceding on Behalf of Plague Victims, drawing; plague haunted Europe for centuries"
+      }
+    },
+    "gallery": []
   }
 ]

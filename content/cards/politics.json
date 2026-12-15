@@ -1400,5 +1400,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-020",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "L'article 16 et les pouvoirs exceptionnels",
+      "en": "Article 16 and emergency powers"
+    },
+    "body": {
+      "fr": "L'article 16 de la Constitution de 1958 permet au président de la République de prendre « les mesures exigées par ces circonstances » lorsque les institutions, l'indépendance de la nation ou l'intégrité du territoire sont menacées d'une manière grave et immédiate et que les pouvoirs publics ne fonctionnent plus normalement. Le Parlement se réunit alors de plein droit et l'Assemblée ne peut être dissoute. Il n'a servi qu'une fois, en 1961, au général de Gaulle après le putsch des généraux d'Alger. Pour les uns, c'est un ultime rempart ; pour d'autres, une dangereuse concentration du pouvoir. Depuis 2008, le Conseil constitutionnel peut contrôler son usage au bout de trente jours.",
+      "en": "Article 16 of the 1958 Constitution allows the President of the Republic to take “the measures required by these circumstances” when the institutions, the independence of the nation or the integrity of its territory are under serious and immediate threat and the public authorities no longer function normally. Parliament then sits as of right and the Assembly cannot be dissolved. It has been used only once, in 1961, by General de Gaulle after the generals' putsch in Algiers. For some it is a last bulwark; for others, a dangerous concentration of power. Since 2008 the Constitutional Council may review its use after thirty days."
+    },
+    "takeaway": {
+      "fr": "Une arme constitutionnelle utilisée une seule fois.",
+      "en": "A constitutional weapon used only once."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quand l'article 16 a-t-il été appliqué ?",
+        "en": "When was Article 16 applied?"
+      },
+      "options": [
+        {
+          "fr": "En 1958",
+          "en": "In 1958"
+        },
+        {
+          "fr": "En 1961",
+          "en": "In 1961"
+        },
+        {
+          "fr": "En 1968",
+          "en": "In 1968"
+        },
+        {
+          "fr": "En 2005",
+          "en": "In 2005"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "En 2005, face aux émeutes, c'est l'état d'urgence qui fut déclaré, non l'article 16.",
+        "en": "In 2005, facing riots, a state of emergency was declared, not Article 16."
+      }
+    },
+    "tags": [
+      "france",
+      "institutions",
+      "débat"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Constitution du 4 octobre 1958",
+          "publisher": "Conseil constitutionnel",
+          "url": "https://www.conseil-constitutionnel.fr"
+        },
+        {
+          "title": "Vie publique",
+          "publisher": "Direction de l'information légale et administrative",
+          "url": "https://www.vie-publique.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

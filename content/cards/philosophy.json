@@ -1446,5 +1446,68 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "ph-020",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Kierkegaard, l'angoisse et la foi",
+      "en": "Kierkegaard, anxiety and faith"
+    },
+    "body": {
+      "fr": "Le Danois Søren Kierkegaard (1813–1855) publie sous divers pseudonymes des livres où il s'insurge contre les grands systèmes, celui de Hegel en tête : ce qui compte, c'est l'individu qui doit choisir sa vie. Il distingue trois stades d'existence, esthétique, éthique et religieux. Dans Crainte et tremblement (1843), il médite sur Abraham prêt à sacrifier Isaac ; dans Le Concept d'angoisse (1844), il voit dans l'angoisse « le vertige de la liberté ». On le tient pour le père de l'existentialisme.",
+      "en": "The Dane Søren Kierkegaard (1813–1855) published, under various pseudonyms, books in which he rebelled against grand systems, Hegel's above all: what matters is the individual who must choose his life. He distinguished three stages of existence, the aesthetic, the ethical and the religious. In Fear and Trembling (1843) he meditated on Abraham ready to sacrifice Isaac; in The Concept of Anxiety (1844) he saw anxiety as “the dizziness of freedom”. He is regarded as the father of existentialism."
+    },
+    "takeaway": {
+      "fr": "L'angoisse, vertige de celui qui doit choisir.",
+      "en": "Anxiety, the dizziness of the one who must choose."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel personnage biblique est au cœur de Crainte et tremblement ?",
+        "en": "Which biblical figure is at the heart of Fear and Trembling?"
+      },
+      "options": [
+        {
+          "fr": "Job",
+          "en": "Job"
+        },
+        {
+          "fr": "Moïse",
+          "en": "Moses"
+        },
+        {
+          "fr": "Abraham",
+          "en": "Abraham"
+        },
+        {
+          "fr": "David",
+          "en": "David"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Kierkegaard s'interroge sur la foi qui pousse Abraham à obéir.",
+        "en": "Kierkegaard ponders the faith that drives Abraham to obey."
+      }
+    },
+    "tags": [
+      "xixe",
+      "danemark",
+      "existence"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Søren Kierkegaard",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/kierkegaard/"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

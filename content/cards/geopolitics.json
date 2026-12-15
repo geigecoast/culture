@@ -1350,5 +1350,74 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-13"
+  },
+  {
+    "id": "geo-020",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le détroit de Béring",
+      "en": "The Bering Strait"
+    },
+    "body": {
+      "fr": "Large d'environ 80 kilomètres, le détroit de Béring sépare l'Asie de l'Amérique, la Russie des États-Unis. En son milieu, les deux îles Diomède, l'une russe, l'autre américaine, ne sont distantes que de quelques kilomètres, mais la ligne de changement de date passe entre elles. Le détroit porte le nom du navigateur danois Vitus Béring, au service du tsar. La Russie a vendu l'Alaska aux États-Unis en 1867 pour 7,2 millions de dollars ; avec la fonte des glaces, ce passage vers l'Arctique gagne en importance stratégique.",
+      "en": "About 80 kilometres wide, the Bering Strait separates Asia from America, Russia from the United States. In its middle, the two Diomede Islands, one Russian, the other American, are only a few kilometres apart, yet the International Date Line runs between them. The strait is named after the Danish navigator Vitus Bering, in the Tsar's service. Russia sold Alaska to the United States in 1867 for 7.2 million dollars; as the ice melts, this gateway to the Arctic grows in strategic importance."
+    },
+    "takeaway": {
+      "fr": "Quelques kilomètres entre deux puissances, et un jour d'écart.",
+      "en": "A few kilometres between two powers, and a day apart."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Pour combien la Russie vendit-elle l'Alaska en 1867 ?",
+        "en": "For how much did Russia sell Alaska in 1867?"
+      },
+      "options": [
+        {
+          "fr": "720 000 dollars",
+          "en": "720,000 dollars"
+        },
+        {
+          "fr": "7,2 millions de dollars",
+          "en": "7.2 million dollars"
+        },
+        {
+          "fr": "15 millions de dollars",
+          "en": "15 million dollars"
+        },
+        {
+          "fr": "72 millions de dollars",
+          "en": "72 million dollars"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Les 15 millions sont le prix de la Louisiane, achetée à la France en 1803.",
+        "en": "The 15 million was the price of Louisiana, bought from France in 1803."
+      }
+    },
+    "tags": [
+      "arctique",
+      "russie",
+      "états-unis"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Bering Strait",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Bering-Strait"
+        },
+        {
+          "title": "Alaska Purchase",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Alaska-Purchase"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-15"
   }
 ]
