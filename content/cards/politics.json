@@ -1468,5 +1468,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-021",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "L'impeachment aux États-Unis",
+      "en": "Impeachment in the United States"
+    },
+    "body": {
+      "fr": "La Constitution américaine permet de destituer le président pour « trahison, corruption ou autres crimes et délits graves ». La Chambre des représentants vote la mise en accusation à la majorité simple ; le Sénat juge, sous la présidence du chef de la Cour suprême, et doit réunir les deux tiers des sénateurs présents pour condamner. Andrew Johnson en 1868, Bill Clinton en 1998 et Donald Trump à deux reprises ont été mis en accusation, mais aucun n'a été destitué ; Richard Nixon a démissionné en 1974 avant le vote. Procédure judiciaire ou arme politique : le débat revient à chaque fois.",
+      "en": "The US Constitution allows the President to be removed for “treason, bribery, or other high crimes and misdemeanors”. The House of Representatives votes to impeach by simple majority; the Senate tries the case, with the Chief Justice presiding, and needs two thirds of the senators present to convict. Andrew Johnson in 1868, Bill Clinton in 1998 and Donald Trump twice were impeached, but none was removed; Richard Nixon resigned in 1974 before the vote. Judicial procedure or political weapon: the debate returns every time."
+    },
+    "takeaway": {
+      "fr": "Mis en accusation, oui ; destitué, jamais encore.",
+      "en": "Impeached, yes; removed, never yet."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quelle majorité faut-il au Sénat pour destituer le président ?",
+        "en": "What Senate majority is needed to remove the President?"
+      },
+      "options": [
+        {
+          "fr": "La majorité simple",
+          "en": "A simple majority"
+        },
+        {
+          "fr": "Les trois cinquièmes",
+          "en": "Three fifths"
+        },
+        {
+          "fr": "Les deux tiers",
+          "en": "Two thirds"
+        },
+        {
+          "fr": "L'unanimité",
+          "en": "Unanimity"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "La Chambre, elle, met en accusation à la majorité simple.",
+        "en": "The House impeaches by simple majority."
+      }
+    },
+    "tags": [
+      "états-unis",
+      "institutions",
+      "débat"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Impeachment",
+          "publisher": "United States Senate",
+          "url": "https://www.senate.gov"
+        },
+        {
+          "title": "Constitution Annotated",
+          "publisher": "Library of Congress",
+          "url": "https://www.loc.gov"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

@@ -1644,5 +1644,89 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "bk-021",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Cicéron, Des devoirs",
+      "en": "Cicero, On Duties"
+    },
+    "body": {
+      "fr": "Écrit en 44 av. J.-C., dans les mois qui suivent l'assassinat de César, le traité Des devoirs est adressé par Cicéron à son fils Marcus, qui étudie à Athènes. S'inspirant des stoïciens, il y distingue l'honnête et l'utile, et soutient qu'il ne peut y avoir de véritable conflit entre eux : ce qui est malhonnête ne saurait être vraiment utile, en politique comme ailleurs. Cicéron est assassiné l'année suivante sur ordre de Marc Antoine. Le livre, l'un des premiers textes antiques imprimés, fut un manuel de morale pour les élites de la Renaissance.",
+      "en": "Written in 44 BC, in the months after Caesar's assassination, the treatise On Duties is addressed by Cicero to his son Marcus, who was studying in Athens. Drawing on the Stoics, he distinguishes the honourable from the useful and argues that there can be no real conflict between them: what is dishonourable cannot be truly useful, in politics as elsewhere. Cicero was murdered the following year on Mark Antony's orders. The book, one of the first ancient texts to be printed, became a moral handbook for the elites of the Renaissance."
+    },
+    "takeaway": {
+      "fr": "Pour Cicéron, l'utile ne s'oppose jamais à l'honnête.",
+      "en": "For Cicero, the useful never truly clashes with the honourable."
+    },
+    "quiz": {
+      "question": {
+        "fr": "À qui Cicéron adresse-t-il le traité Des devoirs ?",
+        "en": "To whom does Cicero address On Duties?"
+      },
+      "options": [
+        {
+          "fr": "À son ami Atticus",
+          "en": "His friend Atticus"
+        },
+        {
+          "fr": "À son fils Marcus",
+          "en": "His son Marcus"
+        },
+        {
+          "fr": "À Brutus",
+          "en": "Brutus"
+        },
+        {
+          "fr": "À Octave",
+          "en": "Octavian"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Marcus étudiait alors la philosophie à Athènes.",
+        "en": "Marcus was then studying philosophy in Athens."
+      }
+    },
+    "tags": [
+      "antiquité",
+      "rome",
+      "pouvoir"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Cicero",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Cicero"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Cicéron",
+      "year": "44 av. J.-C.",
+      "originalTitle": "De officiis"
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/3ab61c4c-3439-a4dd-3d27-01ceaa71ec82/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Timothy Cole (American, born England, 1852-1931), Cicero's villa, from Old English Masters, 1898, printed 1902 — Art Institute of Chicago (Joseph Brooks Fair Memorial Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/77301",
+      "altText": {
+        "fr": "Timothy Cole d'après Richard Wilson, La Villa de Cicéron (1898), gravure sur bois",
+        "en": "Timothy Cole after Richard Wilson, Cicero's Villa (1898), wood engraving"
+      }
+    },
+    "gallery": []
   }
 ]

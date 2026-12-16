@@ -1419,5 +1419,69 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-15"
+  },
+  {
+    "id": "geo-021",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Les îles Kouriles",
+      "en": "The Kuril Islands"
+    },
+    "body": {
+      "fr": "L'archipel des Kouriles s'étire entre l'île japonaise d'Hokkaidō et la péninsule russe du Kamtchatka. L'Union soviétique s'en empare à la fin de la Seconde Guerre mondiale, en 1945. Le Japon revendique les quatre îles les plus méridionales, qu'il appelle « Territoires du Nord » ; Moscou les considère comme acquises légitimement à l'issue de la guerre. En 1956, une déclaration commune met fin à l'état de guerre et prévoit la restitution de deux îles après la signature d'un traité de paix, qui n'a jamais été conclu.",
+      "en": "The Kuril archipelago stretches between the Japanese island of Hokkaido and Russia's Kamchatka Peninsula. The Soviet Union seized it at the end of the Second World War, in 1945. Japan claims the four southernmost islands, which it calls the “Northern Territories”; Moscow regards them as legitimately acquired at the end of the war. In 1956 a joint declaration ended the state of war and provided for two islands to be returned once a peace treaty was signed, but none has ever been concluded."
+    },
+    "takeaway": {
+      "fr": "Quatre îles qui empêchent depuis 1945 une paix en bonne et due forme.",
+      "en": "Four islands that have blocked a formal peace since 1945."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel texte mit fin à l'état de guerre entre le Japon et l'URSS ?",
+        "en": "Which document ended the state of war between Japan and the USSR?"
+      },
+      "options": [
+        {
+          "fr": "Le traité de San Francisco (1951)",
+          "en": "The Treaty of San Francisco (1951)"
+        },
+        {
+          "fr": "Les accords de Yalta (1945)",
+          "en": "The Yalta agreements (1945)"
+        },
+        {
+          "fr": "La déclaration commune de 1956",
+          "en": "The 1956 Joint Declaration"
+        },
+        {
+          "fr": "Le traité de Portsmouth (1905)",
+          "en": "The Treaty of Portsmouth (1905)"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "L'URSS n'avait pas signé le traité de San Francisco.",
+        "en": "The USSR had not signed the Treaty of San Francisco."
+      }
+    },
+    "tags": [
+      "asie",
+      "japon",
+      "russie"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Kuril Islands",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Kuril-Islands"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-16"
   }
 ]

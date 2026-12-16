@@ -1596,5 +1596,73 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "mus-021",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Schubert et le lied",
+      "en": "Schubert and the Lied"
+    },
+    "body": {
+      "fr": "Viennois mort à trente et un ans, Franz Schubert (1797–1828) a composé plus de six cents lieder, ces mélodies pour voix et piano sur des poèmes allemands. À dix-huit ans, il met en musique Le Roi des aulnes de Goethe, où le piano galope sous la voix d'un enfant qui meurt. Ses cycles, La Belle Meunière et Le Voyage d'hiver, sur des poèmes de Wilhelm Müller, racontent l'errance et le désespoir. Admiré d'un cercle d'amis réunis lors des « schubertiades », il fut porteur de flambeau aux funérailles de Beethoven et repose près de lui.",
+      "en": "A Viennese who died at thirty-one, Franz Schubert (1797–1828) wrote more than six hundred Lieder, songs for voice and piano on German poems. At eighteen he set Goethe's Erlkönig, in which the piano gallops beneath the voice of a dying child. His cycles, Die schöne Müllerin and Winterreise, on poems by Wilhelm Müller, tell of wandering and despair. Admired by a circle of friends who gathered for “Schubertiades”, he was a torchbearer at Beethoven's funeral and lies near him."
+    },
+    "takeaway": {
+      "fr": "Six cents mélodies en une vie de trente et un ans.",
+      "en": "Six hundred songs in a life of thirty-one years."
+    },
+    "quiz": {
+      "question": {
+        "fr": "De quel poète est Le Roi des aulnes mis en musique par Schubert ?",
+        "en": "Who wrote the poem Erlkönig that Schubert set to music?"
+      },
+      "options": [
+        {
+          "fr": "Goethe",
+          "en": "Goethe"
+        },
+        {
+          "fr": "Schiller",
+          "en": "Schiller"
+        },
+        {
+          "fr": "Heine",
+          "en": "Heine"
+        },
+        {
+          "fr": "Wilhelm Müller",
+          "en": "Wilhelm Müller"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Müller est l'auteur des poèmes du Voyage d'hiver.",
+        "en": "Müller wrote the poems of Winterreise."
+      }
+    },
+    "tags": [
+      "romantisme",
+      "lied",
+      "vienne"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Franz Schubert",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Franz-Schubert"
+        },
+        {
+          "title": "Schubert",
+          "publisher": "Philharmonie de Paris",
+          "url": "https://philharmoniedeparis.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

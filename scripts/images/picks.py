@@ -133,6 +133,7 @@ CARDS = {
  "art-021": [("aic", 132184, "D'après Hans Holbein le Jeune, planche de La Danse macabre (édition de 1567), gravure sur bois", "After Hans Holbein the Younger, plate from The Dance of Death (1567 edition), woodcut"),
              ("aic", 109001, "Wenceslaus Hollar d'après Holbein, Le Chevalier et la Mort, de La Danse macabre (1651), eau-forte", "Wenceslaus Hollar after Holbein, The Knight and Death, from The Dance of Death (1651), etching")],
  "his-021": [("aic", 87554, "Attribué à Sante Peranda, Saint Roch et la Vierge intercèdent pour les victimes de la peste, dessin ; la peste hanta l'Europe des siècles durant", "Attributed to Sante Peranda, Saint Roch and the Virgin Interceding on Behalf of Plague Victims, drawing; plague haunted Europe for centuries")],
+ "bk-021": [("aic", 77301, "Timothy Cole d'après Richard Wilson, La Villa de Cicéron (1898), gravure sur bois", "Timothy Cole after Richard Wilson, Cicero's Villa (1898), wood engraving")],
  "ph-017": [("aic", 16183, "Matteo di Giovanni, La Vision de saint Augustin (1476)", "Matteo di Giovanni, Saint Augustine's Vision of Saints Jerome and John the Baptist (1476)"),
             ("aic", 8034, "Paolo Veneziano, Saint Augustin et saint Pierre (vers 1350)", "Paolo Veneziano, Saints Augustine and Peter (c. 1350)")],
  "pol-016": [("aic", 17962, "Louis Léopold Boilly, Les Arcades du Palais-Royal (vers 1804) ; le Conseil d'État siège au Palais-Royal", "Louis Léopold Boilly, The Arcades at the Palais-Royal (c. 1804); the Conseil d'État sits in the Palais-Royal")],

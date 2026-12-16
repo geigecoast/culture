@@ -1509,5 +1509,68 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "ph-021",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Bergson et la durée",
+      "en": "Bergson and duration"
+    },
+    "body": {
+      "fr": "Pour Henri Bergson (1859–1941), le temps des horloges, découpé en instants identiques, n'est qu'une image de l'espace. Le temps vécu, la « durée », est au contraire continu et qualitatif : chaque moment se fond dans le suivant, comme les notes d'une mélodie. Cette idée, exposée dès 1889 dans l'Essai sur les données immédiates de la conscience, mène à L'Évolution créatrice (1907) et à son « élan vital ». Ses cours au Collège de France attiraient les foules, et il reçut le prix Nobel de littérature en 1927.",
+      "en": "For Henri Bergson (1859–1941), clock time, cut into identical instants, is merely an image of space. Lived time, “duration”, is by contrast continuous and qualitative: each moment melts into the next, like the notes of a melody. This idea, set out as early as 1889 in Time and Free Will, led to Creative Evolution (1907) and its “élan vital”. His lectures at the Collège de France drew crowds, and he received the Nobel Prize in Literature in 1927."
+    },
+    "takeaway": {
+      "fr": "Le temps vécu n'est pas celui des horloges.",
+      "en": "Lived time is not clock time."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel prix Bergson reçut-il en 1927 ?",
+        "en": "Which prize did Bergson receive in 1927?"
+      },
+      "options": [
+        {
+          "fr": "Le prix Goncourt",
+          "en": "The Prix Goncourt"
+        },
+        {
+          "fr": "Le prix Nobel de la paix",
+          "en": "The Nobel Peace Prize"
+        },
+        {
+          "fr": "Le prix Nobel de littérature",
+          "en": "The Nobel Prize in Literature"
+        },
+        {
+          "fr": "Le prix de Rome",
+          "en": "The Prix de Rome"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Un philosophe distingué par le Nobel de littérature : le cas est rare.",
+        "en": "A philosopher honoured with the Nobel for literature: a rare case."
+      }
+    },
+    "tags": [
+      "xxe",
+      "france",
+      "temps"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Henri Bergson",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/bergson/"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]
