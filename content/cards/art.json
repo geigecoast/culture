@@ -1879,5 +1879,95 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-022",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Fragonard, L'Escarpolette",
+      "en": "Fragonard, The Swing"
+    },
+    "body": {
+      "fr": "Né à Grasse en 1732, élève de Boucher et prix de Rome, Jean-Honoré Fragonard est le peintre de la grâce et du plaisir à la fin du règne de Louis XV. Vers 1767, il peint Les Hasards heureux de l'escarpolette : dans un jardin luxuriant, une jeune femme en robe rose s'envole sur une balançoire et lance son soulier, sous le regard d'un amant caché dans les fleurs. Selon un témoignage d'époque, c'est un courtisan qui avait commandé la scène. Le tableau est à la Wallace Collection de Londres.",
+      "en": "Born in Grasse in 1732, a pupil of Boucher and winner of the Prix de Rome, Jean-Honoré Fragonard was the painter of grace and pleasure at the end of Louis XV's reign. Around 1767 he painted The Swing: in a lush garden, a young woman in a pink dress flies up on a swing and kicks off her slipper, watched by a lover hidden among the flowers. According to a contemporary account, a courtier had commissioned the scene. The painting is in the Wallace Collection, London."
+    },
+    "takeaway": {
+      "fr": "Le rococo à son sommet : légèreté, jeu et désir.",
+      "en": "Rococo at its height: lightness, play and desire."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Où peut-on voir Les Hasards heureux de l'escarpolette ?",
+        "en": "Where can you see The Swing?"
+      },
+      "options": [
+        {
+          "fr": "Au Louvre",
+          "en": "In the Louvre"
+        },
+        {
+          "fr": "À la Wallace Collection, Londres",
+          "en": "In the Wallace Collection, London"
+        },
+        {
+          "fr": "Au Prado",
+          "en": "In the Prado"
+        },
+        {
+          "fr": "À l'Ermitage",
+          "en": "In the Hermitage"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Le tableau fut acquis au XIXe siècle par un collectionneur anglais.",
+        "en": "The painting was acquired in the 19th century by an English collector."
+      }
+    },
+    "tags": [
+      "rococo",
+      "xviiie",
+      "peinture"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "The Swing",
+          "publisher": "The Wallace Collection",
+          "url": "https://www.wallacecollection.org"
+        },
+        {
+          "title": "Jean-Honoré Fragonard",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Jean-Honore-Fragonard"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/a7399758-ded0-7ce7-aa70-4859387dc203/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Jean-Honoré Fragonard, Arbor with Two Children (Le Nid d'Armour), 1760 — Art Institute of Chicago (Helen Regenstein Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/14766",
+      "altText": {
+        "fr": "Jean-Honoré Fragonard, Le Nid d'amour (1760), sanguine",
+        "en": "Jean-Honoré Fragonard, Arbor with Two Children (1760), red chalk"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/e1cd114a-18c7-f501-af90-4852b47facf1/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Jean-Honoré Fragonard, The Letter, or The Spanish Conversation, c. 1778 — Art Institute of Chicago (Margaret Day Blake Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/52736",
+        "altText": {
+          "fr": "Jean-Honoré Fragonard, La Lettre ou La Conversation espagnole (vers 1778), lavis",
+          "en": "Jean-Honoré Fragonard, The Letter, or The Spanish Conversation (c. 1778), wash drawing"
+        }
+      }
+    ]
   }
 ]

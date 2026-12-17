@@ -1728,5 +1728,106 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "bk-022",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Tacite, Annales",
+      "en": "Tacitus, Annals"
+    },
+    "body": {
+      "fr": "Sénateur, préteur sous Domitien puis consul en 97, Tacite (vers 56 – vers 120) écrit dans les Annales l'histoire de Rome depuis la mort d'Auguste jusqu'au règne de Néron ; une partie du texte est perdue. Il promet d'écrire « sans colère ni parti pris », mais ses phrases brèves et sombres dressent un réquisitoire contre le pouvoir impérial : l'hypocrisie de Tibère, les crimes de Néron, la servilité du Sénat. Ce grand peintre de la tyrannie a nourri, des siècles plus tard, Racine, Montesquieu et tous les penseurs de la liberté politique.",
+      "en": "A senator, praetor under Domitian and consul in 97, Tacitus (c. 56 – c. 120) wrote in the Annals the history of Rome from the death of Augustus to the reign of Nero; part of the text is lost. He promises to write “without anger or partiality”, but his terse, dark sentences amount to an indictment of imperial power: Tiberius's hypocrisy, Nero's crimes, the Senate's servility. This great painter of tyranny nourished, centuries later, Racine, Montesquieu and every thinker of political liberty."
+    },
+    "takeaway": {
+      "fr": "Le plus grand historien de la tyrannie romaine.",
+      "en": "The greatest historian of Roman tyranny."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Par quel événement s'ouvrent les Annales ?",
+        "en": "With what event do the Annals begin?"
+      },
+      "options": [
+        {
+          "fr": "La mort d'Auguste",
+          "en": "The death of Augustus"
+        },
+        {
+          "fr": "L'assassinat de César",
+          "en": "Caesar's assassination"
+        },
+        {
+          "fr": "L'incendie de Rome",
+          "en": "The fire of Rome"
+        },
+        {
+          "fr": "La fondation de Rome",
+          "en": "The founding of Rome"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Le récit commence en 14 apr. J.-C., à l'avènement de Tibère.",
+        "en": "The narrative begins in AD 14, with Tiberius's accession."
+      }
+    },
+    "tags": [
+      "antiquité",
+      "rome",
+      "pouvoir"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Tacitus",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Tacitus-Roman-historian"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Tacite",
+      "year": "vers 115–120",
+      "originalTitle": "Annales (Ab excessu divi Augusti)",
+      "quote": "Sine ira et studio.",
+      "quoteTranslation": {
+        "fr": "Sans colère ni parti pris.",
+        "en": "Without anger or partiality."
+      },
+      "quoteSource": "Annales, livre I, 1"
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/dadfea4b-fbfb-94fa-8e67-c8f3e86e7691/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Roman (cameo) and Italian or French (mount), Cameo Portraying Tiberius, 14-37 (cameo); 1525-1550 (mount) — Art Institute of Chicago (Gift of Marilynn B. Alsdorf)",
+      "sourcePage": "https://www.artic.edu/artworks/119273",
+      "altText": {
+        "fr": "Camée romain à l'effigie de Tibère (14–37), monture de la Renaissance",
+        "en": "Roman cameo portraying Tiberius (14–37), Renaissance mount"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/1128a1f4-85c3-e056-75e0-69564806b3ce/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Roman; minted in Rome, Aureus (Coin) Portraying Emperor Nero, 66 (December)-67 (December), issued by Nero — Art Institute of Chicago (Gift of William F. Dunham)",
+        "sourcePage": "https://www.artic.edu/artworks/4430",
+        "altText": {
+          "fr": "Aureus à l'effigie de Néron, frappé à Rome (66–67)",
+          "en": "Aureus portraying Nero, minted in Rome (66–67)"
+        }
+      }
+    ]
   }
 ]

@@ -1788,5 +1788,84 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "his-022",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "La Saint-Barthélemy (1572)",
+      "en": "The St Bartholomew's Day Massacre (1572)"
+    },
+    "body": {
+      "fr": "Le 18 août 1572, le protestant Henri de Navarre épouse Marguerite de Valois, sœur du roi Charles IX : ce mariage devait sceller la réconciliation entre catholiques et protestants. Quatre jours plus tard, l'amiral de Coligny, chef protestant, est blessé par un tireur. Dans la nuit du 24 août, jour de la Saint-Barthélemy, les chefs protestants sont assassinés, puis la tuerie gagne tout Paris et, pendant des semaines, les provinces : plusieurs milliers de morts. La part de responsabilité de Catherine de Médicis et du roi reste débattue par les historiens.",
+      "en": "On 18 August 1572 the Protestant Henry of Navarre married Margaret of Valois, sister of King Charles IX: the marriage was meant to seal reconciliation between Catholics and Protestants. Four days later Admiral de Coligny, the Protestant leader, was wounded by a gunman. On the night of 24 August, St Bartholomew's Day, the Protestant leaders were murdered, then the killing spread through Paris and, for weeks, to the provinces: several thousand dead. The share of responsibility of Catherine de' Medici and the King is still debated by historians."
+    },
+    "takeaway": {
+      "fr": "Des noces de réconciliation devenues un massacre.",
+      "en": "A wedding of reconciliation that turned into a massacre."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel mariage précède de quelques jours la Saint-Barthélemy ?",
+        "en": "Which wedding took place a few days before the massacre?"
+      },
+      "options": [
+        {
+          "fr": "Henri de Navarre et Marguerite de Valois",
+          "en": "Henry of Navarre and Margaret of Valois"
+        },
+        {
+          "fr": "Henri II et Catherine de Médicis",
+          "en": "Henry II and Catherine de' Medici"
+        },
+        {
+          "fr": "François II et Marie Stuart",
+          "en": "Francis II and Mary Stuart"
+        },
+        {
+          "fr": "Louis XIII et Anne d'Autriche",
+          "en": "Louis XIII and Anne of Austria"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Henri de Navarre deviendra Henri IV.",
+        "en": "Henry of Navarre would become Henry IV."
+      }
+    },
+    "tags": [
+      "guerres de religion",
+      "france",
+      "xvie"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Massacre of Saint Bartholomew's Day",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Massacre-of-Saint-Bartholomews-Day"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/a673064e-37bb-58cc-4f69-c021172bd57f/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Horace Vernet (French, 1789-1863), The Death of the Admiral Coligny, plate four from La Henriade, 1825 — Art Institute of Chicago (The Charles Deering Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/127405",
+      "altText": {
+        "fr": "Horace Vernet, La Mort de l'amiral de Coligny, planche de La Henriade de Voltaire (1825), lithographie",
+        "en": "Horace Vernet, The Death of Admiral Coligny, plate from Voltaire's La Henriade (1825), lithograph"
+      }
+    },
+    "gallery": []
   }
 ]

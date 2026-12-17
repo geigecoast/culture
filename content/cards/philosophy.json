@@ -1572,5 +1572,79 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "ph-022",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Locke, le consentement et la tolérance",
+      "en": "Locke, consent and toleration"
+    },
+    "body": {
+      "fr": "Médecin et philosophe anglais, John Locke (1632–1704) publie en 1689–1690, au lendemain de la Glorieuse Révolution, trois livres décisifs. L'Essai sur l'entendement humain soutient que l'esprit naît comme une page blanche que l'expérience vient remplir. Les Deux Traités du gouvernement fondent le pouvoir sur le consentement des gouvernés, chargé de protéger la vie, la liberté et la propriété, et justifient la résistance à un gouvernement qui trahit cette mission. La Lettre sur la tolérance plaide pour la séparation des affaires de l'Église et de l'État.",
+      "en": "An English physician and philosopher, John Locke (1632–1704) published three decisive books in 1689–90, just after the Glorious Revolution. The Essay Concerning Human Understanding argues that the mind begins as a blank page that experience fills. The Two Treatises of Government ground power in the consent of the governed, charged with protecting life, liberty and property, and justify resistance to a government that betrays that trust. The Letter Concerning Toleration pleads for separating the affairs of Church and State."
+    },
+    "takeaway": {
+      "fr": "Le pouvoir vient du consentement, et peut le perdre.",
+      "en": "Power comes from consent, and can forfeit it."
+    },
+    "quiz": {
+      "question": {
+        "fr": "À quoi Locke compare-t-il l'esprit à la naissance ?",
+        "en": "What does Locke compare the mind to at birth?"
+      },
+      "options": [
+        {
+          "fr": "Une caverne",
+          "en": "A cave"
+        },
+        {
+          "fr": "Un miroir",
+          "en": "A mirror"
+        },
+        {
+          "fr": "Une page blanche",
+          "en": "A blank page"
+        },
+        {
+          "fr": "Une horloge",
+          "en": "A clock"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Pour Locke, toutes nos idées viennent de l'expérience.",
+        "en": "For Locke, all our ideas come from experience."
+      }
+    },
+    "tags": [
+      "xviie",
+      "angleterre",
+      "liberté"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "John Locke",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/locke/"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/cdf9edc2-bea3-16e3-d65c-cd4dbb5e2026/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "John Michael Rysbrack, Three Studies for Statue of John Locke, c. 1754 — Art Institute of Chicago (The Leonora Hall Gurley Memorial Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/83526",
+      "altText": {
+        "fr": "John Michael Rysbrack, Trois études pour une statue de John Locke (vers 1754), dessin",
+        "en": "John Michael Rysbrack, Three Studies for a Statue of John Locke (c. 1754), drawing"
+      }
+    },
+    "gallery": []
   }
 ]

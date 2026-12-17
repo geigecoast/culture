@@ -1536,5 +1536,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-022",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "L'Espagne des autonomies",
+      "en": "Spain's autonomous communities"
+    },
+    "body": {
+      "fr": "Approuvée par référendum le 6 décembre 1978, trois ans après la mort de Franco, la Constitution espagnole fait du pays une monarchie parlementaire et reconnaît le droit à l'autonomie des « nationalités et régions ». L'Espagne compte dix-sept communautés autonomes, dont la Catalogne, le Pays basque et l'Andalousie, plus deux villes autonomes, Ceuta et Melilla. En 2017, un référendum d'indépendance organisé en Catalogne malgré son interdiction par le Tribunal constitutionnel conduit Madrid à suspendre l'autonomie de la région. Les uns défendent l'unité de la nation, d'autres réclament un État fédéral ou l'indépendance.",
+      "en": "Approved by referendum on 6 December 1978, three years after Franco's death, the Spanish Constitution made the country a parliamentary monarchy and recognised the right to autonomy of its “nationalities and regions”. Spain has seventeen autonomous communities, including Catalonia, the Basque Country and Andalusia, plus two autonomous cities, Ceuta and Melilla. In 2017 an independence referendum held in Catalonia despite being banned by the Constitutional Court led Madrid to suspend the region's autonomy. Some defend the unity of the nation; others call for a federal state or independence."
+    },
+    "takeaway": {
+      "fr": "Un État ni centralisé ni fédéral, toujours en débat.",
+      "en": "A state neither centralised nor federal, still under debate."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Combien l'Espagne compte-t-elle de communautés autonomes ?",
+        "en": "How many autonomous communities does Spain have?"
+      },
+      "options": [
+        {
+          "fr": "Neuf",
+          "en": "Nine"
+        },
+        {
+          "fr": "Treize",
+          "en": "Thirteen"
+        },
+        {
+          "fr": "Dix-sept",
+          "en": "Seventeen"
+        },
+        {
+          "fr": "Vingt et une",
+          "en": "Twenty-one"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "S'y ajoutent les deux villes autonomes de Ceuta et Melilla.",
+        "en": "The two autonomous cities of Ceuta and Melilla come on top."
+      }
+    },
+    "tags": [
+      "espagne",
+      "institutions",
+      "débat"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Constitución Española",
+          "publisher": "Congreso de los Diputados",
+          "url": "https://www.congreso.es"
+        },
+        {
+          "title": "Spain",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Spain"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]
