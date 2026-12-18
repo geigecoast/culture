@@ -1604,5 +1604,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-023",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le vote obligatoire",
+      "en": "Compulsory voting"
+    },
+    "body": {
+      "fr": "Dans plusieurs pays, voter n'est pas seulement un droit mais une obligation légale. La Belgique l'a instauré dès 1893, l'Australie au niveau fédéral en 1924 ; l'abstention y est passible d'une amende, et la participation dépasse souvent 90 %. En France, seuls les grands électeurs qui élisent les sénateurs sont tenus de voter. Les partisans y voient une meilleure représentation de toute la population ; les adversaires défendent la liberté de ne pas voter et craignent des votes peu réfléchis.",
+      "en": "In a number of countries, voting is not only a right but a legal duty. Belgium introduced it as early as 1893, Australia at federal level in 1924; abstaining can bring a fine, and turnout often exceeds 90%. In France, only the electors who choose the senators are required to vote. Supporters see better representation of the whole population; opponents defend the freedom not to vote and fear ill-considered votes."
+    },
+    "takeaway": {
+      "fr": "Un devoir civique, ou une liberté contrainte ?",
+      "en": "A civic duty, or a constrained freedom?"
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel pays a instauré le vote obligatoire dès 1893 ?",
+        "en": "Which country introduced compulsory voting as early as 1893?"
+      },
+      "options": [
+        {
+          "fr": "La Belgique",
+          "en": "Belgium"
+        },
+        {
+          "fr": "L'Australie",
+          "en": "Australia"
+        },
+        {
+          "fr": "La Suisse",
+          "en": "Switzerland"
+        },
+        {
+          "fr": "Le Brésil",
+          "en": "Brazil"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "L'Australie l'a adopté pour les élections fédérales en 1924.",
+        "en": "Australia adopted it for federal elections in 1924."
+      }
+    },
+    "tags": [
+      "élections",
+      "comparaison",
+      "débat"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Compulsory voting",
+          "publisher": "International IDEA",
+          "url": "https://www.idea.int"
+        },
+        {
+          "title": "Voting is compulsory",
+          "publisher": "Australian Electoral Commission",
+          "url": "https://www.aec.gov.au"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

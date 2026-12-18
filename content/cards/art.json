@@ -1969,5 +1969,95 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-023",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Ingres, le culte de la ligne",
+      "en": "Ingres, the cult of line"
+    },
+    "body": {
+      "fr": "Élève de David, Jean-Auguste-Dominique Ingres (1780–1867) passe de longues années en Italie et dirige l'Académie de France à Rome de 1835 à 1841. Champion du dessin, il prolonge les corps pour la beauté de la ligne : on a reproché à sa Grande Odalisque (1814), au Louvre, d'avoir quelques vertèbres de trop. Défenseur de la tradition classique, il s'oppose à Delacroix, maître de la couleur. Violoniste à ses heures, il a laissé une expression : le « violon d'Ingres ».",
+      "en": "A pupil of David, Jean-Auguste-Dominique Ingres (1780–1867) spent many years in Italy and directed the French Academy in Rome from 1835 to 1841. A champion of drawing, he lengthened bodies for the beauty of the line: critics complained that his Grande Odalisque (1814), in the Louvre, had a few vertebrae too many. A defender of the classical tradition, he stood against Delacroix, the master of colour. A violinist in his spare time, he left the French language an expression: the “violon d'Ingres”."
+    },
+    "takeaway": {
+      "fr": "La ligne avant tout, quitte à tordre l'anatomie.",
+      "en": "Line above all, even at the cost of anatomy."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Que désigne l'expression « violon d'Ingres » ?",
+        "en": "What does the expression “violon d'Ingres” mean?"
+      },
+      "options": [
+        {
+          "fr": "Un passe-temps favori",
+          "en": "A favourite pastime"
+        },
+        {
+          "fr": "Un chef-d'œuvre",
+          "en": "A masterpiece"
+        },
+        {
+          "fr": "Une erreur de dessin",
+          "en": "A drawing mistake"
+        },
+        {
+          "fr": "Un instrument rare",
+          "en": "A rare instrument"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Le peintre jouait du violon en amateur passionné.",
+        "en": "The painter was a keen amateur violinist."
+      }
+    },
+    "tags": [
+      "néoclassicisme",
+      "xixe",
+      "peinture"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "J.-A.-D. Ingres",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Jean-Auguste-Dominique-Ingres"
+        },
+        {
+          "title": "La Grande Odalisque",
+          "publisher": "Musée du Louvre",
+          "url": "https://www.louvre.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/8d119fd0-2f57-f20e-a3f5-a573904001e9/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Jean-Auguste-Dominique Ingres (French, 1780-1867), Amédée-David, the Comte de Pastoret, 1823–26 — Art Institute of Chicago (Estate of Dorothy Eckhart Williams; Robert Allerton, Bertha E. Brown, and Major Acquisitions funds)",
+      "sourcePage": "https://www.artic.edu/artworks/111317",
+      "altText": {
+        "fr": "Jean-Auguste-Dominique Ingres, Amédée-David, comte de Pastoret (1823–1826)",
+        "en": "Jean-Auguste-Dominique Ingres, Amédée-David, Comte de Pastoret (1823–26)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/1b5f6f80-f43d-f710-7759-6b95de9d2c87/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Jean–Auguste–Dominique Ingres, Charles X in his Coronation Robes, c. 1828 — Art Institute of Chicago (Worcester Sketch Fund)",
+        "sourcePage": "https://www.artic.edu/artworks/12104",
+        "altText": {
+          "fr": "Jean-Auguste-Dominique Ingres, Charles X en costume du sacre (vers 1828), aquarelle",
+          "en": "Jean-Auguste-Dominique Ingres, Charles X in his Coronation Robes (c. 1828), watercolour"
+        }
+      }
+    ]
   }
 ]

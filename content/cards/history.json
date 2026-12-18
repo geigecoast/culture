@@ -1867,5 +1867,84 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "his-023",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "La Glorieuse Révolution (1688)",
+      "en": "The Glorious Revolution (1688)"
+    },
+    "body": {
+      "fr": "En 1688, la naissance d'un fils au roi catholique Jacques II fait craindre aux élites anglaises une dynastie catholique. Sept notables appellent le protestant Guillaume d'Orange, stathouder des Provinces-Unies et époux de Marie, fille du roi. Guillaume débarque à Torbay en novembre ; Jacques II s'enfuit en France. En 1689, le Parlement offre la couronne conjointement à Guillaume III et Marie II, avec un Bill of Rights qui interdit au roi de lever l'impôt ou une armée en temps de paix sans le Parlement. L'Angleterre devient une monarchie limitée.",
+      "en": "In 1688 the birth of a son to the Catholic King James II made England's elites fear a Catholic dynasty. Seven notables called on the Protestant William of Orange, stadtholder of the Dutch Republic and husband of the King's daughter Mary. William landed at Torbay in November; James II fled to France. In 1689 Parliament offered the crown jointly to William III and Mary II, together with a Bill of Rights forbidding the King to raise taxes, or an army in peacetime, without Parliament. England became a limited monarchy."
+    },
+    "takeaway": {
+      "fr": "Le jour où le Parlement choisit son roi.",
+      "en": "The day Parliament chose its king."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui débarque à Torbay en novembre 1688 ?",
+        "en": "Who landed at Torbay in November 1688?"
+      },
+      "options": [
+        {
+          "fr": "Jacques II",
+          "en": "James II"
+        },
+        {
+          "fr": "Charles II",
+          "en": "Charles II"
+        },
+        {
+          "fr": "Guillaume d'Orange",
+          "en": "William of Orange"
+        },
+        {
+          "fr": "Oliver Cromwell",
+          "en": "Oliver Cromwell"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Gendre de Jacques II, il régna sous le nom de Guillaume III.",
+        "en": "James II's son-in-law, he reigned as William III."
+      }
+    },
+    "tags": [
+      "xviie",
+      "angleterre",
+      "monarchie"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Glorious Revolution",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Glorious-Revolution"
+        },
+        {
+          "title": "The Bill of Rights 1689",
+          "publisher": "UK Parliament",
+          "url": "https://www.parliament.uk"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/602ad76b-186a-50f4-1eaa-3cf589b5cc66/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Bristol, England, Dish Depicting King William III and Queen Mary II of England, c. 1688–1727 — Art Institute of Chicago (Richard T. Crane Jr. Memorial Fund)",
+      "sourcePage": "https://www.artic.edu/artworks/109250",
+      "altText": {
+        "fr": "Plat de Bristol à l'effigie du roi Guillaume III et de la reine Marie II (vers 1688–1727), faïence",
+        "en": "Bristol dish depicting King William III and Queen Mary II (c. 1688–1727), tin-glazed earthenware"
+      }
+    },
+    "gallery": []
   }
 ]

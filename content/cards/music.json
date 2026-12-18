@@ -1664,5 +1664,84 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "mus-022",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Liszt, le virtuose",
+      "en": "Liszt, the virtuoso"
+    },
+    "body": {
+      "fr": "Né en 1811 dans le royaume de Hongrie, Franz Liszt est le plus grand pianiste de son siècle. Ses tournées européennes déchaînent une ferveur que le poète Heine baptise « Lisztomanie », et il est l'un des premiers à donner seul des concerts entiers : le récital de piano est né. Installé ensuite à Weimar, il invente le poème symphonique et écrit ses Rhapsodies hongroises. Entré dans les ordres mineurs, l'« abbé Liszt » meurt en 1886 à Bayreuth, où règne son gendre Wagner.",
+      "en": "Born in 1811 in the Kingdom of Hungary, Franz Liszt was the greatest pianist of his century. His European tours stirred a fervour the poet Heine called “Lisztomania”, and he was one of the first to give whole concerts alone: the piano recital was born. Later settled in Weimar, he invented the symphonic poem and wrote his Hungarian Rhapsodies. Having taken minor orders, “Abbé Liszt” died in 1886 in Bayreuth, the domain of his son-in-law Wagner."
+    },
+    "takeaway": {
+      "fr": "La première idole des foules : un pianiste.",
+      "en": "The first idol of the crowds: a pianist."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel genre musical Liszt a-t-il inventé ?",
+        "en": "Which musical genre did Liszt invent?"
+      },
+      "options": [
+        {
+          "fr": "La fugue",
+          "en": "The fugue"
+        },
+        {
+          "fr": "La sonate",
+          "en": "The sonata"
+        },
+        {
+          "fr": "L'opéra bouffe",
+          "en": "Opera buffa"
+        },
+        {
+          "fr": "Le poème symphonique",
+          "en": "The symphonic poem"
+        }
+      ],
+      "answerIndex": 3,
+      "explanation": {
+        "fr": "Une œuvre orchestrale en un mouvement, inspirée d'un texte ou d'une image.",
+        "en": "A one-movement orchestral work inspired by a text or an image."
+      }
+    },
+    "tags": [
+      "romantisme",
+      "piano",
+      "hongrie"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Franz Liszt",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Franz-Liszt"
+        },
+        {
+          "title": "Liszt",
+          "publisher": "Philharmonie de Paris",
+          "url": "https://philharmoniedeparis.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/79fb9f83-4846-3b8c-f6ce-d13be7e162dc/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Achille Devéria (French, 1800-1857), Portrait of Franz Liszt, published August 1832 — Art Institute of Chicago (Through prior acquisition of the Mr. and Mrs. Potter Palmer Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/111877",
+      "altText": {
+        "fr": "Achille Devéria, Portrait de Franz Liszt (1832), lithographie",
+        "en": "Achille Devéria, Portrait of Franz Liszt (1832), lithograph"
+      }
+    },
+    "gallery": []
   }
 ]

@@ -1483,5 +1483,74 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-16"
+  },
+  {
+    "id": "geo-022",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le Sahara occidental",
+      "en": "Western Sahara"
+    },
+    "body": {
+      "fr": "Ancienne colonie espagnole, le Sahara occidental est disputé depuis le départ de l'Espagne en 1975–1976. Le Maroc, qui en contrôle la plus grande partie, le considère comme ses provinces du Sud et propose depuis 2007 un plan d'autonomie. Le Front Polisario, soutenu par l'Algérie, a proclamé en 1976 une République arabe sahraouie démocratique et réclame un référendum d'autodétermination. Un cessez-le-feu conclu en 1991 sous l'égide de l'ONU a été rompu en 2020. La même année, les États-Unis ont reconnu la souveraineté marocaine, et la France a soutenu le plan d'autonomie en 2024.",
+      "en": "A former Spanish colony, Western Sahara has been disputed since Spain's departure in 1975–76. Morocco, which controls most of it, regards it as its Southern Provinces and has proposed an autonomy plan since 2007. The Polisario Front, backed by Algeria, proclaimed a Sahrawi Arab Democratic Republic in 1976 and calls for a referendum on self-determination. A ceasefire agreed in 1991 under UN auspices broke down in 2020. That same year the United States recognised Moroccan sovereignty, and France backed the autonomy plan in 2024."
+    },
+    "takeaway": {
+      "fr": "Un référendum promis depuis 1991, jamais organisé.",
+      "en": "A referendum promised since 1991, never held."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quelle mission de l'ONU devait organiser le référendum au Sahara occidental ?",
+        "en": "Which UN mission was meant to organise the Western Sahara referendum?"
+      },
+      "options": [
+        {
+          "fr": "La FINUL",
+          "en": "UNIFIL"
+        },
+        {
+          "fr": "La MONUSCO",
+          "en": "MONUSCO"
+        },
+        {
+          "fr": "La MINURSO",
+          "en": "MINURSO"
+        },
+        {
+          "fr": "L'UNFICYP",
+          "en": "UNFICYP"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "La FINUL est au Liban, l'UNFICYP à Chypre.",
+        "en": "UNIFIL is in Lebanon, UNFICYP in Cyprus."
+      }
+    },
+    "tags": [
+      "afrique",
+      "maroc",
+      "décolonisation"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Western Sahara",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Western-Sahara"
+        },
+        {
+          "title": "MINURSO",
+          "publisher": "Nations unies",
+          "url": "https://minurso.unmissions.org"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-18"
   }
 ]
