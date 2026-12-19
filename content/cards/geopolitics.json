@@ -1552,5 +1552,74 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-18"
+  },
+  {
+    "id": "geo-023",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Les Malouines",
+      "en": "The Falkland Islands"
+    },
+    "body": {
+      "fr": "Dans l'Atlantique Sud, l'archipel des Malouines est sous administration britannique depuis 1833 ; l'Argentine, qui les appelle Malvinas, en revendique la souveraineté. Le 2 avril 1982, la junte militaire argentine les envahit ; le Royaume-Uni de Margaret Thatcher envoie une force navale, et les troupes argentines capitulent le 14 juin. La défaite précipite la chute de la junte. Lors d'un référendum en 2013, les habitants ont voté à 99,8 % pour rester un territoire britannique, mais Buenos Aires maintient sa revendication.",
+      "en": "In the South Atlantic, the Falkland Islands have been under British administration since 1833; Argentina, which calls them the Malvinas, claims sovereignty over them. On 2 April 1982 Argentina's military junta invaded; Margaret Thatcher's United Kingdom sent a naval task force, and the Argentine troops surrendered on 14 June. The defeat hastened the junta's fall. In a 2013 referendum the inhabitants voted by 99.8% to remain a British territory, but Buenos Aires maintains its claim."
+    },
+    "takeaway": {
+      "fr": "Une guerre de dix semaines, une revendication intacte.",
+      "en": "A ten-week war, an undiminished claim."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel nom les Argentins donnent-ils aux Malouines ?",
+        "en": "What do Argentines call the Falkland Islands?"
+      },
+      "options": [
+        {
+          "fr": "Las Malvinas",
+          "en": "Las Malvinas"
+        },
+        {
+          "fr": "Tierra del Fuego",
+          "en": "Tierra del Fuego"
+        },
+        {
+          "fr": "Las Georgias",
+          "en": "Las Georgias"
+        },
+        {
+          "fr": "Patagonia",
+          "en": "Patagonia"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Le nom vient des marins de Saint-Malo, d'où aussi « Malouines ».",
+        "en": "The name comes from sailors from Saint-Malo, as does the French “Malouines”."
+      }
+    },
+    "tags": [
+      "atlantique sud",
+      "royaume-uni",
+      "argentine"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Falkland Islands",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Falkland-Islands"
+        },
+        {
+          "title": "Falkland Islands War",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Falkland-Islands-War"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-19"
   }
 ]

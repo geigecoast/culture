@@ -1829,5 +1829,78 @@
         }
       }
     ]
+  },
+  {
+    "id": "bk-023",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Madame de Sévigné, Lettres",
+      "en": "Madame de Sévigné, Letters"
+    },
+    "body": {
+      "fr": "Quand sa fille, devenue comtesse de Grignan, part pour la Provence en 1671, Marie de Rabutin-Chantal, marquise de Sévigné (1626–1696), commence avec elle une correspondance qui durera un quart de siècle. Nouvelles de la cour et de Paris, procès de Fouquet, suicide du maître d'hôtel Vatel à Chantilly, lectures, chagrins et tendresse : ces lettres vives et spirituelles, jamais destinées à la publication, ne paraissent qu'après sa mort, à partir de 1725. Elles sont devenues le modèle de l'art épistolaire français.",
+      "en": "When her daughter, now Countess of Grignan, left for Provence in 1671, Marie de Rabutin-Chantal, Marquise de Sévigné (1626–1696), began a correspondence with her that would last a quarter of a century. News of the court and of Paris, Fouquet's trial, the suicide of the steward Vatel at Chantilly, books, sorrows and tenderness: these lively, witty letters, never meant for publication, appeared only after her death, from 1725. They became the model of French letter-writing."
+    },
+    "takeaway": {
+      "fr": "Le Grand Siècle raconté au jour le jour, d'une mère à sa fille.",
+      "en": "The Grand Siècle told day by day, from a mother to her daughter."
+    },
+    "quiz": {
+      "question": {
+        "fr": "À qui sont adressées la plupart des lettres de Madame de Sévigné ?",
+        "en": "To whom are most of Madame de Sévigné's letters addressed?"
+      },
+      "options": [
+        {
+          "fr": "À Louis XIV",
+          "en": "Louis XIV"
+        },
+        {
+          "fr": "À sa fille",
+          "en": "Her daughter"
+        },
+        {
+          "fr": "À La Rochefoucauld",
+          "en": "La Rochefoucauld"
+        },
+        {
+          "fr": "À Fouquet",
+          "en": "Fouquet"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Sa fille, Madame de Grignan, vivait en Provence.",
+        "en": "Her daughter, Madame de Grignan, lived in Provence."
+      }
+    },
+    "tags": [
+      "xviie",
+      "haute société",
+      "correspondance"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Marie de Rabutin-Chantal, marquise de Sévigné",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Marie-de-Rabutin-Chantal-marquise-de-Sevigne"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Madame de Sévigné",
+      "year": "1671–1696",
+      "originalTitle": "Lettres"
+    }
   }
 ]

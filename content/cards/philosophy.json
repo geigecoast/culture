@@ -1646,5 +1646,68 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "ph-023",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Thomas d'Aquin, la foi et la raison",
+      "en": "Thomas Aquinas, faith and reason"
+    },
+    "body": {
+      "fr": "Dominicain, élève d'Albert le Grand et maître à l'université de Paris, Thomas d'Aquin (1225–1274) entreprend de concilier la philosophie d'Aristote, redécouverte en Occident, avec la foi chrétienne : la raison et la révélation, venant toutes deux de Dieu, ne peuvent se contredire. Sa Somme théologique, restée inachevée, propose notamment cinq « voies » pour démontrer l'existence de Dieu. Peu avant sa mort, il cesse d'écrire, jugeant que tout ce qu'il avait écrit lui semblait « comme de la paille ». Canonisé en 1323, il est le « Docteur angélique ».",
+      "en": "A Dominican, pupil of Albert the Great and master at the University of Paris, Thomas Aquinas (1225–1274) set out to reconcile the philosophy of Aristotle, rediscovered in the West, with Christian faith: reason and revelation, both coming from God, cannot contradict each other. His Summa Theologiae, left unfinished, notably proposes five “ways” to demonstrate the existence of God. Shortly before his death he stopped writing, saying that all he had written seemed to him “like straw”. Canonised in 1323, he is the “Angelic Doctor”."
+    },
+    "takeaway": {
+      "fr": "La raison et la foi, deux chemins vers une même vérité.",
+      "en": "Reason and faith, two paths to the same truth."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel philosophe antique Thomas d'Aquin cherche-t-il à concilier avec la foi ?",
+        "en": "Which ancient philosopher did Aquinas seek to reconcile with faith?"
+      },
+      "options": [
+        {
+          "fr": "Platon",
+          "en": "Plato"
+        },
+        {
+          "fr": "Aristote",
+          "en": "Aristotle"
+        },
+        {
+          "fr": "Épicure",
+          "en": "Epicurus"
+        },
+        {
+          "fr": "Plotin",
+          "en": "Plotinus"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Thomas l'appelle simplement « le Philosophe ».",
+        "en": "Thomas calls him simply “the Philosopher”."
+      }
+    },
+    "tags": [
+      "moyen âge",
+      "scolastique",
+      "foi"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Saint Thomas Aquinas",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/aquinas/"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

@@ -1743,5 +1743,73 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "mus-023",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Mozart, Don Giovanni",
+      "en": "Mozart, Don Giovanni"
+    },
+    "body": {
+      "fr": "Créé à Prague le 29 octobre 1787, Don Giovanni est le deuxième opéra né de la collaboration de Mozart avec le librettiste Lorenzo Da Ponte, après Les Noces de Figaro. Le séducteur impénitent y collectionne les conquêtes, que son valet Leporello énumère dans le célèbre « air du catalogue ». Mais il a tué le Commandeur, dont la statue vient le chercher pour l'entraîner en enfer. Mêlant comique et terreur, l'œuvre est qualifiée de « dramma giocoso » ; Kierkegaard lui consacra des pages célèbres dans Ou bien… ou bien.",
+      "en": "First performed in Prague on 29 October 1787, Don Giovanni is the second opera born of Mozart's collaboration with the librettist Lorenzo Da Ponte, after The Marriage of Figaro. The unrepentant seducer collects conquests, which his servant Leporello lists in the famous “catalogue aria”. But he has killed the Commendatore, whose statue comes to drag him down to hell. Blending comedy and terror, the work is called a “dramma giocoso”; Kierkegaard devoted famous pages to it in Either/Or."
+    },
+    "takeaway": {
+      "fr": "Le séducteur face à la statue du Commandeur.",
+      "en": "The seducer facing the Commendatore's statue."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Dans quelle ville Don Giovanni fut-il créé ?",
+        "en": "In which city was Don Giovanni first performed?"
+      },
+      "options": [
+        {
+          "fr": "Vienne",
+          "en": "Vienna"
+        },
+        {
+          "fr": "Salzbourg",
+          "en": "Salzburg"
+        },
+        {
+          "fr": "Milan",
+          "en": "Milan"
+        },
+        {
+          "fr": "Prague",
+          "en": "Prague"
+        }
+      ],
+      "answerIndex": 3,
+      "explanation": {
+        "fr": "Les Noces de Figaro y avaient triomphé l'année précédente.",
+        "en": "The Marriage of Figaro had triumphed there the year before."
+      }
+    },
+    "tags": [
+      "classique",
+      "opéra",
+      "mozart"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Wolfgang Amadeus Mozart",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Wolfgang-Amadeus-Mozart"
+        },
+        {
+          "title": "Mozarteum Salzburg",
+          "publisher": "Internationale Stiftung Mozarteum",
+          "url": "https://mozarteum.at"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]
