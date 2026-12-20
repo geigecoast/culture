@@ -1946,5 +1946,84 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "his-024",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "476, la fin de l'Empire romain d'Occident",
+      "en": "476, the end of the Western Roman Empire"
+    },
+    "body": {
+      "fr": "Depuis le début du Ve siècle, l'Empire romain d'Occident vacille : la cour s'est réfugiée à Ravenne, Rome a été pillée par les Wisigoths en 410 puis par les Vandales en 455. En 476, le chef germanique Odoacre, à la tête des troupes fédérées d'Italie, dépose le jeune empereur Romulus, surnommé Augustule, le « petit Auguste ». Il renvoie les insignes impériaux à Constantinople et gouverne l'Italie en roi. Les historiens débattent encore pour savoir si 476 marque une chute brutale ou une lente transformation.",
+      "en": "From the early 5th century the Western Roman Empire was tottering: the court had withdrawn to Ravenna, and Rome had been sacked by the Visigoths in 410 and by the Vandals in 455. In 476 the Germanic leader Odoacer, at the head of the federate troops in Italy, deposed the young Emperor Romulus, nicknamed Augustulus, “little Augustus”. He sent the imperial insignia back to Constantinople and ruled Italy as king. Historians still debate whether 476 marks a sudden fall or a slow transformation."
+    },
+    "takeaway": {
+      "fr": "Un empereur enfant déposé, et l'Occident romain s'éteint.",
+      "en": "A boy emperor deposed, and the Roman West fades out."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui dépose Romulus Augustule en 476 ?",
+        "en": "Who deposed Romulus Augustulus in 476?"
+      },
+      "options": [
+        {
+          "fr": "Alaric",
+          "en": "Alaric"
+        },
+        {
+          "fr": "Attila",
+          "en": "Attila"
+        },
+        {
+          "fr": "Genséric",
+          "en": "Genseric"
+        },
+        {
+          "fr": "Odoacre",
+          "en": "Odoacer"
+        }
+      ],
+      "answerIndex": 3,
+      "explanation": {
+        "fr": "Alaric avait pillé Rome en 410 ; Attila était mort en 453.",
+        "en": "Alaric had sacked Rome in 410; Attila had died in 453."
+      }
+    },
+    "tags": [
+      "antiquité",
+      "rome",
+      "empire"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Romulus Augustulus",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Romulus-Augustulus"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/41127971-248e-7f00-7aa7-429a72bd0ad8/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Byzantine, minted in Ravenna, Italy, Solidus (Coin) of Honorius, 405 — Art Institute of Chicago (Gift of Martin A. Ryerson)",
+      "sourcePage": "https://www.artic.edu/artworks/96054",
+      "altText": {
+        "fr": "Solidus d'or de l'empereur Honorius, frappé à Ravenne (405)",
+        "en": "Gold solidus of Emperor Honorius, minted in Ravenna (405)"
+      }
+    },
+    "gallery": []
   }
 ]

@@ -1902,5 +1902,95 @@
       "year": "1671–1696",
       "originalTitle": "Lettres"
     }
+  },
+  {
+    "id": "bk-024",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Corneille, Cinna",
+      "en": "Corneille, Cinna"
+    },
+    "body": {
+      "fr": "Dans Cinna ou la Clémence d'Auguste, créée vers 1641, Pierre Corneille met en scène un complot contre l'empereur Auguste, ourdi par le jeune Cinna pour l'amour d'Émilie, qui veut venger son père. Découvrant la trahison, Auguste hésite entre la vengeance et le pardon, puis choisit la clémence et offre son amitié à celui qui voulait le tuer. La pièce, inspirée de Sénèque, fait du pardon le sommet de la puissance : le prince vraiment souverain est celui qui se gouverne lui-même.",
+      "en": "In Cinna, or the Clemency of Augustus, first staged around 1641, Pierre Corneille dramatises a plot against the Emperor Augustus, hatched by the young Cinna for love of Émilie, who seeks to avenge her father. Discovering the betrayal, Augustus wavers between revenge and forgiveness, then chooses clemency and offers his friendship to the man who wanted to kill him. Inspired by Seneca, the play makes forgiveness the height of power: the truly sovereign prince is the one who governs himself."
+    },
+    "takeaway": {
+      "fr": "Pardonner, c'est régner deux fois.",
+      "en": "To forgive is to reign twice over."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Que choisit finalement Auguste face aux conjurés ?",
+        "en": "What does Augustus finally choose when faced with the conspirators?"
+      },
+      "options": [
+        {
+          "fr": "La vengeance",
+          "en": "Revenge"
+        },
+        {
+          "fr": "L'exil",
+          "en": "Exile"
+        },
+        {
+          "fr": "La clémence",
+          "en": "Clemency"
+        },
+        {
+          "fr": "L'abdication",
+          "en": "Abdication"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "D'où le sous-titre de la pièce : la Clémence d'Auguste.",
+        "en": "Hence the play's subtitle: the Clemency of Augustus."
+      }
+    },
+    "tags": [
+      "xviie",
+      "théâtre",
+      "pouvoir"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Pierre Corneille",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Pierre-Corneille"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Pierre Corneille",
+      "year": "vers 1641",
+      "originalTitle": "Cinna ou la Clémence d'Auguste",
+      "quote": "Je suis maître de moi comme de l'univers ;\nJe le suis, je veux l'être.",
+      "quoteTranslation": {
+        "fr": "Je suis maître de moi comme de l'univers ; je le suis, je veux l'être.",
+        "en": "I am master of myself as of the universe; I am, and wish to be."
+      },
+      "quoteSource": "acte V, scène 3"
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/ca9dcc82-d441-e027-0fc3-835af18f8b4e/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Roman; minted in Lugdunum (now Lyon, France), Denarius (Coin) Portraying Emperor Augustus, 2 BCE-4 CE — Art Institute of Chicago (Gift of Mrs. William Nelson Pelouze)",
+      "sourcePage": "https://www.artic.edu/artworks/9954",
+      "altText": {
+        "fr": "Denier d'argent à l'effigie d'Auguste, frappé à Lyon (2 av. J.-C. – 4 apr. J.-C.)",
+        "en": "Silver denarius portraying Augustus, minted in Lyon (2 BCE – 4 CE)"
+      }
+    },
+    "gallery": []
   }
 ]

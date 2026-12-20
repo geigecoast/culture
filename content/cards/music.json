@@ -1811,5 +1811,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "mus-024",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Farinelli et les castrats",
+      "en": "Farinelli and the castrati"
+    },
+    "body": {
+      "fr": "Aux XVIIe et XVIIIe siècles, surtout en Italie, des garçons doués étaient castrés avant la puberté pour conserver une voix aiguë qu'ils alliaient à la puissance de souffle d'un adulte. Le plus célèbre, Carlo Broschi, dit Farinelli (1705–1782), triomphe dans toute l'Europe avant de partir en 1737 pour Madrid. Selon la tradition, il chante chaque soir pendant des années les mêmes airs pour apaiser la mélancolie du roi Philippe V. La pratique, condamnée, disparaît au XIXe siècle ; le dernier castrat, Alessandro Moreschi, chanteur de la chapelle Sixtine, a laissé des enregistrements au début du XXe siècle.",
+      "en": "In the 17th and 18th centuries, above all in Italy, gifted boys were castrated before puberty to keep a high voice combined with an adult's breath power. The most famous, Carlo Broschi, known as Farinelli (1705–1782), triumphed across Europe before leaving for Madrid in 1737. By tradition, he sang the same arias every evening for years to soothe the melancholy of King Philip V. The practice, condemned, died out in the 19th century; the last castrato, Alessandro Moreschi, a singer in the Sistine Chapel, left recordings in the early 20th century."
+    },
+    "takeaway": {
+      "fr": "Des voix d'ange, au prix d'une mutilation.",
+      "en": "Angelic voices, at the price of mutilation."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Pour quel roi Farinelli chanta-t-il chaque soir ?",
+        "en": "For which king did Farinelli sing every evening?"
+      },
+      "options": [
+        {
+          "fr": "Louis XV",
+          "en": "Louis XV"
+        },
+        {
+          "fr": "Philippe V d'Espagne",
+          "en": "Philip V of Spain"
+        },
+        {
+          "fr": "George II",
+          "en": "George II"
+        },
+        {
+          "fr": "Frédéric II de Prusse",
+          "en": "Frederick II of Prussia"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Il resta à la cour d'Espagne sous son successeur Ferdinand VI.",
+        "en": "He stayed at the Spanish court under his successor Ferdinand VI."
+      }
+    },
+    "tags": [
+      "baroque",
+      "opéra",
+      "voix"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Farinelli",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Farinelli"
+        },
+        {
+          "title": "Les castrats",
+          "publisher": "Philharmonie de Paris",
+          "url": "https://philharmoniedeparis.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

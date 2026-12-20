@@ -1709,5 +1709,68 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "ph-024",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Sartre, l'existence précède l'essence",
+      "en": "Sartre, existence precedes essence"
+    },
+    "body": {
+      "fr": "Le 29 octobre 1945, à Paris, Jean-Paul Sartre (1905–1980) donne une conférence publiée l'année suivante sous le titre L'existentialisme est un humanisme. Sa thèse : chez l'homme, « l'existence précède l'essence ». Il n'y a pas de nature humaine fixée d'avance ; l'homme existe d'abord, puis se définit par ses actes. Il est donc « condamné à être libre » et responsable de ce qu'il fait de lui-même. Auteur de L'Être et le Néant (1943), Sartre refusa le prix Nobel de littérature en 1964.",
+      "en": "On 29 October 1945, in Paris, Jean-Paul Sartre (1905–1980) gave a lecture published the following year as Existentialism Is a Humanism. His thesis: in human beings, “existence precedes essence”. There is no human nature fixed in advance; man first exists, then defines himself through his acts. He is therefore “condemned to be free” and responsible for what he makes of himself. The author of Being and Nothingness (1943), Sartre declined the Nobel Prize in Literature in 1964."
+    },
+    "takeaway": {
+      "fr": "Nous ne sommes rien d'autre que ce que nous faisons de nous.",
+      "en": "We are nothing other than what we make of ourselves."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Selon Sartre, chez l'homme, qu'est-ce qui précède l'essence ?",
+        "en": "According to Sartre, what precedes essence in human beings?"
+      },
+      "options": [
+        {
+          "fr": "La raison",
+          "en": "Reason"
+        },
+        {
+          "fr": "L'existence",
+          "en": "Existence"
+        },
+        {
+          "fr": "Dieu",
+          "en": "God"
+        },
+        {
+          "fr": "La société",
+          "en": "Society"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "L'homme se définit après coup, par ses choix.",
+        "en": "Man defines himself afterwards, through his choices."
+      }
+    },
+    "tags": [
+      "xxe",
+      "france",
+      "liberté"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Jean-Paul Sartre",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/sartre/"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

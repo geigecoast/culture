@@ -1672,5 +1672,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-024",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "La Constitution de Weimar (1919)",
+      "en": "The Weimar Constitution (1919)"
+    },
+    "body": {
+      "fr": "Adoptée en août 1919 à Weimar, où siégeait l'Assemblée nationale, la Constitution de la première république allemande est l'une des plus démocratiques de son temps : suffrage universel, y compris pour les femmes, représentation proportionnelle intégrale et président élu par le peuple pour sept ans. Mais son article 48 permet au président de gouverner par décrets en cas de crise, ce qui se généralise à partir de 1930. Hitler devient chancelier en janvier 1933. Les historiens débattent de la part des institutions et de celle de la crise économique dans cet effondrement.",
+      "en": "Adopted in August 1919 in Weimar, where the National Assembly sat, the constitution of Germany's first republic was one of the most democratic of its time: universal suffrage, including for women, full proportional representation and a president elected by the people for seven years. But its Article 48 allowed the president to rule by decree in a crisis, which became the norm from 1930. Hitler became Chancellor in January 1933. Historians debate how much the collapse owed to the institutions and how much to the economic crisis."
+    },
+    "takeaway": {
+      "fr": "Une constitution exemplaire, emportée en quatorze ans.",
+      "en": "An exemplary constitution, swept away in fourteen years."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel article permettait au président de Weimar de gouverner par décrets ?",
+        "en": "Which article let the Weimar president rule by decree?"
+      },
+      "options": [
+        {
+          "fr": "L'article 16",
+          "en": "Article 16"
+        },
+        {
+          "fr": "L'article 48",
+          "en": "Article 48"
+        },
+        {
+          "fr": "L'article 67",
+          "en": "Article 67"
+        },
+        {
+          "fr": "L'article 49",
+          "en": "Article 49"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "L'article 16 est celui de la Constitution française de 1958.",
+        "en": "Article 16 belongs to the French Constitution of 1958."
+      }
+    },
+    "tags": [
+      "allemagne",
+      "institutions",
+      "débat"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Weimarer Republik",
+          "publisher": "Deutsches Historisches Museum",
+          "url": "https://www.dhm.de"
+        },
+        {
+          "title": "Deutscher Bundestag",
+          "publisher": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

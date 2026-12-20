@@ -146,6 +146,8 @@ CARDS = {
  "mus-022": [("aic", 111877, "Achille Devéria, Portrait de Franz Liszt (1832), lithographie", "Achille Devéria, Portrait of Franz Liszt (1832), lithograph")],
  "art-024": [("aic", 51577, "Jean Siméon Chardin, La Nappe blanche (vers 1731–1732)", "Jean Siméon Chardin, The White Tablecloth (c. 1731–32)"),
              ("aic", 102131, "Jean Siméon Chardin, Autoportrait à l'abat-jour (vers 1776), pastel", "Jean Siméon Chardin, Self-Portrait with a Visor (c. 1776), pastel")],
+ "bk-024": [("aic", 9954, "Denier d'argent à l'effigie d'Auguste, frappé à Lyon (2 av. J.-C. – 4 apr. J.-C.)", "Silver denarius portraying Augustus, minted in Lyon (2 BCE – 4 CE)")],
+ "his-024": [("aic", 96054, "Solidus d'or de l'empereur Honorius, frappé à Ravenne (405)", "Gold solidus of Emperor Honorius, minted in Ravenna (405)")],
  "ph-017": [("aic", 16183, "Matteo di Giovanni, La Vision de saint Augustin (1476)", "Matteo di Giovanni, Saint Augustine's Vision of Saints Jerome and John the Baptist (1476)"),
             ("aic", 8034, "Paolo Veneziano, Saint Augustin et saint Pierre (vers 1350)", "Paolo Veneziano, Saints Augustine and Peter (c. 1350)")],
  "pol-016": [("aic", 17962, "Louis Léopold Boilly, Les Arcades du Palais-Royal (vers 1804) ; le Conseil d'État siège au Palais-Royal", "Louis Léopold Boilly, The Arcades at the Palais-Royal (c. 1804); the Conseil d'État sits in the Palais-Royal")],
