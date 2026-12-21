@@ -1879,5 +1879,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "mus-025",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Bizet, Carmen",
+      "en": "Bizet, Carmen"
+    },
+    "body": {
+      "fr": "Créée à l'Opéra-Comique le 3 mars 1875, Carmen de Georges Bizet, sur un livret de Meilhac et Halévy d'après la nouvelle de Prosper Mérimée, déroute d'abord le public : une héroïne libre et sensuelle, poignardée sur scène par le brigadier Don José qu'elle a délaissé. Bizet meurt trois mois plus tard, à trente-six ans, sans connaître le triomphe de l'œuvre, aujourd'hui l'un des opéras les plus joués au monde. La célèbre Habanera, « L'amour est un oiseau rebelle », reprend une chanson de l'Espagnol Sebastián Yradier.",
+      "en": "First performed at the Opéra-Comique on 3 March 1875, Georges Bizet's Carmen, to a libretto by Meilhac and Halévy after Prosper Mérimée's novella, at first baffled the audience: a free, sensual heroine, stabbed on stage by the corporal Don José, whom she has cast aside. Bizet died three months later, aged thirty-six, without knowing the work's triumph; it is now one of the most performed operas in the world. The famous Habanera, “L'amour est un oiseau rebelle”, reworks a song by the Spaniard Sebastián Yradier."
+    },
+    "takeaway": {
+      "fr": "L'opéra mal accueilli devenu le plus aimé du répertoire.",
+      "en": "The opera that was coolly received and became the repertoire's darling."
+    },
+    "quiz": {
+      "question": {
+        "fr": "De quel écrivain est la nouvelle qui inspira Carmen ?",
+        "en": "Who wrote the novella that inspired Carmen?"
+      },
+      "options": [
+        {
+          "fr": "Victor Hugo",
+          "en": "Victor Hugo"
+        },
+        {
+          "fr": "Stendhal",
+          "en": "Stendhal"
+        },
+        {
+          "fr": "Prosper Mérimée",
+          "en": "Prosper Mérimée"
+        },
+        {
+          "fr": "Alfred de Musset",
+          "en": "Alfred de Musset"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "La nouvelle de Mérimée parut en 1845.",
+        "en": "Mérimée's novella appeared in 1845."
+      }
+    },
+    "tags": [
+      "romantisme",
+      "opéra",
+      "france"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Georges Bizet",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Georges-Bizet"
+        },
+        {
+          "title": "Opéra-Comique",
+          "publisher": "Opéra-Comique",
+          "url": "https://www.opera-comique.com"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

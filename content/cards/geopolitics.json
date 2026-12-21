@@ -1621,5 +1621,69 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-19"
+  },
+  {
+    "id": "geo-024",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "La Caspienne, mer ou lac ?",
+      "en": "The Caspian, sea or lake?"
+    },
+    "body": {
+      "fr": "Plus grande étendue d'eau fermée du monde, la Caspienne est bordée par cinq États : la Russie, le Kazakhstan, le Turkménistan, l'Iran et l'Azerbaïdjan. Sa nature juridique a longtemps divisé ses riverains, car le droit de la mer et celui des lacs ne partagent pas les fonds de la même façon, et ces fonds recèlent pétrole et gaz. La convention signée à Aktau en 2018 lui donne un statut particulier : les eaux de surface sont d'usage commun, le partage des fonds relève d'accords entre voisins, et les forces armées de pays non riverains y sont interdites.",
+      "en": "The largest enclosed body of water in the world, the Caspian is bordered by five states: Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan. Its legal nature long divided them, since the law of the sea and the law of lakes divide the seabed differently, and that seabed holds oil and gas. The convention signed at Aktau in 2018 gives it a special status: surface waters are for common use, dividing the seabed is left to agreements between neighbours, and armed forces of non-littoral countries are barred."
+    },
+    "takeaway": {
+      "fr": "Ni tout à fait mer, ni tout à fait lac : un statut sur mesure.",
+      "en": "Neither quite sea nor quite lake: a tailor-made status."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Combien d'États bordent la mer Caspienne ?",
+        "en": "How many states border the Caspian Sea?"
+      },
+      "options": [
+        {
+          "fr": "Trois",
+          "en": "Three"
+        },
+        {
+          "fr": "Quatre",
+          "en": "Four"
+        },
+        {
+          "fr": "Cinq",
+          "en": "Five"
+        },
+        {
+          "fr": "Six",
+          "en": "Six"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Russie, Kazakhstan, Turkménistan, Iran et Azerbaïdjan.",
+        "en": "Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan."
+      }
+    },
+    "tags": [
+      "asie centrale",
+      "énergie",
+      "droit international"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Caspian Sea",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Caspian-Sea"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-21"
   }
 ]

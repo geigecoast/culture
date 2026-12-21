@@ -2149,5 +2149,95 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-025",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Turner, le peintre de la lumière",
+      "en": "Turner, the painter of light"
+    },
+    "body": {
+      "fr": "Fils d'un barbier londonien, Joseph Mallord William Turner (1775–1851) entre à quatorze ans aux écoles de la Royal Academy, dont il devient membre à vingt-six ans. Tempêtes, incendies, couchers de soleil sur la Tamise ou sur Venise : peu à peu, ses paysages se dissolvent dans la lumière, la vapeur et la couleur. Dans Pluie, vapeur et vitesse (1844), un train fonce dans la brume. Il lègue une grande partie de son œuvre à la nation, et le plus célèbre prix d'art contemporain britannique porte son nom.",
+      "en": "The son of a London barber, Joseph Mallord William Turner (1775–1851) entered the Royal Academy Schools at fourteen and became a full member at twenty-six. Storms, fires, sunsets over the Thames or over Venice: little by little his landscapes dissolve into light, steam and colour. In Rain, Steam and Speed (1844), a train rushes through the haze. He bequeathed much of his work to the nation, and Britain's best-known contemporary art prize bears his name."
+    },
+    "takeaway": {
+      "fr": "Le paysage devenu lumière pure.",
+      "en": "Landscape turned into pure light."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel tableau de Turner montre un train lancé dans la brume ?",
+        "en": "Which Turner painting shows a train rushing through the haze?"
+      },
+      "options": [
+        {
+          "fr": "Le Dernier Voyage du Téméraire",
+          "en": "The Fighting Temeraire"
+        },
+        {
+          "fr": "Pluie, vapeur et vitesse",
+          "en": "Rain, Steam and Speed"
+        },
+        {
+          "fr": "Tempête de neige",
+          "en": "Snow Storm"
+        },
+        {
+          "fr": "L'Incendie du Parlement",
+          "en": "The Burning of the Houses of Parliament"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Il est conservé à la National Gallery de Londres.",
+        "en": "It hangs in the National Gallery, London."
+      }
+    },
+    "tags": [
+      "romantisme",
+      "angleterre",
+      "paysage"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "J.M.W. Turner",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/J-M-W-Turner"
+        },
+        {
+          "title": "J.M.W. Turner",
+          "publisher": "Tate",
+          "url": "https://www.tate.org.uk"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/564e2e3f-eb93-88a7-d265-8fea006facff/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Joseph Mallord William Turner (English, 1775–1851), Valley of Aosta: Snowstorm, Avalanche, and Thunderstorm, 1836–37 — Art Institute of Chicago (Frederick T. Haskell Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/109938",
+      "altText": {
+        "fr": "J. M. W. Turner, Vallée d'Aoste : tempête de neige, avalanche et orage (1836–1837)",
+        "en": "J. M. W. Turner, Valley of Aosta: Snowstorm, Avalanche, and Thunderstorm (1836–37)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/8641479e-c93e-f1a8-9925-19be061706da/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Joseph Mallord William Turner (English, 1775–1851), Fishing Boats with Hucksters Bargaining for Fish, 1837–38 — Art Institute of Chicago (Mr. and Mrs. W. W. Kimball Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/4796",
+        "altText": {
+          "fr": "J. M. W. Turner, Bateaux de pêche et marchands marchandant le poisson (1837–1838)",
+          "en": "J. M. W. Turner, Fishing Boats with Hucksters Bargaining for Fish (1837–38)"
+        }
+      }
+    ]
   }
 ]

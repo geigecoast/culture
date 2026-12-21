@@ -1772,5 +1772,79 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "ph-025",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Diogène le Cynique",
+      "en": "Diogenes the Cynic"
+    },
+    "body": {
+      "fr": "Exilé de Sinope, Diogène (IVe siècle av. J.-C.) vit à Athènes dans une grande jarre et méprise les conventions, les richesses et les honneurs ; on le surnomme le « chien », d'où le nom de cyniques donné à ses disciples. La tradition lui prête des gestes restés célèbres : il parcourt la ville en plein jour une lanterne à la main, disant chercher un homme ; il jette son écuelle en voyant un enfant boire dans le creux de sa main. À Alexandre le Grand qui lui demande ce qu'il désire, il aurait répondu : « Ôte-toi de mon soleil. »",
+      "en": "Exiled from Sinope, Diogenes (4th century BC) lived in Athens in a large jar and scorned conventions, riches and honours; he was nicknamed “the dog”, hence the name Cynics given to his followers. Tradition credits him with gestures that remain famous: he walked the city in broad daylight holding a lantern, saying he was looking for a man; he threw away his bowl on seeing a child drink from cupped hands. When Alexander the Great asked him what he wanted, he is said to have replied: “Stand out of my sunlight.”"
+    },
+    "takeaway": {
+      "fr": "La liberté par le dépouillement, jusqu'à l'insolence.",
+      "en": "Freedom through stripping things back, to the point of insolence."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Que répond Diogène à Alexandre, selon la tradition ?",
+        "en": "According to tradition, what did Diogenes reply to Alexander?"
+      },
+      "options": [
+        {
+          "fr": "« Ôte-toi de mon soleil »",
+          "en": "“Stand out of my sunlight”"
+        },
+        {
+          "fr": "« Connais-toi toi-même »",
+          "en": "“Know thyself”"
+        },
+        {
+          "fr": "« Je sais que je ne sais rien »",
+          "en": "“I know that I know nothing”"
+        },
+        {
+          "fr": "« Carpe diem »",
+          "en": "“Seize the day”"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Le mot est rapporté notamment par Plutarque et Diogène Laërce.",
+        "en": "The line is reported notably by Plutarch and Diogenes Laertius."
+      }
+    },
+    "tags": [
+      "antiquité",
+      "grèce",
+      "liberté"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Diogenes",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Diogenes-Greek-philosopher"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/fc6d5777-1e21-0b05-4dd3-448cacf8d0dd/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Giovanni Benedetto Castiglione, Diogenes Seeking an Honest Man, 1645–47 — Art Institute of Chicago (The Charles Deering Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/30477",
+      "altText": {
+        "fr": "Giovanni Benedetto Castiglione, Diogène cherchant un homme (1645–1647), eau-forte",
+        "en": "Giovanni Benedetto Castiglione, Diogenes Seeking an Honest Man (1645–47), etching"
+      }
+    },
+    "gallery": []
   }
 ]
