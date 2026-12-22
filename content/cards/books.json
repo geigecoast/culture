@@ -1992,5 +1992,89 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "bk-025",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Le cardinal de Retz, Mémoires",
+      "en": "Cardinal de Retz, Memoirs"
+    },
+    "body": {
+      "fr": "Jean-François Paul de Gondi, futur cardinal de Retz (1613–1679), coadjuteur de l'archevêque de Paris, fut l'un des meneurs de la Fronde contre Mazarin. Arrêté en 1652, emprisonné, il s'évade en 1654 et connaît des années d'exil. Retiré, il rédige vers 1675 des Mémoires qui ne paraissent qu'en 1717. Portraits ciselés de ses contemporains, récits d'intrigues, maximes sur l'art de manœuvrer les hommes : c'est un bréviaire de la politique écrit par un conspirateur de génie.",
+      "en": "Jean-François Paul de Gondi, later Cardinal de Retz (1613–1679), coadjutor to the Archbishop of Paris, was one of the leaders of the Fronde against Mazarin. Arrested in 1652 and imprisoned, he escaped in 1654 and spent years in exile. In retirement, around 1675, he wrote Memoirs that appeared only in 1717. Finely chiselled portraits of his contemporaries, tales of intrigue, maxims on the art of handling men: it is a breviary of politics written by a conspirator of genius."
+    },
+    "takeaway": {
+      "fr": "La politique racontée de l'intérieur, par un frondeur.",
+      "en": "Politics told from the inside, by a rebel of the Fronde."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quand les Mémoires du cardinal de Retz furent-ils publiés ?",
+        "en": "When were Cardinal de Retz's Memoirs published?"
+      },
+      "options": [
+        {
+          "fr": "De son vivant, en 1660",
+          "en": "In his lifetime, in 1660"
+        },
+        {
+          "fr": "En 1717, après sa mort",
+          "en": "In 1717, after his death"
+        },
+        {
+          "fr": "En 1789",
+          "en": "In 1789"
+        },
+        {
+          "fr": "En 1830",
+          "en": "In 1830"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Retz était mort en 1679.",
+        "en": "Retz had died in 1679."
+      }
+    },
+    "tags": [
+      "grand siècle",
+      "pouvoir",
+      "fronde"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Jean-François-Paul de Gondi, cardinal de Retz",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Jean-Francois-Paul-de-Gondi-cardinal-de-Retz"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Cardinal de Retz",
+      "year": "rédigés vers 1675",
+      "originalTitle": "Mémoires"
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/39362786-a773-5cbb-d5e1-36ca490c17b2/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Robert Nanteuil, Cardinal de Retz, 1650 — Art Institute of Chicago (Gift of Mrs. J. Sanford Otis)",
+      "sourcePage": "https://www.artic.edu/artworks/53522",
+      "altText": {
+        "fr": "Robert Nanteuil, Le Cardinal de Retz (1650), gravure",
+        "en": "Robert Nanteuil, Cardinal de Retz (1650), engraving"
+      }
+    },
+    "gallery": []
   }
 ]

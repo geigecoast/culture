@@ -1846,5 +1846,90 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "ph-026",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Héraclite, tout s'écoule",
+      "en": "Heraclitus, everything flows"
+    },
+    "body": {
+      "fr": "Philosophe d'Éphèse vers 500 av. J.-C., Héraclite ne nous est connu que par des fragments si énigmatiques qu'on le surnomma « l'Obscur ». Pour lui, le monde est un perpétuel changement, gouverné par une loi, le logos, et dont le feu est l'image : « On ne peut entrer deux fois dans le même fleuve », rapporte Platon. Les contraires s'y engendrent sans cesse : le jour et la nuit, la guerre et la paix. La tradition en fit le philosophe qui pleure, face à Démocrite qui rit des folies du monde.",
+      "en": "A philosopher of Ephesus around 500 BC, Heraclitus is known to us only through fragments so enigmatic that he was nicknamed “the Obscure”. For him the world is perpetual change, governed by a law, the logos, and imaged by fire: “You cannot step twice into the same river”, Plato reports. Opposites constantly give rise to each other: day and night, war and peace. Tradition made him the weeping philosopher, set against Democritus who laughs at the world's follies."
+    },
+    "takeaway": {
+      "fr": "Rien ne demeure : seul le changement est permanent.",
+      "en": "Nothing stays: only change is permanent."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Selon Héraclite, dans quoi ne peut-on entrer deux fois ?",
+        "en": "According to Heraclitus, what can you not step into twice?"
+      },
+      "options": [
+        {
+          "fr": "La même maison",
+          "en": "The same house"
+        },
+        {
+          "fr": "Le même fleuve",
+          "en": "The same river"
+        },
+        {
+          "fr": "La même ville",
+          "en": "The same city"
+        },
+        {
+          "fr": "Le même temple",
+          "en": "The same temple"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Les eaux qui coulent ne sont jamais les mêmes.",
+        "en": "The flowing waters are never the same."
+      }
+    },
+    "tags": [
+      "antiquité",
+      "grèce",
+      "devenir"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Heraclitus",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/heraclitus/"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/43325575-c0a1-67c2-4eb5-5fcabafd098e/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Spanish, Heraclitus, the Weeping Philosopher, c. 1630 — Art Institute of Chicago (Gift in memory of Samuel Gans from his heirs)",
+      "sourcePage": "https://www.artic.edu/artworks/111428",
+      "altText": {
+        "fr": "Peinture espagnole, Héraclite, le philosophe qui pleure (vers 1630)",
+        "en": "Spanish painting, Heraclitus, the Weeping Philosopher (c. 1630)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/5545a7c1-1376-ed11-4218-0a26fda18cc3/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Giovanni Battista Tiepolo, Democritus and Heraclitus Laughing and Sorrowing over the Follies of the World, 1742/43 — Art Institute of Chicago (Gift of Richard and Mary L. Gray)",
+        "sourcePage": "https://www.artic.edu/artworks/202256",
+        "altText": {
+          "fr": "Giambattista Tiepolo, Démocrite et Héraclite riant et pleurant des folies du monde (1742–1743), dessin",
+          "en": "Giambattista Tiepolo, Democritus and Heraclitus Laughing and Sorrowing over the Follies of the World (1742–43), drawing"
+        }
+      }
+    ]
   }
 ]

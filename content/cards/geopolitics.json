@@ -1685,5 +1685,74 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-21"
+  },
+  {
+    "id": "geo-025",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le Kosovo",
+      "en": "Kosovo"
+    },
+    "body": {
+      "fr": "Province de la Serbie peuplée en majorité d'Albanais, le Kosovo voit son autonomie supprimée en 1989, puis s'embrase en 1998. Après la campagne de bombardements de l'OTAN en 1999, il passe sous administration de l'ONU, et une force internationale, la KFOR, y est déployée. Le 17 février 2008, il proclame son indépendance, reconnue par de nombreux États, dont la plupart des membres de l'Union européenne, mais rejetée par la Serbie, la Russie et la Chine, ainsi que par cinq pays de l'UE. En 2010, la Cour internationale de justice a estimé que cette déclaration ne violait pas le droit international.",
+      "en": "A province of Serbia with an Albanian majority, Kosovo had its autonomy abolished in 1989, then erupted in 1998. After NATO's bombing campaign in 1999 it came under UN administration, and an international force, KFOR, was deployed there. On 17 February 2008 it declared independence, recognised by many states, including most members of the European Union, but rejected by Serbia, Russia and China, as well as by five EU countries. In 2010 the International Court of Justice found that the declaration did not violate international law."
+    },
+    "takeaway": {
+      "fr": "Un État reconnu par les uns, nié par les autres.",
+      "en": "A state recognised by some, denied by others."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quelle juridiction a rendu en 2010 un avis sur la déclaration d'indépendance du Kosovo ?",
+        "en": "Which court gave an opinion in 2010 on Kosovo's declaration of independence?"
+      },
+      "options": [
+        {
+          "fr": "La Cour pénale internationale",
+          "en": "The International Criminal Court"
+        },
+        {
+          "fr": "La Cour internationale de justice",
+          "en": "The International Court of Justice"
+        },
+        {
+          "fr": "La Cour européenne des droits de l'homme",
+          "en": "The European Court of Human Rights"
+        },
+        {
+          "fr": "La Cour de justice de l'UE",
+          "en": "The EU Court of Justice"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "La CIJ, organe judiciaire de l'ONU, siège à La Haye.",
+        "en": "The ICJ, the UN's judicial organ, sits in The Hague."
+      }
+    },
+    "tags": [
+      "balkans",
+      "europe",
+      "souveraineté"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Kosovo",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Kosovo"
+        },
+        {
+          "title": "Accordance with International Law of the Unilateral Declaration of Independence in respect of Kosovo",
+          "publisher": "Cour internationale de justice",
+          "url": "https://www.icj-cij.org"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-22"
   }
 ]

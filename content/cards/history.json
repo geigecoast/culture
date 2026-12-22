@@ -2025,5 +2025,73 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "his-025",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "Hastings (1066)",
+      "en": "Hastings (1066)"
+    },
+    "body": {
+      "fr": "À la mort d'Édouard le Confesseur, en janvier 1066, Harold Godwinson se fait couronner roi d'Angleterre ; mais le duc Guillaume de Normandie affirme que la couronne lui a été promise. Harold doit d'abord repousser au nord l'invasion du roi de Norvège, Harald Hardrada, puis redescendre à marche forcée. Le 14 octobre 1066, près de Hastings, il est tué et son armée défaite. Guillaume, désormais « le Conquérant », est couronné à Westminster le jour de Noël. La tapisserie de Bayeux, longue d'environ soixante-dix mètres, raconte cette conquête.",
+      "en": "On the death of Edward the Confessor in January 1066, Harold Godwinson had himself crowned King of England; but Duke William of Normandy claimed the crown had been promised to him. Harold first had to repel, in the north, the invasion of the King of Norway, Harald Hardrada, then march south at full speed. On 14 October 1066, near Hastings, he was killed and his army defeated. William, henceforth “the Conqueror”, was crowned at Westminster on Christmas Day. The Bayeux Tapestry, some seventy metres long, tells the story of this conquest."
+    },
+    "takeaway": {
+      "fr": "Un duc normand devient roi d'Angleterre.",
+      "en": "A Norman duke becomes King of England."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel roi meurt à la bataille de Hastings ?",
+        "en": "Which king died at the Battle of Hastings?"
+      },
+      "options": [
+        {
+          "fr": "Harald Hardrada",
+          "en": "Harald Hardrada"
+        },
+        {
+          "fr": "Édouard le Confesseur",
+          "en": "Edward the Confessor"
+        },
+        {
+          "fr": "Harold II",
+          "en": "Harold II"
+        },
+        {
+          "fr": "Guillaume le Conquérant",
+          "en": "William the Conqueror"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Harald Hardrada avait été tué quelques semaines plus tôt à Stamford Bridge.",
+        "en": "Harald Hardrada had been killed a few weeks earlier at Stamford Bridge."
+      }
+    },
+    "tags": [
+      "moyen âge",
+      "angleterre",
+      "normandie"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Battle of Hastings",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Battle-of-Hastings"
+        },
+        {
+          "title": "La Tapisserie de Bayeux",
+          "publisher": "Bayeux Museum",
+          "url": "https://www.bayeuxmuseum.com"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]
