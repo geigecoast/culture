@@ -2093,5 +2093,95 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "his-026",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "La prise de Jérusalem (1099)",
+      "en": "The capture of Jerusalem (1099)"
+    },
+    "body": {
+      "fr": "En novembre 1095, au concile de Clermont, le pape Urbain II appelle les chrétiens d'Occident à secourir l'Orient et à délivrer Jérusalem. Des milliers de chevaliers et de pèlerins se mettent en route ; après la prise d'Antioche, les croisés atteignent la Ville sainte et s'en emparent le 15 juillet 1099, au prix d'un massacre de ses habitants. Godefroy de Bouillon prend le titre d'avoué du Saint-Sépulcre, et un royaume latin de Jérusalem est fondé. Saladin reprend la ville en 1187.",
+      "en": "In November 1095, at the Council of Clermont, Pope Urban II called on the Christians of the West to help the East and free Jerusalem. Thousands of knights and pilgrims set out; after taking Antioch, the crusaders reached the Holy City and seized it on 15 July 1099, at the cost of a massacre of its inhabitants. Godfrey of Bouillon took the title of Advocate of the Holy Sepulchre, and a Latin Kingdom of Jerusalem was founded. Saladin retook the city in 1187."
+    },
+    "takeaway": {
+      "fr": "La première croisade, entre ferveur et massacre.",
+      "en": "The First Crusade, between fervour and massacre."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel pape appelle à la croisade en 1095 ?",
+        "en": "Which pope called for the crusade in 1095?"
+      },
+      "options": [
+        {
+          "fr": "Grégoire VII",
+          "en": "Gregory VII"
+        },
+        {
+          "fr": "Innocent III",
+          "en": "Innocent III"
+        },
+        {
+          "fr": "Urbain II",
+          "en": "Urban II"
+        },
+        {
+          "fr": "Boniface VIII",
+          "en": "Boniface VIII"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Il le fait au concile de Clermont, en Auvergne.",
+        "en": "He did so at the Council of Clermont, in Auvergne."
+      }
+    },
+    "tags": [
+      "moyen âge",
+      "croisades",
+      "orient"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Crusades",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Crusades"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/1e69fcfb-eef9-d11c-423d-c5736eeee4e4/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Nicolaes de Bruyn (Flemish, 1571-1656), Godfrey of Bouillon, plate nine from The Nine Worthies, 1594 — Art Institute of Chicago (Amanda S. Johnson and Marion J. Livingston Endowment)",
+      "sourcePage": "https://www.artic.edu/artworks/185115",
+      "altText": {
+        "fr": "Nicolaes de Bruyn, Godefroy de Bouillon, planche des Neuf Preux (1594), gravure",
+        "en": "Nicolaes de Bruyn, Godfrey of Bouillon, plate from The Nine Worthies (1594), engraving"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/0515789f-d834-ad28-48c4-473ccf1eecc5/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Style of Théodore Chassériau (French, 1819–1856), Saracens and Crusaders, c. 1846 — Art Institute of Chicago (Simeon B. Williams Fund)",
+        "sourcePage": "https://www.artic.edu/artworks/13208",
+        "altText": {
+          "fr": "Dans le style de Théodore Chassériau, Sarrasins et croisés (vers 1846)",
+          "en": "Style of Théodore Chassériau, Saracens and Crusaders (c. 1846)"
+        }
+      }
+    ]
   }
 ]

@@ -2076,5 +2076,106 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "bk-026",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "La Fontaine, Fables",
+      "en": "La Fontaine, Fables"
+    },
+    "body": {
+      "fr": "Protégé du surintendant Fouquet, qu'il défend après sa chute, Jean de La Fontaine (1621–1695) publie en 1668 un premier recueil de Fables dédié au Dauphin, fils de Louis XIV. Reprenant Ésope et Phèdre, il fait parler loups, lions, renards et agneaux pour peindre la cour, les puissants et leurs flatteurs. Sous la grâce des vers perce une leçon souvent amère sur le pouvoir : la force l'emporte, la flatterie paie, la prudence sauve. Élu à l'Académie française en 1684, il reste l'un des auteurs les plus appris par cœur.",
+      "en": "A protégé of the superintendent Fouquet, whom he defended after his fall, Jean de La Fontaine (1621–1695) published in 1668 a first collection of Fables dedicated to the Dauphin, Louis XIV's son. Drawing on Aesop and Phaedrus, he made wolves, lions, foxes and lambs speak to portray the court, the powerful and their flatterers. Beneath the grace of the verse lies an often bitter lesson about power: might wins, flattery pays, prudence saves. Elected to the Académie française in 1684, he remains one of the most memorised of authors."
+    },
+    "takeaway": {
+      "fr": "Sous les animaux, la cour de Louis XIV.",
+      "en": "Behind the animals, the court of Louis XIV."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quelle morale ouvre la fable Le Loup et l'Agneau ?",
+        "en": "Which moral opens the fable The Wolf and the Lamb?"
+      },
+      "options": [
+        {
+          "fr": "« Rien ne sert de courir ; il faut partir à point »",
+          "en": "“Slow and steady wins the race”"
+        },
+        {
+          "fr": "« La raison du plus fort est toujours la meilleure »",
+          "en": "“The reason of the strongest is always the best”"
+        },
+        {
+          "fr": "« On a souvent besoin d'un plus petit que soi »",
+          "en": "“We often need someone smaller than ourselves”"
+        },
+        {
+          "fr": "« Tout flatteur vit aux dépens de celui qui l'écoute »",
+          "en": "“Every flatterer lives at the expense of the one who listens”"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Les autres morales viennent d'autres fables : Le Lièvre et la Tortue, Le Lion et le Rat, Le Corbeau et le Renard.",
+        "en": "The other morals come from other fables: The Hare and the Tortoise, The Lion and the Rat, The Crow and the Fox."
+      }
+    },
+    "tags": [
+      "grand siècle",
+      "pouvoir",
+      "fables"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Jean de La Fontaine",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Jean-de-La-Fontaine"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Jean de La Fontaine",
+      "year": "1668–1694",
+      "originalTitle": "Fables",
+      "quote": "La raison du plus fort est toujours la meilleure :\nNous l'allons montrer tout à l'heure.",
+      "quoteTranslation": {
+        "fr": "La raison du plus fort est toujours la meilleure : nous allons le montrer à l'instant.",
+        "en": "The reason of the strongest is always the best: we shall show it right away."
+      },
+      "quoteSource": "« Le Loup et l'Agneau », livre I, fable 10"
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/6bc13a3a-ca4d-5053-bc78-09efd9781754/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Jean-Baptiste Oudry, Wolves Attacking Sheep (\"Rien de Trop II\"), 1732 — Art Institute of Chicago (Purchased with funds provided by Mrs. Joseph Regenstein)",
+      "sourcePage": "https://www.artic.edu/artworks/51110",
+      "altText": {
+        "fr": "Jean-Baptiste Oudry, Loups attaquant des moutons, pour la fable « Rien de trop » (1732), dessin",
+        "en": "Jean-Baptiste Oudry, Wolves Attacking Sheep, for the fable “Rien de trop” (1732), drawing"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/b5260085-696e-06d3-69c5-bf513680f91a/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "After Jean Baptiste Oudry (French, 1686–1755), Eight Fables of La Fontaine (Furnishing Fabric), c. 1810 — Art Institute of Chicago (Gift of Mrs. Chauncey B. Borland)",
+        "sourcePage": "https://www.artic.edu/artworks/109825",
+        "altText": {
+          "fr": "Huit fables de La Fontaine d'après Oudry, toile imprimée (vers 1810)",
+          "en": "Eight Fables of La Fontaine after Oudry, printed furnishing fabric (c. 1810)"
+        }
+      }
+    ]
   }
 ]

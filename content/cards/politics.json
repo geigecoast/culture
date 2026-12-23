@@ -1808,5 +1808,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-026",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le filibuster au Sénat américain",
+      "en": "The filibuster in the US Senate"
+    },
+    "body": {
+      "fr": "Au Sénat des États-Unis, le débat n'est pas limité dans le temps : une minorité peut donc bloquer un texte en prolongeant indéfiniment la discussion, c'est le filibuster. Pour y mettre fin, il faut voter la clôture, qui exige depuis 1975 trois cinquièmes des sénateurs, soit soixante voix. En 1957, Strom Thurmond parla plus de vingt-quatre heures d'affilée contre une loi sur les droits civiques. Depuis 2013 et 2017, les nominations, Cour suprême comprise, n'y sont plus soumises. Ses défenseurs y voient une protection de la minorité ; ses critiques, une paralysie organisée.",
+      "en": "In the US Senate, debate has no time limit: a minority can therefore block a bill by prolonging discussion indefinitely, which is the filibuster. To end it, the Senate must vote cloture, which since 1975 requires three fifths of senators, that is sixty votes. In 1957 Strom Thurmond spoke for more than twenty-four hours straight against a civil rights bill. Since 2013 and 2017, nominations, the Supreme Court included, are no longer subject to it. Its defenders see it as protecting the minority; its critics, as organised paralysis."
+    },
+    "takeaway": {
+      "fr": "Parler sans fin pour empêcher le vote.",
+      "en": "Talking without end to prevent the vote."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Combien de voix faut-il pour mettre fin à un filibuster ?",
+        "en": "How many votes are needed to end a filibuster?"
+      },
+      "options": [
+        {
+          "fr": "51",
+          "en": "51"
+        },
+        {
+          "fr": "60",
+          "en": "60"
+        },
+        {
+          "fr": "67",
+          "en": "67"
+        },
+        {
+          "fr": "75",
+          "en": "75"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Soit les trois cinquièmes des cent sénateurs.",
+        "en": "That is three fifths of the hundred senators."
+      }
+    },
+    "tags": [
+      "états-unis",
+      "institutions",
+      "débat"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Filibuster and Cloture",
+          "publisher": "United States Senate",
+          "url": "https://www.senate.gov"
+        },
+        {
+          "title": "Filibuster",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/topic/filibuster-politics"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

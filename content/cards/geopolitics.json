@@ -1754,5 +1754,74 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-22"
+  },
+  {
+    "id": "geo-026",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "La zone démilitarisée de Corée",
+      "en": "The Korean Demilitarised Zone"
+    },
+    "body": {
+      "fr": "Divisée en 1945 le long du 38e parallèle, la Corée connaît de 1950 à 1953 une guerre qui s'achève le 27 juillet 1953 par un armistice, et non par un traité de paix : les deux Corées restent techniquement en guerre. Une zone démilitarisée, large d'environ quatre kilomètres et longue de près de deux cent cinquante, sépare depuis le Nord et le Sud. Au village de Panmunjom, les deux camps se font face dans la zone de sécurité commune. C'est l'une des frontières les plus militarisées du monde.",
+      "en": "Divided in 1945 along the 38th parallel, Korea went through a war from 1950 to 1953 that ended on 27 July 1953 with an armistice, not a peace treaty: the two Koreas technically remain at war. A demilitarised zone, about four kilometres wide and nearly two hundred and fifty long, has separated North and South ever since. At the village of Panmunjom the two sides face each other in the Joint Security Area. It is one of the most heavily militarised borders in the world."
+    },
+    "takeaway": {
+      "fr": "Une guerre suspendue depuis 1953, jamais terminée.",
+      "en": "A war suspended since 1953, never ended."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Par quel texte la guerre de Corée s'est-elle arrêtée en 1953 ?",
+        "en": "With what document did the Korean War stop in 1953?"
+      },
+      "options": [
+        {
+          "fr": "Un traité de paix",
+          "en": "A peace treaty"
+        },
+        {
+          "fr": "Un armistice",
+          "en": "An armistice"
+        },
+        {
+          "fr": "Une capitulation",
+          "en": "A surrender"
+        },
+        {
+          "fr": "Une résolution de l'ONU",
+          "en": "A UN resolution"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Aucun traité de paix n'a été signé depuis.",
+        "en": "No peace treaty has been signed since."
+      }
+    },
+    "tags": [
+      "asie",
+      "corée",
+      "frontières"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Demilitarized Zone",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Demilitarized-Zone-Korean-peninsula"
+        },
+        {
+          "title": "Korean War",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Korean-War"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-23"
   }
 ]

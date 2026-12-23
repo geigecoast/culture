@@ -2239,5 +2239,95 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-026",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Botticelli, La Naissance de Vénus",
+      "en": "Botticelli, The Birth of Venus"
+    },
+    "body": {
+      "fr": "Élève de Filippo Lippi, Sandro Botticelli (vers 1445–1510) est le peintre de la Florence des Médicis. Vers 1485, il peint La Naissance de Vénus : la déesse, née de l'écume, arrive sur une conque, poussée par les vents vers une Heure qui lui tend un manteau. Avec Le Printemps, ce tableau d'inspiration antique et néoplatonicienne est conservé aux Offices. Botticelli travaille aussi aux fresques des murs de la chapelle Sixtine. Oublié après sa mort, il est redécouvert au XIXe siècle.",
+      "en": "A pupil of Filippo Lippi, Sandro Botticelli (c. 1445–1510) was the painter of Medici Florence. Around 1485 he painted The Birth of Venus: the goddess, born of the sea foam, arrives on a shell, blown by the winds towards one of the Hours, who holds out a cloak to her. Together with Primavera, this painting of classical and Neoplatonic inspiration is kept in the Uffizi. Botticelli also worked on the wall frescoes of the Sistine Chapel. Forgotten after his death, he was rediscovered in the 19th century."
+    },
+    "takeaway": {
+      "fr": "La beauté antique renaît à Florence.",
+      "en": "Ancient beauty is reborn in Florence."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Où peut-on voir La Naissance de Vénus ?",
+        "en": "Where can you see The Birth of Venus?"
+      },
+      "options": [
+        {
+          "fr": "Au Louvre",
+          "en": "In the Louvre"
+        },
+        {
+          "fr": "Aux Offices, à Florence",
+          "en": "In the Uffizi, Florence"
+        },
+        {
+          "fr": "Au Vatican",
+          "en": "In the Vatican"
+        },
+        {
+          "fr": "Au Prado",
+          "en": "In the Prado"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Le Printemps y est exposé non loin.",
+        "en": "Primavera hangs close by."
+      }
+    },
+    "tags": [
+      "renaissance",
+      "florence",
+      "peinture"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "La Nascita di Venere",
+          "publisher": "Gallerie degli Uffizi",
+          "url": "https://www.uffizi.it"
+        },
+        {
+          "title": "Sandro Botticelli",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Sandro-Botticelli"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/b59cc3e9-a7c0-5aa1-1a22-bb472bb2e6d4/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Sandro Botticelli (Italian, 1444/45–1510), Virgin and Child with an Angel, 1475–85 — Art Institute of Chicago (Max and Leola Epstein Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/80530",
+      "altText": {
+        "fr": "Sandro Botticelli, La Vierge et l'Enfant avec un ange (1475–1485)",
+        "en": "Sandro Botticelli, Virgin and Child with an Angel (1475–85)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/eb49ab17-f2d9-275a-ee71-e8f0016b34aa/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Sandro Botticelli (Italian, 1444/45–1510), Virgin and Child with Two Angels, 1485–95 — Art Institute of Chicago (Max and Leola Epstein Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/80526",
+        "altText": {
+          "fr": "Sandro Botticelli, La Vierge et l'Enfant avec deux anges (1485–1495)",
+          "en": "Sandro Botticelli, Virgin and Child with Two Angels (1485–95)"
+        }
+      }
+    ]
   }
 ]
