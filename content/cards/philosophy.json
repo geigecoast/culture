@@ -1931,5 +1931,79 @@
         }
       }
     ]
+  },
+  {
+    "id": "ph-027",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Boèce, la Consolation de philosophie",
+      "en": "Boethius, The Consolation of Philosophy"
+    },
+    "body": {
+      "fr": "Aristocrate romain, consul en 510 et haut dignitaire du roi ostrogoth Théodoric, Boèce (vers 480–524) est accusé de trahison, emprisonné à Pavie et exécuté. En prison, il écrit la Consolation de philosophie, mêlant prose et vers : Dame Philosophie lui apparaît et lui montre que la Fortune tourne sa roue au hasard, et que le vrai bonheur ne dépend pas d'elle. Traducteur de la logique d'Aristote en latin, il fut l'un des maîtres du Moyen Âge ; son livre fut traduit en anglais par Chaucer et, plus tard, par la reine Élisabeth Ire.",
+      "en": "A Roman aristocrat, consul in 510 and a high official of the Ostrogothic king Theodoric, Boethius (c. 480–524) was accused of treason, imprisoned at Pavia and executed. In prison he wrote The Consolation of Philosophy, mixing prose and verse: Lady Philosophy appears to him and shows him that Fortune turns her wheel at random, and that true happiness does not depend on her. A translator of Aristotle's logic into Latin, he was one of the masters of the Middle Ages; his book was translated into English by Chaucer and, later, by Queen Elizabeth I."
+    },
+    "takeaway": {
+      "fr": "La Fortune tourne ; le sage ne tourne pas avec elle.",
+      "en": "Fortune turns; the wise man does not turn with her."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui vient consoler Boèce dans sa prison ?",
+        "en": "Who comes to console Boethius in his prison?"
+      },
+      "options": [
+        {
+          "fr": "Dame Philosophie",
+          "en": "Lady Philosophy"
+        },
+        {
+          "fr": "La Fortune",
+          "en": "Fortune"
+        },
+        {
+          "fr": "Socrate",
+          "en": "Socrates"
+        },
+        {
+          "fr": "Un ange",
+          "en": "An angel"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "La Fortune, elle, est celle dont il se plaint.",
+        "en": "Fortune, for her part, is the one he complains of."
+      }
+    },
+    "tags": [
+      "antiquité tardive",
+      "rome",
+      "consolation"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Anicius Manlius Severinus Boethius",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/boethius/"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/ee1a2daf-bc78-54c5-4ef2-8a914058dbf8/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Albrecht Dürer, Fortune, c. 1495 — Art Institute of Chicago (The Charles Deering Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/43830",
+      "altText": {
+        "fr": "Albrecht Dürer, La Fortune (vers 1495), gravure ; Boèce fit de la roue de Fortune une image célèbre",
+        "en": "Albrecht Dürer, Fortune (c. 1495), engraving; Boethius made Fortune's wheel a famous image"
+      }
+    },
+    "gallery": []
   }
 ]

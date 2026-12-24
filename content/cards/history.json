@@ -2183,5 +2183,73 @@
         }
       }
     ]
+  },
+  {
+    "id": "his-027",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "Bouvines (1214)",
+      "en": "Bouvines (1214)"
+    },
+    "body": {
+      "fr": "Le dimanche 27 juillet 1214, près de Lille, le roi de France Philippe Auguste affronte une coalition réunissant l'empereur Otton IV, le comte de Flandre et le comte de Boulogne, soutenus par le roi d'Angleterre Jean sans Terre. La victoire française est complète : les deux comtes sont faits prisonniers, l'empereur s'enfuit. Otton perd bientôt sa couronne, Jean sans Terre affaibli doit concéder la Grande Charte l'année suivante, et la monarchie capétienne sort grandie. L'historien Georges Duby en a fait le sujet d'un livre célèbre, Le Dimanche de Bouvines.",
+      "en": "On Sunday 27 July 1214, near Lille, King Philip Augustus of France faced a coalition of Emperor Otto IV, the Count of Flanders and the Count of Boulogne, backed by King John of England. The French victory was complete: both counts were taken prisoner and the Emperor fled. Otto soon lost his crown, a weakened John had to grant Magna Carta the following year, and the Capetian monarchy emerged stronger. The historian Georges Duby made it the subject of a famous book, The Legend of Bouvines."
+    },
+    "takeaway": {
+      "fr": "Une bataille d'un dimanche qui fit la France capétienne.",
+      "en": "A Sunday battle that made Capetian France."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel roi de France remporte la bataille de Bouvines ?",
+        "en": "Which French king won the Battle of Bouvines?"
+      },
+      "options": [
+        {
+          "fr": "Louis IX",
+          "en": "Louis IX"
+        },
+        {
+          "fr": "Philippe Auguste",
+          "en": "Philip Augustus"
+        },
+        {
+          "fr": "Philippe le Bel",
+          "en": "Philip the Fair"
+        },
+        {
+          "fr": "Louis VI",
+          "en": "Louis VI"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Il s'agit de Philippe II, dit Philippe Auguste.",
+        "en": "This is Philip II, known as Philip Augustus."
+      }
+    },
+    "tags": [
+      "moyen âge",
+      "france",
+      "capétiens"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Battle of Bouvines",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Battle-of-Bouvines"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

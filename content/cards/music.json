@@ -2026,5 +2026,73 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "mus-027",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Charpentier, le Te Deum et la messe de minuit",
+      "en": "Charpentier, the Te Deum and the Midnight Mass"
+    },
+    "body": {
+      "fr": "Formé à Rome auprès de Carissimi, Marc-Antoine Charpentier (1643–1704) compose pour Molière la musique du Malade imaginaire, pour la duchesse de Guise et pour les Jésuites, avant de devenir maître de musique de la Sainte-Chapelle. Écarté de l'opéra par le monopole de Lully, il excelle dans la musique sacrée. Sa Messe de minuit pour Noël reprend des airs de noëls populaires, et le prélude de son Te Deum, éclatant de trompettes, sert depuis 1954 d'indicatif à l'Eurovision.",
+      "en": "Trained in Rome under Carissimi, Marc-Antoine Charpentier (1643–1704) wrote the music for Molière's The Imaginary Invalid, and worked for the Duchess of Guise and for the Jesuits, before becoming music master of the Sainte-Chapelle. Kept out of opera by Lully's monopoly, he excelled in sacred music. His Midnight Mass for Christmas draws on popular carol tunes, and the trumpet-bright prelude to his Te Deum has served since 1954 as the Eurovision theme."
+    },
+    "takeaway": {
+      "fr": "Le baroque français que tout le monde connaît sans le savoir.",
+      "en": "The French Baroque everyone knows without knowing it."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quelle institution a fait du prélude de son Te Deum son indicatif ?",
+        "en": "Which organisation made the prelude to his Te Deum its signature tune?"
+      },
+      "options": [
+        {
+          "fr": "L'Eurovision",
+          "en": "Eurovision"
+        },
+        {
+          "fr": "L'Opéra de Paris",
+          "en": "The Paris Opéra"
+        },
+        {
+          "fr": "Les Jeux olympiques",
+          "en": "The Olympic Games"
+        },
+        {
+          "fr": "L'ONU",
+          "en": "The UN"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "L'Union européenne de radio-télévision l'utilise depuis 1954.",
+        "en": "The European Broadcasting Union has used it since 1954."
+      }
+    },
+    "tags": [
+      "baroque",
+      "noël",
+      "musique sacrée"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Marc-Antoine Charpentier",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Marc-Antoine-Charpentier"
+        },
+        {
+          "title": "Centre de musique baroque de Versailles",
+          "publisher": "CMBV",
+          "url": "https://cmbv.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

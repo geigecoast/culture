@@ -2329,5 +2329,95 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-027",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Bosch, Le Jardin des délices",
+      "en": "Bosch, The Garden of Earthly Delights"
+    },
+    "body": {
+      "fr": "Peintre de Bois-le-Duc, aux Pays-Bas, Jérôme Bosch (vers 1450–1516) peuple ses tableaux de créatures étranges, d'hybrides et de supplices. Son triptyque Le Jardin des délices, peint vers 1490–1510, montre à gauche le paradis terrestre, au centre une humanité nue livrée aux plaisirs, à droite un enfer musical et cauchemardesque. Fermé, il présente en grisaille la création du monde. Collectionné par Philippe II d'Espagne, il est aujourd'hui au Prado, et son sens exact reste discuté.",
+      "en": "A painter from 's-Hertogenbosch in the Netherlands, Hieronymus Bosch (c. 1450–1516) filled his pictures with strange creatures, hybrids and torments. His triptych The Garden of Earthly Delights, painted around 1490–1510, shows on the left the earthly paradise, in the centre a naked humanity given over to pleasures, and on the right a musical, nightmarish hell. Closed, it shows the creation of the world in grisaille. Collected by Philip II of Spain, it is now in the Prado, and its exact meaning is still debated."
+    },
+    "takeaway": {
+      "fr": "Paradis, plaisirs et enfer, en trois panneaux.",
+      "en": "Paradise, pleasures and hell, in three panels."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Que représente le volet droit du Jardin des délices ?",
+        "en": "What does the right wing of The Garden of Earthly Delights show?"
+      },
+      "options": [
+        {
+          "fr": "Le paradis terrestre",
+          "en": "The earthly paradise"
+        },
+        {
+          "fr": "La création du monde",
+          "en": "The creation of the world"
+        },
+        {
+          "fr": "L'enfer",
+          "en": "Hell"
+        },
+        {
+          "fr": "Le Jugement dernier",
+          "en": "The Last Judgment"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Le paradis est à gauche ; la création du monde, sur les volets fermés.",
+        "en": "Paradise is on the left; the creation of the world, on the closed wings."
+      }
+    },
+    "tags": [
+      "renaissance",
+      "pays-bas",
+      "peinture"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "El jardín de las delicias",
+          "publisher": "Museo Nacional del Prado",
+          "url": "https://www.museodelprado.es"
+        },
+        {
+          "title": "Hieronymus Bosch",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Hieronymus-Bosch"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/3e82db48-5f93-ada3-7ab2-f97328ccc1bd/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Workshop of Hieronymus Bosch (Netherlandish, c. 1450–1516), The Garden of Paradise, c. 1500–c. 1520 — Art Institute of Chicago (Robert A. Waller Memorial Fund)",
+      "sourcePage": "https://www.artic.edu/artworks/22857",
+      "altText": {
+        "fr": "Atelier de Jérôme Bosch, Le Jardin du paradis (vers 1500–1520)",
+        "en": "Workshop of Hieronymus Bosch, The Garden of Paradise (c. 1500–20)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/09bc1194-fe32-4e3f-3cee-fc6a1833ddf3/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Alart du Hameel (Netherlandish, c. 1449–c. 1506), The Last Judgment, 1478/1506 — Art Institute of Chicago (Gift of Mrs. Potter Palmer, Jr.)",
+        "sourcePage": "https://www.artic.edu/artworks/84755",
+        "altText": {
+          "fr": "Alart du Hameel d'après Jérôme Bosch, Le Jugement dernier, gravure",
+          "en": "Alart du Hameel after Hieronymus Bosch, The Last Judgment, engraving"
+        }
+      }
+    ]
   }
 ]

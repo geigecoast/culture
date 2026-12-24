@@ -1823,5 +1823,69 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-23"
+  },
+  {
+    "id": "geo-027",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le Haut-Karabagh",
+      "en": "Nagorno-Karabakh"
+    },
+    "body": {
+      "fr": "Enclave peuplée surtout d'Arméniens au sein de l'Azerbaïdjan soviétique, le Haut-Karabagh fait sécession à la fin de l'URSS ; au terme d'une guerre achevée en 1994, les forces arméniennes le contrôlent avec plusieurs districts voisins. En 2020, une guerre de quarante-quatre jours permet à l'Azerbaïdjan de reprendre une grande partie de ces territoires. En septembre 2023, une offensive éclair entraîne la reddition des autorités locales et le départ vers l'Arménie de la quasi-totalité de la population arménienne. Bakou y voit le rétablissement de son intégrité territoriale ; Erevan et de nombreuses voix, un exode forcé.",
+      "en": "An enclave populated mostly by Armenians within Soviet Azerbaijan, Nagorno-Karabakh broke away at the end of the USSR; after a war that ended in 1994, Armenian forces controlled it along with several neighbouring districts. In 2020 a forty-four-day war allowed Azerbaijan to retake much of this territory. In September 2023 a lightning offensive led to the surrender of the local authorities and the departure for Armenia of almost the entire Armenian population. Baku sees it as the restoration of its territorial integrity; Yerevan and many others, as a forced exodus."
+    },
+    "takeaway": {
+      "fr": "Trente ans de conflit, refermés en une offensive.",
+      "en": "Thirty years of conflict, closed in one offensive."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Combien de jours dura la guerre de 2020 au Haut-Karabagh ?",
+        "en": "How many days did the 2020 Nagorno-Karabakh war last?"
+      },
+      "options": [
+        {
+          "fr": "Six",
+          "en": "Six"
+        },
+        {
+          "fr": "Quarante-quatre",
+          "en": "Forty-four"
+        },
+        {
+          "fr": "Cent",
+          "en": "One hundred"
+        },
+        {
+          "fr": "Trois cent soixante-cinq",
+          "en": "Three hundred and sixty-five"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Elle se termina par un cessez-le-feu négocié par la Russie.",
+        "en": "It ended with a ceasefire brokered by Russia."
+      }
+    },
+    "tags": [
+      "caucase",
+      "arménie",
+      "azerbaïdjan"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Nagorno-Karabakh",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Nagorno-Karabakh"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-24"
   }
 ]
