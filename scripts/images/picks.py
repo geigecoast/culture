@@ -160,6 +160,8 @@ CARDS = {
  "ph-027": [("aic", 43830, "Albrecht Dürer, La Fortune (vers 1495), gravure ; Boèce fit de la roue de Fortune une image célèbre", "Albrecht Dürer, Fortune (c. 1495), engraving; Boethius made Fortune's wheel a famous image")],
  "bk-026": [("aic", 51110, "Jean-Baptiste Oudry, Loups attaquant des moutons, pour la fable « Rien de trop » (1732), dessin", "Jean-Baptiste Oudry, Wolves Attacking Sheep, for the fable “Rien de trop” (1732), drawing"),
             ("aic", 109825, "Huit fables de La Fontaine d'après Oudry, toile imprimée (vers 1810)", "Eight Fables of La Fontaine after Oudry, printed furnishing fabric (c. 1810)")],
+ "bk-027": [("aic", 17984, "Bartolomeo Pinelli, Télémaque et Mentor sur une galère après avoir fui l'île de Calypso, pour Les Aventures de Télémaque (1808), dessin", "Bartolomeo Pinelli, Telemachus and Mentor in a Galley after Fleeing Calypso's Island, for The Adventures of Telemachus (1808), drawing"),
+            ("aic", 53626, "Jean-Baptiste de Grateloup, Fénelon, aquatinte", "Jean-Baptiste de Grateloup, Fénelon, aquatint")],
  "his-026": [("aic", 185115, "Nicolaes de Bruyn, Godefroy de Bouillon, planche des Neuf Preux (1594), gravure", "Nicolaes de Bruyn, Godfrey of Bouillon, plate from The Nine Worthies (1594), engraving"),
              ("aic", 13208, "Dans le style de Théodore Chassériau, Sarrasins et croisés (vers 1846)", "Style of Théodore Chassériau, Saracens and Crusaders (c. 1846)")],
  "ph-026": [("aic", 111428, "Peinture espagnole, Héraclite, le philosophe qui pleure (vers 1630)", "Spanish painting, Heraclitus, the Weeping Philosopher (c. 1630)"),

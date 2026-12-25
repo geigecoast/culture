@@ -2177,5 +2177,100 @@
         }
       }
     ]
+  },
+  {
+    "id": "bk-027",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Fénelon, Les Aventures de Télémaque",
+      "en": "Fénelon, The Adventures of Telemachus"
+    },
+    "body": {
+      "fr": "Précepteur du duc de Bourgogne, petit-fils de Louis XIV, l'archevêque de Cambrai François de Fénelon (1651–1715) écrit pour son élève Les Aventures de Télémaque, parues en 1699. Le fils d'Ulysse y parcourt la Méditerranée sous la conduite de Mentor, qui n'est autre que la déesse Minerve. Au fil des étapes, le roman enseigne au futur roi la paix, la frugalité et la modération, et condamne la guerre, le luxe et le pouvoir sans frein : on y lut une critique de Louis XIV. Fénelon, déjà en disgrâce, n'en fut que plus éloigné de la cour, mais le livre devint l'un des plus lus du XVIIIe siècle.",
+      "en": "Tutor to the Duke of Burgundy, Louis XIV's grandson, the Archbishop of Cambrai François de Fénelon (1651–1715) wrote for his pupil The Adventures of Telemachus, published in 1699. Ulysses' son travels the Mediterranean guided by Mentor, who is none other than the goddess Minerva. Stage by stage, the novel teaches the future king peace, frugality and moderation, and condemns war, luxury and unchecked power: readers saw in it a critique of Louis XIV. Fénelon, already in disgrace, was kept all the further from court, but the book became one of the most widely read of the 18th century."
+    },
+    "takeaway": {
+      "fr": "Un miroir des princes qui déplut au Roi-Soleil.",
+      "en": "A mirror for princes that displeased the Sun King."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui se cache sous les traits de Mentor ?",
+        "en": "Who is hidden behind Mentor's features?"
+      },
+      "options": [
+        {
+          "fr": "Ulysse",
+          "en": "Ulysses"
+        },
+        {
+          "fr": "Minerve",
+          "en": "Minerva"
+        },
+        {
+          "fr": "Calypso",
+          "en": "Calypso"
+        },
+        {
+          "fr": "Neptune",
+          "en": "Neptune"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Le mot « mentor » vient de ce personnage.",
+        "en": "The word “mentor” comes from this character."
+      }
+    },
+    "tags": [
+      "grand siècle",
+      "pouvoir",
+      "éducation"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "François de Salignac de La Mothe-Fénelon",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Francois-de-Salignac-de-La-Mothe-Fenelon"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Fénelon",
+      "year": "1699",
+      "originalTitle": "Les Aventures de Télémaque"
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/ae55d0c1-1f03-cb9e-d5fb-4104b19e6f06/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Bartolomeo Pinelli, Telemachus and Mentor in a Galley after Fleeing the Island of Calypso, from The Adventures of Telemachus, Book 8, 1808 — Art Institute of Chicago (Wirt D. Walker Fund)",
+      "sourcePage": "https://www.artic.edu/artworks/17984",
+      "altText": {
+        "fr": "Bartolomeo Pinelli, Télémaque et Mentor sur une galère après avoir fui l'île de Calypso, pour Les Aventures de Télémaque (1808), dessin",
+        "en": "Bartolomeo Pinelli, Telemachus and Mentor in a Galley after Fleeing Calypso's Island, for The Adventures of Telemachus (1808), drawing"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/350efc85-f0b3-b123-89f3-39c64d34872c/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Jean-Baptiste de Grateloup, Fenelon, n.d. — Art Institute of Chicago (The Art Institute of Chicago)",
+        "sourcePage": "https://www.artic.edu/artworks/53626",
+        "altText": {
+          "fr": "Jean-Baptiste de Grateloup, Fénelon, aquatinte",
+          "en": "Jean-Baptiste de Grateloup, Fénelon, aquatint"
+        }
+      }
+    ]
   }
 ]

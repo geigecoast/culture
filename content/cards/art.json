@@ -2419,5 +2419,73 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-028",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Georges de La Tour, la lumière d'une bougie",
+      "en": "Georges de La Tour, the light of a candle"
+    },
+    "body": {
+      "fr": "Né en 1593 en Lorraine, Georges de La Tour peint des scènes nocturnes éclairées par une seule flamme : une chandelle, une veilleuse, une torche. Dans Le Nouveau-né, conservé à Rennes, deux femmes veillent un enfant emmailloté dans une lumière recueillie ; La Madeleine à la veilleuse, au Louvre, médite devant un crâne. Il sait aussi peindre le jour et la ruse, comme dans Le Tricheur à l'as de carreau. Oublié pendant près de trois siècles, il fut redécouvert au XXe siècle par l'historien d'art allemand Hermann Voss.",
+      "en": "Born in 1593 in Lorraine, Georges de La Tour painted night scenes lit by a single flame: a candle, a night-light, a torch. In The Newborn, kept in Rennes, two women watch over a swaddled child in hushed light; the Magdalene with the Night-Light, in the Louvre, meditates before a skull. He could also paint daylight and cunning, as in The Cheat with the Ace of Diamonds. Forgotten for nearly three centuries, he was rediscovered in the 20th century by the German art historian Hermann Voss."
+    },
+    "takeaway": {
+      "fr": "Une flamme, un visage, et le silence.",
+      "en": "A flame, a face, and silence."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui a redécouvert Georges de La Tour au XXe siècle ?",
+        "en": "Who rediscovered Georges de La Tour in the 20th century?"
+      },
+      "options": [
+        {
+          "fr": "L'historien d'art Hermann Voss",
+          "en": "The art historian Hermann Voss"
+        },
+        {
+          "fr": "Le peintre Picasso",
+          "en": "The painter Picasso"
+        },
+        {
+          "fr": "Le critique Diderot",
+          "en": "The critic Diderot"
+        },
+        {
+          "fr": "Le poète Baudelaire",
+          "en": "The poet Baudelaire"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Diderot et Baudelaire vécurent bien avant cette redécouverte.",
+        "en": "Diderot and Baudelaire lived well before this rediscovery."
+      }
+    },
+    "tags": [
+      "baroque",
+      "lorraine",
+      "peinture"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Georges de La Tour",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Georges-de-La-Tour"
+        },
+        {
+          "title": "Le Nouveau-né",
+          "publisher": "Musée des Beaux-Arts de Rennes",
+          "url": "https://mba.rennes.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

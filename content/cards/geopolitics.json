@@ -1887,5 +1887,74 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-24"
+  },
+  {
+    "id": "geo-028",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le Groenland",
+      "en": "Greenland"
+    },
+    "body": {
+      "fr": "Plus grande île du monde, peuplée d'environ 56 000 habitants, en majorité inuits, le Groenland fait partie du royaume de Danemark. D'abord colonie, il obtient l'autonomie en 1979, puis une loi de 2009 étend son autogouvernement et reconnaît au peuple groenlandais le droit de choisir l'indépendance. Il a quitté la Communauté européenne en 1985. Les États-Unis y disposent d'une base militaire, Pituffik ; en 2019, puis à nouveau en 2025, le président Donald Trump a dit vouloir acquérir l'île, ce que Copenhague et Nuuk ont rejeté. La fonte des glaces et les ressources minières renforcent son importance stratégique.",
+      "en": "The world's largest island, home to about 56,000 people, mostly Inuit, Greenland is part of the Kingdom of Denmark. First a colony, it gained home rule in 1979, and a 2009 law extended its self-government and recognised the Greenlandic people's right to choose independence. It left the European Community in 1985. The United States has a military base there, Pituffik; in 2019, and again in 2025, President Donald Trump said he wanted to acquire the island, which Copenhagen and Nuuk rejected. Melting ice and mineral resources add to its strategic importance."
+    },
+    "takeaway": {
+      "fr": "Une île immense, convoitée, et maîtresse de son avenir.",
+      "en": "A vast, coveted island, master of its own future."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quand le Groenland a-t-il quitté la Communauté européenne ?",
+        "en": "When did Greenland leave the European Community?"
+      },
+      "options": [
+        {
+          "fr": "En 1973",
+          "en": "In 1973"
+        },
+        {
+          "fr": "En 1985",
+          "en": "In 1985"
+        },
+        {
+          "fr": "En 2009",
+          "en": "In 2009"
+        },
+        {
+          "fr": "Jamais",
+          "en": "Never"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Il y était entré en 1973 avec le Danemark.",
+        "en": "It had joined in 1973 together with Denmark."
+      }
+    },
+    "tags": [
+      "arctique",
+      "danemark",
+      "états-unis"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Greenland",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Greenland"
+        },
+        {
+          "title": "Naalakkersuisut",
+          "publisher": "Government of Greenland",
+          "url": "https://naalakkersuisut.gl"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-25"
   }
 ]

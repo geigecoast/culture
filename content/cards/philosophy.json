@@ -2005,5 +2005,73 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "ph-028",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Condorcet et le progrès",
+      "en": "Condorcet and progress"
+    },
+    "body": {
+      "fr": "Mathématicien, secrétaire perpétuel de l'Académie des sciences et député girondin, Nicolas de Condorcet (1743–1794) a montré qu'un vote à la majorité entre trois options peut produire des préférences collectives incohérentes : c'est le « paradoxe de Condorcet ». Proscrit sous la Terreur, caché à Paris, il rédige l'Esquisse d'un tableau historique des progrès de l'esprit humain, où il annonce la perfectibilité indéfinie de l'humanité par l'instruction, l'égalité et la science. Arrêté en mars 1794, il meurt en prison ; l'Esquisse paraît l'année suivante.",
+      "en": "A mathematician, permanent secretary of the Academy of Sciences and a Girondin deputy, Nicolas de Condorcet (1743–1794) showed that majority voting among three options can produce inconsistent collective preferences: the “Condorcet paradox”. Outlawed during the Terror and hiding in Paris, he wrote the Sketch for a Historical Picture of the Progress of the Human Mind, foretelling humanity's indefinite perfectibility through education, equality and science. Arrested in March 1794, he died in prison; the Sketch appeared the following year."
+    },
+    "takeaway": {
+      "fr": "Croire au progrès, caché sous la Terreur.",
+      "en": "Believing in progress while hiding from the Terror."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Dans quelles conditions Condorcet écrit-il l'Esquisse ?",
+        "en": "In what circumstances did Condorcet write the Sketch?"
+      },
+      "options": [
+        {
+          "fr": "Caché pour échapper à la Terreur",
+          "en": "In hiding from the Terror"
+        },
+        {
+          "fr": "En exil à Londres",
+          "en": "In exile in London"
+        },
+        {
+          "fr": "À l'Académie, en pleine gloire",
+          "en": "At the Academy, at the height of his fame"
+        },
+        {
+          "fr": "En ambassade à Vienne",
+          "en": "On an embassy to Vienna"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Il fut arrêté peu après l'avoir achevée.",
+        "en": "He was arrested shortly after finishing it."
+      }
+    },
+    "tags": [
+      "lumières",
+      "france",
+      "progrès"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Nicolas de Condorcet",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/condorcet/"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

@@ -1876,5 +1876,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-027",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "La Cour constitutionnelle de Karlsruhe",
+      "en": "Germany's Constitutional Court in Karlsruhe"
+    },
+    "body": {
+      "fr": "Créée en 1951 et installée à Karlsruhe, la Cour constitutionnelle fédérale allemande veille au respect de la Loi fondamentale. Ses seize juges, répartis en deux sénats, sont élus pour moitié par le Bundestag et pour moitié par le Bundesrat, à la majorité des deux tiers, pour un mandat unique de douze ans. Tout citoyen peut la saisir d'un recours constitutionnel s'il s'estime lésé dans ses droits fondamentaux, une fois les autres voies épuisées. Respectée comme gardienne de la démocratie, elle est parfois critiquée pour peser sur des choix politiques.",
+      "en": "Created in 1951 and based in Karlsruhe, Germany's Federal Constitutional Court ensures respect for the Basic Law. Its sixteen judges, divided into two senates, are elected half by the Bundestag and half by the Bundesrat, by a two-thirds majority, for a single twelve-year term. Any citizen may bring a constitutional complaint before it if they believe their fundamental rights have been violated, once other remedies are exhausted. Respected as a guardian of democracy, it is sometimes criticised for weighing on political choices."
+    },
+    "takeaway": {
+      "fr": "Seize juges, gardiens de la Loi fondamentale.",
+      "en": "Sixteen judges, guardians of the Basic Law."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Dans quelle ville siège la Cour constitutionnelle fédérale allemande ?",
+        "en": "In which city does Germany's Federal Constitutional Court sit?"
+      },
+      "options": [
+        {
+          "fr": "Berlin",
+          "en": "Berlin"
+        },
+        {
+          "fr": "Bonn",
+          "en": "Bonn"
+        },
+        {
+          "fr": "Karlsruhe",
+          "en": "Karlsruhe"
+        },
+        {
+          "fr": "Francfort",
+          "en": "Frankfurt"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Le Bundestag, lui, siège à Berlin.",
+        "en": "The Bundestag, for its part, sits in Berlin."
+      }
+    },
+    "tags": [
+      "allemagne",
+      "droit",
+      "institutions"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Bundesverfassungsgericht",
+          "publisher": "Bundesverfassungsgericht",
+          "url": "https://www.bundesverfassungsgericht.de"
+        },
+        {
+          "title": "Deutscher Bundestag",
+          "publisher": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]
