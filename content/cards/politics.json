@@ -1944,5 +1944,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-028",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "La Constitution d'Eidsvoll (1814)",
+      "en": "The Eidsvoll Constitution (1814)"
+    },
+    "body": {
+      "fr": "En janvier 1814, le Danemark vaincu cède la Norvège à la Suède. Refusant d'être un simple butin, des représentants norvégiens se réunissent à Eidsvoll et adoptent le 17 mai 1814 une constitution inspirée des idées de séparation des pouvoirs et de souveraineté nationale. La Norvège doit ensuite accepter l'union avec la Suède, mais conserve sa constitution et son parlement, le Storting ; l'union est dissoute en 1905. Plusieurs fois révisée, la Constitution d'Eidsvoll est l'une des plus anciennes constitutions écrites encore en vigueur, et le 17 mai est la fête nationale.",
+      "en": "In January 1814 defeated Denmark ceded Norway to Sweden. Refusing to be mere spoils, Norwegian representatives met at Eidsvoll and adopted on 17 May 1814 a constitution inspired by the ideas of separation of powers and national sovereignty. Norway then had to accept union with Sweden, but kept its constitution and its parliament, the Storting; the union was dissolved in 1905. Revised many times, the Eidsvoll Constitution is one of the oldest written constitutions still in force, and 17 May is the national day."
+    },
+    "takeaway": {
+      "fr": "Une constitution de 1814, toujours en vigueur.",
+      "en": "A constitution from 1814, still in force."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel jour les Norvégiens célèbrent-ils leur Constitution ?",
+        "en": "On which day do Norwegians celebrate their Constitution?"
+      },
+      "options": [
+        {
+          "fr": "Le 14 juillet",
+          "en": "14 July"
+        },
+        {
+          "fr": "Le 17 mai",
+          "en": "17 May"
+        },
+        {
+          "fr": "Le 6 juin",
+          "en": "6 June"
+        },
+        {
+          "fr": "Le 4 juillet",
+          "en": "4 July"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "C'est le jour de son adoption à Eidsvoll en 1814.",
+        "en": "It is the day it was adopted at Eidsvoll in 1814."
+      }
+    },
+    "tags": [
+      "norvège",
+      "institutions",
+      "xixe"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "The Constitution",
+          "publisher": "Stortinget",
+          "url": "https://www.stortinget.no"
+        },
+        {
+          "title": "Norway",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Norway"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

@@ -2251,5 +2251,84 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "his-028",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "La défenestration de Prague (1618)",
+      "en": "The Defenestration of Prague (1618)"
+    },
+    "body": {
+      "fr": "Le 23 mai 1618, des nobles protestants de Bohême, révoltés contre la politique catholique des Habsbourg, envahissent la chancellerie du château de Prague et jettent par la fenêtre deux régents impériaux et leur secrétaire. Les trois hommes survivent à une chute de plusieurs mètres : miracle, disent les catholiques ; tas de fumier, répliquent les protestants. L'insurrection de Bohême, écrasée à la Montagne Blanche en 1620, ouvre la guerre de Trente Ans, qui ne s'achèvera qu'avec les traités de Westphalie en 1648.",
+      "en": "On 23 May 1618, Protestant nobles of Bohemia, in revolt against the Habsburgs' Catholic policy, burst into the chancellery of Prague Castle and threw two imperial regents and their secretary out of the window. All three men survived a fall of several metres: a miracle, said the Catholics; a dung heap, replied the Protestants. The Bohemian revolt, crushed at the White Mountain in 1620, opened the Thirty Years' War, which ended only with the Peace of Westphalia in 1648."
+    },
+    "takeaway": {
+      "fr": "Trois hommes par la fenêtre, trente ans de guerre.",
+      "en": "Three men out of a window, thirty years of war."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Combien des hommes jetés par la fenêtre moururent de leur chute ?",
+        "en": "How many of the men thrown from the window died of the fall?"
+      },
+      "options": [
+        {
+          "fr": "Aucun",
+          "en": "None"
+        },
+        {
+          "fr": "Un",
+          "en": "One"
+        },
+        {
+          "fr": "Deux",
+          "en": "Two"
+        },
+        {
+          "fr": "Tous les trois",
+          "en": "All three"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Tous trois survécurent, ce qui alimenta les polémiques.",
+        "en": "All three survived, which fuelled the polemics."
+      }
+    },
+    "tags": [
+      "xviie",
+      "bohême",
+      "guerres de religion"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Defenestration of Prague",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Defenestration-of-Prague"
+        },
+        {
+          "title": "Thirty Years' War",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Thirty-Years-War"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/9b855817-63df-71a6-9b5e-6188b1fc1aef/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Aegidius Sadeler II, Vladislav Hall, Prague Castle, the Annual Fair, 1607 — Art Institute of Chicago (Gift of Charles Hack and The Hearn Family Trust)",
+      "sourcePage": "https://www.artic.edu/artworks/272157",
+      "altText": {
+        "fr": "Aegidius Sadeler, La salle Vladislav du château de Prague, un jour de foire (1607), gravure",
+        "en": "Aegidius Sadeler, Vladislav Hall, Prague Castle, the Annual Fair (1607), engraving"
+      }
+    },
+    "gallery": []
   }
 ]

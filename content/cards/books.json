@@ -2272,5 +2272,78 @@
         }
       }
     ]
+  },
+  {
+    "id": "bk-028",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Madame de Staël, De l'Allemagne",
+      "en": "Madame de Staël, On Germany"
+    },
+    "body": {
+      "fr": "Fille du ministre Necker, Germaine de Staël (1766–1817) tient à Coppet, au bord du lac Léman, un salon qui fédère les opposants à Napoléon, lequel l'a exilée de Paris. En 1810, la police de l'Empereur fait saisir et détruire la première édition de De l'Allemagne, jugé peu français ; le livre paraît finalement à Londres en 1813. Elle y révèle aux Français Goethe, Schiller et la pensée allemande, et oppose la littérature classique à une littérature « romantique ». Le livre fit d'elle l'une des passeuses majeures du romantisme européen.",
+      "en": "The daughter of the minister Necker, Germaine de Staël (1766–1817) held at Coppet, on Lake Geneva, a salon that drew together the opponents of Napoleon, who had exiled her from Paris. In 1810 the Emperor's police seized and destroyed the first edition of On Germany, judged insufficiently French; the book finally appeared in London in 1813. In it she revealed Goethe, Schiller and German thought to the French, and set classical literature against a “Romantic” one. The book made her one of the great conveyors of European Romanticism."
+    },
+    "takeaway": {
+      "fr": "Le livre que Napoléon fit mettre au pilon.",
+      "en": "The book Napoleon had pulped."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui fit détruire la première édition de De l'Allemagne en 1810 ?",
+        "en": "Who had the first edition of On Germany destroyed in 1810?"
+      },
+      "options": [
+        {
+          "fr": "Louis XVIII",
+          "en": "Louis XVIII"
+        },
+        {
+          "fr": "La police de Napoléon",
+          "en": "Napoleon's police"
+        },
+        {
+          "fr": "L'Église",
+          "en": "The Church"
+        },
+        {
+          "fr": "L'Académie française",
+          "en": "The Académie française"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Le livre parut à Londres trois ans plus tard.",
+        "en": "The book appeared in London three years later."
+      }
+    },
+    "tags": [
+      "xixe",
+      "romantisme",
+      "pouvoir"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Germaine de Staël",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Germaine-de-Stael"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Madame de Staël",
+      "year": "1810 (publié en 1813)",
+      "originalTitle": "De l'Allemagne"
+    }
   }
 ]

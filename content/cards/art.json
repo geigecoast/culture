@@ -2487,5 +2487,95 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "art-029",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Delacroix, La Liberté guidant le peuple",
+      "en": "Delacroix, Liberty Leading the People"
+    },
+    "body": {
+      "fr": "Chef de file du romantisme français, Eugène Delacroix (1798–1863) préfère la couleur, le mouvement et la passion à la ligne parfaite d'Ingres. Après les trois journées révolutionnaires de juillet 1830, les « Trois Glorieuses », il peint La Liberté guidant le peuple : une femme coiffée du bonnet phrygien, drapeau tricolore en main, entraîne ouvriers, bourgeois et gamins de Paris par-dessus les barricades. Acquis par l'État en 1831, le tableau est aujourd'hui au Louvre. Un voyage au Maroc en 1832 nourrira ensuite toute son œuvre.",
+      "en": "The leader of French Romanticism, Eugène Delacroix (1798–1863) preferred colour, movement and passion to Ingres's perfect line. After the three revolutionary days of July 1830, the “Three Glorious Days”, he painted Liberty Leading the People: a woman in a Phrygian cap, tricolour in hand, leads workers, bourgeois and Paris street boys over the barricades. Bought by the State in 1831, the painting is now in the Louvre. A journey to Morocco in 1832 would go on to nourish all his work."
+    },
+    "takeaway": {
+      "fr": "La couleur au service de la révolution.",
+      "en": "Colour in the service of revolution."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel événement La Liberté guidant le peuple évoque-t-elle ?",
+        "en": "Which event does Liberty Leading the People evoke?"
+      },
+      "options": [
+        {
+          "fr": "La prise de la Bastille (1789)",
+          "en": "The storming of the Bastille (1789)"
+        },
+        {
+          "fr": "Les Trois Glorieuses (1830)",
+          "en": "The Three Glorious Days (1830)"
+        },
+        {
+          "fr": "La révolution de 1848",
+          "en": "The 1848 Revolution"
+        },
+        {
+          "fr": "La Commune (1871)",
+          "en": "The Commune (1871)"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Ces journées de juillet 1830 renversent Charles X.",
+        "en": "Those July days of 1830 overthrew Charles X."
+      }
+    },
+    "tags": [
+      "romantisme",
+      "xixe",
+      "peinture"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Eugène Delacroix",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Eugene-Delacroix"
+        },
+        {
+          "title": "La Liberté guidant le peuple",
+          "publisher": "Musée du Louvre",
+          "url": "https://www.louvre.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/ae0793ac-8ace-6c4a-84d4-a33162ae6832/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Eugène Delacroix (French, 1798–1863), The Combat of the Giaour and Hassan, 1826 — Art Institute of Chicago (Gift of Bertha Palmer Thorne, Rose Movius Palmer, Mr. and Mrs. Arthur M. Wood, and Mr. and Mrs. Gordon Palmer)",
+      "sourcePage": "https://www.artic.edu/artworks/110663",
+      "altText": {
+        "fr": "Eugène Delacroix, Le Combat du Giaour et du Pacha (1826)",
+        "en": "Eugène Delacroix, The Combat of the Giaour and Hassan (1826)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/1299b0e5-6a3d-8039-087b-35bf03caea1a/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Eugène Delacroix (French, 1798–1863), Lion Hunt, 1860–61 — Art Institute of Chicago (Potter Palmer Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/81505",
+        "altText": {
+          "fr": "Eugène Delacroix, Chasse aux lions (1860–1861)",
+          "en": "Eugène Delacroix, Lion Hunt (1860–61)"
+        }
+      }
+    ]
   }
 ]

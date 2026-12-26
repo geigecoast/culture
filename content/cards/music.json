@@ -2094,5 +2094,84 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "mus-028",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Monteverdi, les Vêpres de la Vierge",
+      "en": "Monteverdi, the Vespers of the Blessed Virgin"
+    },
+    "body": {
+      "fr": "En 1610, alors au service des Gonzague à Mantoue, Claudio Monteverdi (1567–1643) publie à Venise ses Vêpres de la Vierge, dédiées au pape Paul V. Il y réunit l'ancienne polyphonie de la Renaissance et le style nouveau, où une voix soliste expressive se détache sur la basse continue. Psaumes, motets et hymnes y alternent avec une splendeur inouïe. Trois ans plus tard, Monteverdi devient maître de chapelle de la basilique Saint-Marc de Venise, poste qu'il occupe jusqu'à sa mort.",
+      "en": "In 1610, then in the service of the Gonzagas in Mantua, Claudio Monteverdi (1567–1643) published in Venice his Vespers of the Blessed Virgin, dedicated to Pope Paul V. In them he brought together the old polyphony of the Renaissance and the new style, in which an expressive solo voice stands out over the basso continuo. Psalms, motets and hymns alternate with unheard-of splendour. Three years later Monteverdi became music director of St Mark's Basilica in Venice, a post he held until his death."
+    },
+    "takeaway": {
+      "fr": "La Renaissance et le baroque réunis en une seule œuvre.",
+      "en": "Renaissance and Baroque united in a single work."
+    },
+    "quiz": {
+      "question": {
+        "fr": "À quel pape Monteverdi dédie-t-il ses Vêpres ?",
+        "en": "To which pope did Monteverdi dedicate his Vespers?"
+      },
+      "options": [
+        {
+          "fr": "Jules II",
+          "en": "Julius II"
+        },
+        {
+          "fr": "Urbain VIII",
+          "en": "Urban VIII"
+        },
+        {
+          "fr": "Paul V",
+          "en": "Paul V"
+        },
+        {
+          "fr": "Léon X",
+          "en": "Leo X"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Paul V fut pape de 1605 à 1621.",
+        "en": "Paul V was pope from 1605 to 1621."
+      }
+    },
+    "tags": [
+      "baroque",
+      "venise",
+      "musique sacrée"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Claudio Monteverdi",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Claudio-Monteverdi"
+        },
+        {
+          "title": "Monteverdi",
+          "publisher": "Philharmonie de Paris",
+          "url": "https://philharmoniedeparis.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "David Dalhoff Neal (American, 1838–1915), Interior of St. Mark's, Venice, 1869 — Art Institute of Chicago (Nickerson Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/9",
+      "altText": {
+        "fr": "David Dalhoff Neal, Intérieur de Saint-Marc, Venise (1869) ; Monteverdi y fut maître de chapelle",
+        "en": "David Dalhoff Neal, Interior of St Mark's, Venice (1869); Monteverdi was its music director"
+      }
+    },
+    "gallery": []
   }
 ]
