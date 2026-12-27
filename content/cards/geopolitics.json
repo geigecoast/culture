@@ -1956,5 +1956,74 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-25"
+  },
+  {
+    "id": "geo-029",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "La Baltique, mer de l'OTAN ?",
+      "en": "The Baltic, a NATO sea?"
+    },
+    "body": {
+      "fr": "Avec l'adhésion de la Finlande à l'OTAN en avril 2023, puis de la Suède en mars 2024, tous les États riverains de la mer Baltique sont désormais membres de l'Alliance, à l'exception de la Russie, qui y garde deux accès : le golfe de Finlande autour de Saint-Pétersbourg et l'enclave de Kaliningrad. Certains parlent d'un « lac de l'OTAN » ; Moscou y voit un encerclement. Câbles sous-marins, gazoducs et routes commerciales font de ses fonds un enjeu de sécurité, comme l'ont montré les explosions qui ont endommagé les gazoducs Nord Stream en septembre 2022.",
+      "en": "With Finland joining NATO in April 2023, then Sweden in March 2024, every state on the Baltic Sea is now a member of the Alliance, except Russia, which keeps two outlets: the Gulf of Finland around St Petersburg and the Kaliningrad exclave. Some speak of a “NATO lake”; Moscow sees encirclement. Undersea cables, pipelines and trade routes make its seabed a security issue, as shown by the explosions that damaged the Nord Stream pipelines in September 2022."
+    },
+    "takeaway": {
+      "fr": "Une mer presque entièrement bordée par l'Alliance.",
+      "en": "A sea almost entirely ringed by the Alliance."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel pays riverain de la Baltique n'est pas membre de l'OTAN ?",
+        "en": "Which Baltic coastal state is not a NATO member?"
+      },
+      "options": [
+        {
+          "fr": "La Suède",
+          "en": "Sweden"
+        },
+        {
+          "fr": "La Finlande",
+          "en": "Finland"
+        },
+        {
+          "fr": "La Russie",
+          "en": "Russia"
+        },
+        {
+          "fr": "La Pologne",
+          "en": "Poland"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "La Suède et la Finlande ont rejoint l'Alliance en 2024 et 2023.",
+        "en": "Sweden and Finland joined the Alliance in 2024 and 2023."
+      }
+    },
+    "tags": [
+      "europe du nord",
+      "otan",
+      "russie"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "NATO member countries",
+          "publisher": "OTAN",
+          "url": "https://www.nato.int"
+        },
+        {
+          "title": "Baltic Sea",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Baltic-Sea"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-27"
   }
 ]

@@ -2345,5 +2345,78 @@
       "year": "1810 (publié en 1813)",
       "originalTitle": "De l'Allemagne"
     }
+  },
+  {
+    "id": "bk-029",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Chateaubriand, Mémoires d'outre-tombe",
+      "en": "Chateaubriand, Memoirs from Beyond the Grave"
+    },
+    "body": {
+      "fr": "Voyageur en Amérique, émigré sous la Révolution, auteur du Génie du christianisme, puis ministre des Affaires étrangères et ambassadeur, François-René de Chateaubriand (1768–1848) a traversé deux mondes, l'Ancien Régime et le siècle nouveau. Il consacre des décennies à ses Mémoires, qu'il veut voir paraître seulement après sa mort, d'où leur titre : ils sont publiés en 1849–1850. Souvenirs d'enfance à Combourg, portrait de Napoléon, méditations sur la fuite du temps : c'est à la fois une autobiographie et une fresque de l'histoire de France.",
+      "en": "A traveller in America, an émigré during the Revolution, author of The Genius of Christianity, then Foreign Minister and ambassador, François-René de Chateaubriand (1768–1848) lived through two worlds, the Old Regime and the new century. He spent decades on his Memoirs, which he wanted published only after his death, hence their title: they appeared in 1849–50. Childhood memories at Combourg, a portrait of Napoleon, meditations on passing time: it is at once an autobiography and a fresco of French history."
+    },
+    "takeaway": {
+      "fr": "Une vie entre deux siècles, racontée d'outre-tombe.",
+      "en": "A life between two centuries, told from beyond the grave."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Pourquoi les Mémoires de Chateaubriand sont-ils dits « d'outre-tombe » ?",
+        "en": "Why are Chateaubriand's Memoirs called “from beyond the grave”?"
+      },
+      "options": [
+        {
+          "fr": "Ils racontent sa mort",
+          "en": "They tell of his death"
+        },
+        {
+          "fr": "Ils furent publiés après sa mort",
+          "en": "They were published after his death"
+        },
+        {
+          "fr": "Ils furent écrits dans un cimetière",
+          "en": "They were written in a cemetery"
+        },
+        {
+          "fr": "Ils évoquent des fantômes",
+          "en": "They tell of ghosts"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Chateaubriand mourut en 1848 ; la publication commença l'année suivante.",
+        "en": "Chateaubriand died in 1848; publication began the following year."
+      }
+    },
+    "tags": [
+      "xixe",
+      "romantisme",
+      "mémoires"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "François-Auguste-René, vicomte de Chateaubriand",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Francois-Auguste-Rene-vicomte-de-Chateaubriand"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "François-René de Chateaubriand",
+      "year": "1849–1850",
+      "originalTitle": "Mémoires d'outre-tombe"
+    }
   }
 ]

@@ -2073,5 +2073,68 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "ph-029",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Simone de Beauvoir, Le Deuxième Sexe",
+      "en": "Simone de Beauvoir, The Second Sex"
+    },
+    "body": {
+      "fr": "En 1949, Simone de Beauvoir (1908–1986) publie Le Deuxième Sexe, deux volumes qui font scandale et deviennent un texte fondateur du féminisme. Appliquant les idées existentialistes, elle montre que la femme a été pensée comme « l'Autre » de l'homme, et que la féminité est une construction sociale plutôt qu'un destin : « On ne naît pas femme : on le devient. » Compagne intellectuelle de Sartre, elle obtient le prix Goncourt en 1954 pour Les Mandarins. Le Deuxième Sexe est mis à l'Index par le Vatican en 1956.",
+      "en": "In 1949 Simone de Beauvoir (1908–1986) published The Second Sex, two volumes that caused a scandal and became a founding text of feminism. Applying existentialist ideas, she showed that woman had been thought of as man's “Other”, and that femininity is a social construction rather than a destiny: “One is not born, but rather becomes, a woman.” Sartre's intellectual companion, she won the Prix Goncourt in 1954 for The Mandarins. The Vatican placed The Second Sex on the Index in 1956."
+    },
+    "takeaway": {
+      "fr": "La féminité, non un destin, mais une histoire.",
+      "en": "Femininity, not a destiny, but a history."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quelle phrase célèbre ouvre le second tome du Deuxième Sexe ?",
+        "en": "Which famous sentence opens the second volume of The Second Sex?"
+      },
+      "options": [
+        {
+          "fr": "« L'enfer, c'est les autres »",
+          "en": "“Hell is other people”"
+        },
+        {
+          "fr": "« On ne naît pas femme : on le devient »",
+          "en": "“One is not born, but rather becomes, a woman”"
+        },
+        {
+          "fr": "« Je pense, donc je suis »",
+          "en": "“I think, therefore I am”"
+        },
+        {
+          "fr": "« L'homme est condamné à être libre »",
+          "en": "“Man is condemned to be free”"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "« L'enfer, c'est les autres » et « condamné à être libre » sont de Sartre.",
+        "en": "“Hell is other people” and “condemned to be free” are Sartre's."
+      }
+    },
+    "tags": [
+      "xxe",
+      "france",
+      "féminisme"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Simone de Beauvoir",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/beauvoir/"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

@@ -2173,5 +2173,95 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "mus-029",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Brahms, l'héritier de Beethoven",
+      "en": "Brahms, Beethoven's heir"
+    },
+    "body": {
+      "fr": "Né à Hambourg en 1833, Johannes Brahms est salué à vingt ans par Robert Schumann comme le génie attendu ; il restera toute sa vie l'ami de Clara Schumann. Écrasé par l'ombre de Beethoven, il met près de vingt ans à achever sa Première Symphonie (1876). Son Requiem allemand (1868) remplace le texte latin de la messe des morts par des passages de la Bible de Luther, pour consoler les vivants plutôt que prier pour les défunts. Fidèle aux formes classiques, il fut opposé, souvent malgré lui, aux novateurs Liszt et Wagner.",
+      "en": "Born in Hamburg in 1833, Johannes Brahms was hailed at twenty by Robert Schumann as the long-awaited genius; he remained Clara Schumann's friend all his life. Weighed down by Beethoven's shadow, he took nearly twenty years to finish his First Symphony (1876). His German Requiem (1868) replaces the Latin text of the Mass for the dead with passages from Luther's Bible, to console the living rather than pray for the departed. Faithful to classical forms, he was set, often despite himself, against the innovators Liszt and Wagner."
+    },
+    "takeaway": {
+      "fr": "Le classicisme au cœur du romantisme.",
+      "en": "Classicism at the heart of Romanticism."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Sur quels textes repose Un requiem allemand ?",
+        "en": "What texts is A German Requiem based on?"
+      },
+      "options": [
+        {
+          "fr": "La messe latine des morts",
+          "en": "The Latin Mass for the dead"
+        },
+        {
+          "fr": "Des passages de la Bible de Luther",
+          "en": "Passages from Luther's Bible"
+        },
+        {
+          "fr": "Des poèmes de Goethe",
+          "en": "Poems by Goethe"
+        },
+        {
+          "fr": "Des chants populaires",
+          "en": "Folk songs"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Brahms choisit lui-même ces passages en allemand.",
+        "en": "Brahms chose these German passages himself."
+      }
+    },
+    "tags": [
+      "romantisme",
+      "symphonie",
+      "allemagne"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Johannes Brahms",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Johannes-Brahms"
+        },
+        {
+          "title": "Brahms",
+          "publisher": "Philharmonie de Paris",
+          "url": "https://philharmoniedeparis.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/953bc9dc-3f22-e4e8-6257-015c2882b26d/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Johann Reiner, Portrait of Brahms, 1862/80 — Art Institute of Chicago (Gift of an Anonymous donor)",
+      "sourcePage": "https://www.artic.edu/artworks/23888",
+      "altText": {
+        "fr": "Johann Reiner, Portrait de Johannes Brahms, photographie (carte de visite)",
+        "en": "Johann Reiner, Portrait of Johannes Brahms, photograph (carte de visite)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/a118e54e-7dd2-08b0-3e13-20792f6e01c5/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Henri Fantin-Latour, To J. Brahms, 1898 — Art Institute of Chicago (The Charles Deering Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/44217",
+        "altText": {
+          "fr": "Henri Fantin-Latour, À J. Brahms (1898), lithographie",
+          "en": "Henri Fantin-Latour, To J. Brahms (1898), lithograph"
+        }
+      }
+    ]
   }
 ]

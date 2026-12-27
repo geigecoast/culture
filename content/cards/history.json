@@ -2330,5 +2330,95 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "his-029",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "La Commune de Paris (1871)",
+      "en": "The Paris Commune (1871)"
+    },
+    "body": {
+      "fr": "Après la défaite contre la Prusse et un long siège, Paris se soulève le 18 mars 1871, quand le gouvernement d'Adolphe Thiers tente de reprendre les canons de Montmartre. Une Commune élue gouverne la ville pendant deux mois et adopte des mesures sociales et laïques. Du 21 au 28 mai, l'armée de Versailles reprend Paris lors de la « Semaine sanglante » : combats de barricades, incendies des Tuileries et de l'Hôtel de Ville, exécutions de masse. Pour les uns, une révolution sociale pionnière ; pour d'autres, une insurrection contre la République légale.",
+      "en": "After defeat by Prussia and a long siege, Paris rose up on 18 March 1871, when Adolphe Thiers's government tried to retrieve the cannons of Montmartre. An elected Commune governed the city for two months and adopted social and secular measures. From 21 to 28 May the Versailles army retook Paris during the “Bloody Week”: barricade fighting, the burning of the Tuileries and the Hôtel de Ville, mass executions. For some it was a pioneering social revolution; for others, an insurrection against the lawful Republic."
+    },
+    "takeaway": {
+      "fr": "Soixante-douze jours de Commune, une semaine de sang.",
+      "en": "Seventy-two days of Commune, one week of blood."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Comment appelle-t-on la répression de mai 1871 ?",
+        "en": "What is the May 1871 repression called?"
+      },
+      "options": [
+        {
+          "fr": "La Grande Peur",
+          "en": "The Great Fear"
+        },
+        {
+          "fr": "La Semaine sanglante",
+          "en": "The Bloody Week"
+        },
+        {
+          "fr": "La Terreur",
+          "en": "The Terror"
+        },
+        {
+          "fr": "Les Trois Glorieuses",
+          "en": "The Three Glorious Days"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "La Terreur désigne 1793–1794 ; les Trois Glorieuses, juillet 1830.",
+        "en": "The Terror refers to 1793–94; the Three Glorious Days, July 1830."
+      }
+    },
+    "tags": [
+      "xixe",
+      "paris",
+      "révolution"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Commune of Paris",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Commune-of-Paris-1871"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/9c8ff5c3-5078-1fdd-6daa-1b3802c6d714/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Daniel Urrabieta Vierge, Scene from the Suppression of the Paris Commune in May, 1871, c. 1871 — Art Institute of Chicago (The Charles Deering Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/50358",
+      "altText": {
+        "fr": "Daniel Vierge, Scène de la répression de la Commune de Paris en mai 1871 (vers 1871), dessin",
+        "en": "Daniel Vierge, Scene from the Suppression of the Paris Commune in May 1871 (c. 1871), drawing"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/4bdb4615-61eb-9a4a-915c-39e1c21a62f9/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Théophile-Alexandre Steinlen, May 1871, May 1894 — Art Institute of Chicago (The Charles Deering Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/51655",
+        "altText": {
+          "fr": "Théophile-Alexandre Steinlen, Mai 1871 (1894), lithographie",
+          "en": "Théophile-Alexandre Steinlen, May 1871 (1894), lithograph"
+        }
+      }
+    ]
   }
 ]
