@@ -2577,5 +2577,95 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-030",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Bruegel l'Ancien, Les Chasseurs dans la neige",
+      "en": "Bruegel the Elder, Hunters in the Snow"
+    },
+    "body": {
+      "fr": "Pieter Bruegel l'Ancien (vers 1525–1569) travaille d'abord à Anvers comme dessinateur pour l'éditeur d'estampes Hieronymus Cock, avant de s'établir à Bruxelles. Fêtes villageoises, proverbes, Tour de Babel : il peint le monde paysan avec une humanité et une ironie qui lui valent le surnom de « Bruegel le Paysan ». En 1565, il réalise une série de tableaux sur les saisons, dont Les Chasseurs dans la neige : des chasseurs fatigués rentrent au village, tandis qu'en contrebas les habitants patinent sur les étangs gelés. Le tableau est au Kunsthistorisches Museum de Vienne.",
+      "en": "Pieter Bruegel the Elder (c. 1525–1569) worked first in Antwerp as a draughtsman for the print publisher Hieronymus Cock, before settling in Brussels. Village feasts, proverbs, the Tower of Babel: he painted the peasant world with a humanity and irony that earned him the nickname “Peasant Bruegel”. In 1565 he made a series of paintings on the seasons, including Hunters in the Snow: weary hunters return to the village while, below, the inhabitants skate on frozen ponds. The painting is in the Kunsthistorisches Museum in Vienna."
+    },
+    "takeaway": {
+      "fr": "L'hiver flamand, vu d'en haut, avec tendresse.",
+      "en": "The Flemish winter, seen from above, with tenderness."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Où peut-on voir Les Chasseurs dans la neige ?",
+        "en": "Where can you see Hunters in the Snow?"
+      },
+      "options": [
+        {
+          "fr": "Au Kunsthistorisches Museum de Vienne",
+          "en": "In the Kunsthistorisches Museum, Vienna"
+        },
+        {
+          "fr": "Au Rijksmuseum d'Amsterdam",
+          "en": "In the Rijksmuseum, Amsterdam"
+        },
+        {
+          "fr": "Au Louvre",
+          "en": "In the Louvre"
+        },
+        {
+          "fr": "À la National Gallery de Londres",
+          "en": "In the National Gallery, London"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Vienne conserve le plus grand ensemble de tableaux de Bruegel.",
+        "en": "Vienna holds the largest group of Bruegel's paintings."
+      }
+    },
+    "tags": [
+      "renaissance",
+      "flandre",
+      "peinture"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Jäger im Schnee",
+          "publisher": "Kunsthistorisches Museum Wien",
+          "url": "https://www.khm.at"
+        },
+        {
+          "title": "Pieter Bruegel, the Elder",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Pieter-Bruegel-the-Elder"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/329b85e4-2865-1281-feeb-5c0ab47e500e/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Pieter Bruegel, the elder, The Hare Hunters, 1566 — Art Institute of Chicago (Clarence Buckingham Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/25374",
+      "altText": {
+        "fr": "Pieter Bruegel l'Ancien, Les Chasseurs de lièvres (1566), eau-forte",
+        "en": "Pieter Bruegel the Elder, The Hare Hunters (1566), etching"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/60aa1c1c-295f-1376-0514-033d3bb83d24/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Pieter van der Heyden (Flemish, c. 1530–after 1584), Big Fish Eat Little Fish, 1557 — Art Institute of Chicago (The Amanda S. Johnson and Marion J. Livingston Fund)",
+        "sourcePage": "https://www.artic.edu/artworks/233437",
+        "altText": {
+          "fr": "Pieter van der Heyden d'après Bruegel l'Ancien, Les gros poissons mangent les petits (1557), gravure",
+          "en": "Pieter van der Heyden after Bruegel the Elder, Big Fish Eat Little Fish (1557), engraving"
+        }
+      }
+    ]
   }
 ]

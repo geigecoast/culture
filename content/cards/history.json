@@ -2420,5 +2420,84 @@
         }
       }
     ]
+  },
+  {
+    "id": "his-030",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "Jeanne d'Arc",
+      "en": "Joan of Arc"
+    },
+    "body": {
+      "fr": "Née vers 1412 à Domrémy, Jeanne d'Arc affirme entendre des voix qui lui ordonnent de délivrer la France des Anglais. En 1429, elle convainc le dauphin Charles à Chinon, fait lever le siège d'Orléans en mai, puis le conduit à Reims, où il est sacré le 17 juillet. Capturée à Compiègne en 1430 par les Bourguignons, livrée aux Anglais, elle est jugée à Rouen par un tribunal d'Église présidé par l'évêque Pierre Cauchon et brûlée vive le 30 mai 1431. Réhabilitée par un second procès en 1456, elle est canonisée en 1920.",
+      "en": "Born around 1412 at Domrémy, Joan of Arc said she heard voices commanding her to free France from the English. In 1429 she won over the Dauphin Charles at Chinon, raised the siege of Orléans in May, then led him to Reims, where he was crowned on 17 July. Captured at Compiègne in 1430 by the Burgundians and handed to the English, she was tried at Rouen by a Church court presided over by Bishop Pierre Cauchon and burned alive on 30 May 1431. Rehabilitated by a second trial in 1456, she was canonised in 1920."
+    },
+    "takeaway": {
+      "fr": "Une paysanne de dix-sept ans qui fit sacrer un roi.",
+      "en": "A seventeen-year-old peasant girl who had a king crowned."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Dans quelle ville Charles VII est-il sacré en 1429 ?",
+        "en": "In which city was Charles VII crowned in 1429?"
+      },
+      "options": [
+        {
+          "fr": "Paris",
+          "en": "Paris"
+        },
+        {
+          "fr": "Orléans",
+          "en": "Orléans"
+        },
+        {
+          "fr": "Reims",
+          "en": "Reims"
+        },
+        {
+          "fr": "Chinon",
+          "en": "Chinon"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Les rois de France étaient traditionnellement sacrés à Reims.",
+        "en": "French kings were traditionally crowned at Reims."
+      }
+    },
+    "tags": [
+      "moyen âge",
+      "guerre de cent ans",
+      "france"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Saint Joan of Arc",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Saint-Joan-of-Arc"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/6d5df406-d14c-4aca-1854-b3cb878c31d0/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Jean–Auguste–Dominique Ingres, Study for Joan of Arc, and Sketches of Hands, c. 1851 — Art Institute of Chicago (Margaret Day Blake Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/99522",
+      "altText": {
+        "fr": "Jean-Auguste-Dominique Ingres, Étude pour Jeanne d'Arc (vers 1851), dessin",
+        "en": "Jean-Auguste-Dominique Ingres, Study for Joan of Arc (c. 1851), drawing"
+      }
+    },
+    "gallery": []
   }
 ]

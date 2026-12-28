@@ -2025,5 +2025,74 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-27"
+  },
+  {
+    "id": "geo-030",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Les Kurdes, un peuple sans État",
+      "en": "The Kurds, a people without a state"
+    },
+    "body": {
+      "fr": "Les Kurdes, qui comptent parmi les plus grands peuples sans État du monde, vivent pour l'essentiel entre la Turquie, l'Iran, l'Irak et la Syrie. Le traité de Sèvres (1920) avait envisagé une autonomie kurde, voire un État, mais le traité de Lausanne (1923) l'enterra. En Irak, le Kurdistan forme depuis 2005 une région autonome reconnue par la Constitution ; son référendum d'indépendance de 2017, massivement favorable au oui, fut rejeté par Bagdad. En Syrie, les Kurdes ont administré de vastes territoires pendant la guerre civile, tandis qu'en Turquie le conflit avec le PKK, considéré comme terroriste par Ankara, l'UE et les États-Unis, a fait des dizaines de milliers de morts depuis 1984.",
+      "en": "The Kurds, among the largest stateless peoples in the world, live mostly across Turkey, Iran, Iraq and Syria. The Treaty of Sèvres (1920) had envisaged Kurdish autonomy, even a state, but the Treaty of Lausanne (1923) buried it. In Iraq, Kurdistan has since 2005 been an autonomous region recognised by the Constitution; its 2017 independence referendum, overwhelmingly in favour, was rejected by Baghdad. In Syria the Kurds administered vast territories during the civil war, while in Turkey the conflict with the PKK, deemed terrorist by Ankara, the EU and the United States, has cost tens of thousands of lives since 1984."
+    },
+    "takeaway": {
+      "fr": "Un peuple réparti sur quatre États, sans le sien.",
+      "en": "A people spread across four states, without one of its own."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel traité de 1920 avait envisagé une autonomie kurde ?",
+        "en": "Which 1920 treaty had envisaged Kurdish autonomy?"
+      },
+      "options": [
+        {
+          "fr": "Le traité de Versailles",
+          "en": "The Treaty of Versailles"
+        },
+        {
+          "fr": "Le traité de Sèvres",
+          "en": "The Treaty of Sèvres"
+        },
+        {
+          "fr": "Le traité de Lausanne",
+          "en": "The Treaty of Lausanne"
+        },
+        {
+          "fr": "Le traité de Trianon",
+          "en": "The Treaty of Trianon"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Le traité de Lausanne, en 1923, l'a remplacé.",
+        "en": "The Treaty of Lausanne, in 1923, replaced it."
+      }
+    },
+    "tags": [
+      "moyen-orient",
+      "peuples",
+      "frontières"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Kurd",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/topic/Kurd"
+        },
+        {
+          "title": "Kurdistan",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Kurdistan"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-28"
   }
 ]

@@ -2136,5 +2136,84 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "ph-030",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Camus, Le Mythe de Sisyphe",
+      "en": "Camus, The Myth of Sisyphus"
+    },
+    "body": {
+      "fr": "« Il n'y a qu'un problème philosophique vraiment sérieux : c'est le suicide. » Ainsi s'ouvre Le Mythe de Sisyphe, publié en 1942 par Albert Camus, l'année de L'Étranger. L'absurde naît de la confrontation entre notre soif de sens et le silence du monde. Faut-il pour autant renoncer ? Non : il faut vivre en lucidité et en révolte. Comme Sisyphe, condamné à rouler éternellement son rocher, l'homme peut trouver sa grandeur dans l'effort même : « Il faut imaginer Sisyphe heureux. » Camus, qui refusait l'étiquette d'existentialiste, reçut le prix Nobel de littérature en 1957.",
+      "en": "“There is but one truly serious philosophical problem, and that is suicide.” So opens The Myth of Sisyphus, published in 1942 by Albert Camus, the year of The Stranger. The absurd arises from the clash between our thirst for meaning and the silence of the world. Must we then give up? No: we must live in lucidity and revolt. Like Sisyphus, condemned to roll his rock for ever, man can find his greatness in the effort itself: “One must imagine Sisyphus happy.” Camus, who rejected the label of existentialist, received the Nobel Prize in Literature in 1957."
+    },
+    "takeaway": {
+      "fr": "L'absurde n'est pas une fin : c'est un point de départ.",
+      "en": "The absurd is not an end: it is a starting point."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Par quelle phrase s'achève Le Mythe de Sisyphe ?",
+        "en": "With what sentence does The Myth of Sisyphus end?"
+      },
+      "options": [
+        {
+          "fr": "« L'enfer, c'est les autres »",
+          "en": "“Hell is other people”"
+        },
+        {
+          "fr": "« Il faut imaginer Sisyphe heureux »",
+          "en": "“One must imagine Sisyphus happy”"
+        },
+        {
+          "fr": "« Je me révolte, donc nous sommes »",
+          "en": "“I rebel, therefore we exist”"
+        },
+        {
+          "fr": "« Aujourd'hui, maman est morte »",
+          "en": "“Mother died today”"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "« Aujourd'hui, maman est morte » ouvre L'Étranger.",
+        "en": "“Mother died today” opens The Stranger."
+      }
+    },
+    "tags": [
+      "xxe",
+      "france",
+      "absurde"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Albert Camus",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/camus/"
+        },
+        {
+          "title": "Albert Camus",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Albert-Camus"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/937d65bd-7dbd-0e1a-276b-6d9d9126ae78/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Honoré Victorin Daumier, Just like Sisyphus, plate 27 from Actualités, 1869 — Art Institute of Chicago (Frank B. Hubachek Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/59419",
+      "altText": {
+        "fr": "Honoré Daumier, Comme Sisyphe, planche 27 des Actualités (1869), lithographie",
+        "en": "Honoré Daumier, Just like Sisyphus, plate 27 from Actualités (1869), lithograph"
+      }
+    },
+    "gallery": []
   }
 ]

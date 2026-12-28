@@ -2012,5 +2012,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-029",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le bicamérisme parfait italien",
+      "en": "Italy's perfect bicameralism"
+    },
+    "body": {
+      "fr": "En Italie, la Chambre des députés et le Sénat ont exactement les mêmes pouvoirs : une loi doit être adoptée dans les mêmes termes par les deux, et le gouvernement doit avoir la confiance de chacune. C'est le « bicamérisme parfait ». Le Sénat compte aussi des sénateurs à vie, dont les anciens présidents de la République. En 2016, un référendum visant à réduire les pouvoirs du Sénat fut rejeté, et le président du Conseil Matteo Renzi démissionna ; en 2020, un autre référendum réduisit le nombre de parlementaires à 400 députés et 200 sénateurs élus. Garantie d'équilibre pour les uns, source de lenteurs pour les autres.",
+      "en": "In Italy, the Chamber of Deputies and the Senate have exactly the same powers: a law must be passed in identical terms by both, and the government must hold the confidence of each. This is “perfect bicameralism”. The Senate also has senators for life, including former Presidents of the Republic. In 2016 a referendum aimed at reducing the Senate's powers was rejected, and Prime Minister Matteo Renzi resigned; in 2020 another referendum cut the number of parliamentarians to 400 deputies and 200 elected senators. A guarantee of balance for some, a source of delay for others."
+    },
+    "takeaway": {
+      "fr": "Deux chambres égales, et beaucoup de navettes.",
+      "en": "Two equal chambers, and a great deal of shuttling."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Combien de députés compte la Chambre italienne depuis la réforme de 2020 ?",
+        "en": "How many deputies has the Italian Chamber had since the 2020 reform?"
+      },
+      "options": [
+        {
+          "fr": "200",
+          "en": "200"
+        },
+        {
+          "fr": "400",
+          "en": "400"
+        },
+        {
+          "fr": "630",
+          "en": "630"
+        },
+        {
+          "fr": "945",
+          "en": "945"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Ils étaient 630 auparavant.",
+        "en": "There used to be 630."
+      }
+    },
+    "tags": [
+      "italie",
+      "institutions",
+      "débat"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Camera dei deputati",
+          "publisher": "Camera dei deputati",
+          "url": "https://www.camera.it"
+        },
+        {
+          "title": "Senato della Repubblica",
+          "publisher": "Senato della Repubblica",
+          "url": "https://www.senato.it"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

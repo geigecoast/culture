@@ -33,8 +33,8 @@ This is a Phase 1 codebase. CI on GitHub (macOS, Xcode 16) **compiles the app fo
 | Sign in with Apple, magic link, RSVP sync, account deletion, data export | Written against Supabase REST. Needs a Supabase project to test |
 | Widgets | Scaffolded (Phase 2 in the spec) |
 | Editor, validator, bundle builder | Working and tested (`cd admin && npm test`) |
-| Pictures | Image-first feed: 4:5 photo carousels, a full-screen zoomable viewer with credits, 3-column photo grids for saved and liked cards. 112 of 202 cards carry 177 public-domain images (most with a carousel), and 14 of 15 events carry an illustration |
-| Seed content | 202 cards: 29 each for art, music, history and geopolitics, 28 for politics, 29 books on power (Machiavelli, Hobbes, La Boétie, Sun Tzu, Clausewitz, Tocqueville…) and 29 philosophy cards (Socrates to Beauvoir); 63 vocabulary entries, 15 **sample** events. Spec target: 150 cards and 200 entries. Everything is "in review"; nothing is published |
+| Pictures | Image-first feed: 4:5 photo carousels, a full-screen zoomable viewer with credits, 3-column photo grids for saved and liked cards. 115 of 207 cards carry 181 public-domain images (most with a carousel), and 14 of 15 events carry an illustration |
+| Seed content | 207 cards: 30 each for art, history and geopolitics, 29 each for music and politics, 29 books on power (Machiavelli, Hobbes, La Boétie, Sun Tzu, Clausewitz, Tocqueville…) and 30 philosophy cards (Socrates to Beauvoir); 63 vocabulary entries, 15 **sample** events. Spec target: 150 cards and 200 entries. Everything is "in review"; nothing is published |
 | Install on devices | Through Xcode on a Mac with a free Apple ID ([INSTALL.md](INSTALL.md)). TestFlight needs the paid Apple Developer Program (see [Release](#release)) |
 
 ### Decisions taken (spec §1 and §18: please confirm)
