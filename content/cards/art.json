@@ -2667,5 +2667,95 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-031",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Hokusai, La Grande Vague",
+      "en": "Hokusai, The Great Wave"
+    },
+    "body": {
+      "fr": "Katsushika Hokusai (1760–1849) a près de soixante-dix ans quand il publie, vers 1830–1833, la série des Trente-six vues du mont Fuji. La plus célèbre, Sous la vague au large de Kanagawa, montre trois barques prises sous une énorme vague, tandis que le Fuji, minuscule, se dresse au loin. C'est une estampe gravée sur bois, tirée à de nombreux exemplaires, et le bleu de Prusse, pigment importé d'Europe, y joue un rôle majeur. En Europe, l'estampe japonaise nourrit le japonisme : Debussy fit reproduire la Grande Vague sur la couverture de la partition de La Mer en 1905.",
+      "en": "Katsushika Hokusai (1760–1849) was nearly seventy when, around 1830–1833, he published the series Thirty-Six Views of Mount Fuji. The most famous, Under the Wave off Kanagawa, shows three boats caught beneath a huge wave while Fuji, tiny, rises in the distance. It is a woodblock print, pulled in many impressions, and Prussian blue, a pigment imported from Europe, plays a major part in it. In Europe, Japanese prints fed Japonisme: Debussy had the Great Wave reproduced on the cover of the score of La Mer in 1905."
+    },
+    "takeaway": {
+      "fr": "Une estampe tirée en grand nombre, devenue l'image du Japon.",
+      "en": "A print pulled in great numbers that became the image of Japan."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quelle technique Hokusai utilise-t-il pour La Grande Vague ?",
+        "en": "What technique did Hokusai use for The Great Wave?"
+      },
+      "options": [
+        {
+          "fr": "La peinture à l'huile",
+          "en": "Oil painting"
+        },
+        {
+          "fr": "La gravure sur bois",
+          "en": "Woodblock printing"
+        },
+        {
+          "fr": "La fresque",
+          "en": "Fresco"
+        },
+        {
+          "fr": "La lithographie",
+          "en": "Lithography"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Chaque couleur correspond à une planche de bois gravée.",
+        "en": "Each colour corresponds to a carved woodblock."
+      }
+    },
+    "tags": [
+      "japon",
+      "estampe",
+      "xixe"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Under the Wave off Kanagawa (The Great Wave)",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/24645"
+        },
+        {
+          "title": "Hokusai",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Hokusai"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/b3974542-b9b4-7568-fc4b-966738f61d78/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Katsushika Hokusai 葛飾 北斎, Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjūrokkei)\", 1830/33 — Art Institute of Chicago (Clarence Buckingham Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/24645",
+      "altText": {
+        "fr": "Katsushika Hokusai, Sous la vague au large de Kanagawa (La Grande Vague), vers 1830–1833, estampe",
+        "en": "Katsushika Hokusai, Under the Wave off Kanagawa (The Great Wave), c. 1830–1833, woodblock print"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/bbb6d024-f931-2e2f-eb95-750991834b1c/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Katsushika Hokusai 葛飾 北斎, Shower Below the Summit (Sanka hakuu), from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)\", c. 1830/33 — Art Institute of Chicago (Clarence Buckingham Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/87008",
+        "altText": {
+          "fr": "Katsushika Hokusai, Orage sous le sommet, des Trente-six vues du mont Fuji, estampe",
+          "en": "Katsushika Hokusai, Shower Below the Summit, from Thirty-Six Views of Mount Fuji, woodblock print"
+        }
+      }
+    ]
   }
 ]

@@ -2418,5 +2418,84 @@
       "year": "1849–1850",
       "originalTitle": "Mémoires d'outre-tombe"
     }
+  },
+  {
+    "id": "bk-030",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Montesquieu, Lettres persanes",
+      "en": "Montesquieu, Persian Letters"
+    },
+    "body": {
+      "fr": "En 1721 paraissent, sans nom d'auteur, les Lettres persanes : deux Persans, Usbek et Rica, voyagent jusqu'à Paris et décrivent à leurs proches la France de la fin du règne de Louis XIV et de la Régence. Le regard faussement naïf de l'étranger permet à Montesquieu de railler le roi, le pape, la mode et les salons. Mais le roman a un double fond : resté à Ispahan, le sérail d'Usbek, gardé par des eunuques, sombre dans la révolte, et sa favorite Roxane finit par s'empoisonner. Le despotisme qu'Usbek critique chez les autres, il l'exerce chez lui.",
+      "en": "In 1721 the Persian Letters appeared without an author's name: two Persians, Usbek and Rica, travel to Paris and describe to those at home the France of the end of Louis XIV's reign and of the Regency. The falsely naive gaze of the foreigner lets Montesquieu mock the king, the pope, fashion and the salons. But the novel has a false bottom: back in Isfahan, Usbek's seraglio, guarded by eunuchs, falls into revolt, and his favourite Roxane ends by poisoning herself. The despotism Usbek criticises in others he practises at home."
+    },
+    "takeaway": {
+      "fr": "Le regard de l'étranger, pour voir enfin ce qu'on ne voit plus.",
+      "en": "The stranger's gaze, to see at last what we no longer see."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Comment s'appellent les deux voyageurs persans ?",
+        "en": "What are the names of the two Persian travellers?"
+      },
+      "options": [
+        {
+          "fr": "Zadig et Candide",
+          "en": "Zadig and Candide"
+        },
+        {
+          "fr": "Usbek et Rica",
+          "en": "Usbek and Rica"
+        },
+        {
+          "fr": "Usbek et Roxane",
+          "en": "Usbek and Roxane"
+        },
+        {
+          "fr": "Rica et Ibben",
+          "en": "Rica and Ibben"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Roxane est la favorite restée au sérail ; Zadig et Candide sont des héros de Voltaire.",
+        "en": "Roxane is the favourite left in the seraglio; Zadig and Candide are Voltaire's heroes."
+      }
+    },
+    "tags": [
+      "lumières",
+      "pouvoir",
+      "satire"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Montesquieu",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Montesquieu"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Montesquieu",
+      "year": "1721",
+      "originalTitle": "Lettres persanes",
+      "quote": "Comment peut-on être Persan ?",
+      "quoteTranslation": {
+        "fr": "Comment peut-on être Persan ?",
+        "en": "How can anyone be Persian?"
+      },
+      "quoteSource": "Lettre XXX"
+    }
   }
 ]

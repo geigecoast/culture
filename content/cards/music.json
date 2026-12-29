@@ -2263,5 +2263,73 @@
         }
       }
     ]
+  },
+  {
+    "id": "mus-030",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Ravel, le Boléro",
+      "en": "Ravel, Boléro"
+    },
+    "body": {
+      "fr": "Né à Ciboure, au Pays basque, en 1875, Maurice Ravel échoue plusieurs fois au prix de Rome ; en 1905, son élimination avant l'épreuve finale fait scandale et le directeur du Conservatoire, Théodore Dubois, démissionne. En 1928, il compose pour la danseuse Ida Rubinstein le Boléro, créé à l'Opéra de Paris en novembre : une seule mélodie, répétée sur un rythme immuable de caisse claire, s'amplifie d'un instrument à l'autre en un long crescendo. Ravel est aussi un orchestrateur hors pair : il orchestre en 1922 les Tableaux d'une exposition de Moussorgski. Il meurt à Paris en 1937.",
+      "en": "Born at Ciboure, in the French Basque Country, in 1875, Maurice Ravel failed the Prix de Rome several times; in 1905 his elimination before the final round caused a scandal, and the director of the Conservatoire, Théodore Dubois, resigned. In 1928 he composed Boléro for the dancer Ida Rubinstein, premiered at the Paris Opéra in November: a single melody, repeated over an unchanging snare-drum rhythm, swells from one instrument to the next in one long crescendo. Ravel was also a peerless orchestrator: in 1922 he orchestrated Mussorgsky's Pictures at an Exhibition. He died in Paris in 1937."
+    },
+    "takeaway": {
+      "fr": "Une mélodie, un rythme, et tout l'orchestre qui monte.",
+      "en": "One melody, one rhythm, and the whole orchestra rising."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Pour qui Ravel compose-t-il le Boléro ?",
+        "en": "For whom did Ravel compose Boléro?"
+      },
+      "options": [
+        {
+          "fr": "Pour la danseuse Ida Rubinstein",
+          "en": "For the dancer Ida Rubinstein"
+        },
+        {
+          "fr": "Pour Serge Diaghilev et les Ballets russes",
+          "en": "For Sergei Diaghilev and the Ballets Russes"
+        },
+        {
+          "fr": "Pour le pianiste Paul Wittgenstein",
+          "en": "For the pianist Paul Wittgenstein"
+        },
+        {
+          "fr": "Pour Claude Debussy",
+          "en": "For Claude Debussy"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Pour Paul Wittgenstein, qui avait perdu le bras droit à la guerre, Ravel écrivit le Concerto pour la main gauche.",
+        "en": "For Paul Wittgenstein, who had lost his right arm in the war, Ravel wrote the Concerto for the Left Hand."
+      }
+    },
+    "tags": [
+      "xxe",
+      "france",
+      "orchestre"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Maurice Ravel",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Maurice-Ravel"
+        },
+        {
+          "title": "Maurice Ravel",
+          "publisher": "Philharmonie de Paris",
+          "url": "https://philharmoniedeparis.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

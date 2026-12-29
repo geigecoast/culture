@@ -2499,5 +2499,95 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "his-031",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "Luther et les 95 thèses (1517)",
+      "en": "Luther and the 95 Theses (1517)"
+    },
+    "body": {
+      "fr": "Le 31 octobre 1517, Martin Luther, moine augustin et professeur à Wittenberg, adresse à l'archevêque de Mayence 95 thèses contre la vente des indulgences ; la tradition veut qu'il les ait aussi affichées sur la porte de l'église du château. Grâce à l'imprimerie, ses écrits se répandent en quelques semaines dans tout l'Empire. Excommunié par le pape Léon X en 1521, il refuse de se rétracter devant la diète de Worms et est mis au ban de l'Empire. Caché au château de la Wartburg par l'électeur Frédéric le Sage, il y traduit le Nouveau Testament en allemand, publié en 1522.",
+      "en": "On 31 October 1517, Martin Luther, an Augustinian friar and professor at Wittenberg, sent the Archbishop of Mainz 95 theses against the sale of indulgences; tradition holds that he also posted them on the door of the castle church. Thanks to printing, his writings spread across the Empire within weeks. Excommunicated by Pope Leo X in 1521, he refused to recant before the Diet of Worms and was placed under the ban of the Empire. Hidden at Wartburg Castle by the Elector Frederick the Wise, he translated the New Testament into German there, published in 1522."
+    },
+    "takeaway": {
+      "fr": "Une querelle sur les indulgences qui coupa l'Europe en deux.",
+      "en": "A quarrel over indulgences that split Europe in two."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Contre quelle pratique sont dirigées les 95 thèses ?",
+        "en": "What practice were the 95 Theses aimed at?"
+      },
+      "options": [
+        {
+          "fr": "Le célibat des prêtres",
+          "en": "Priestly celibacy"
+        },
+        {
+          "fr": "La vente des indulgences",
+          "en": "The sale of indulgences"
+        },
+        {
+          "fr": "Le culte des reliques",
+          "en": "The cult of relics"
+        },
+        {
+          "fr": "La messe en latin",
+          "en": "The Latin Mass"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Les indulgences promettaient la remise des peines du purgatoire.",
+        "en": "Indulgences promised remission of the punishments of purgatory."
+      }
+    },
+    "tags": [
+      "réforme",
+      "renaissance",
+      "allemagne"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Martin Luther",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Martin-Luther"
+        },
+        {
+          "title": "Ninety-five Theses",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Ninety-five-Theses"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/692ed1b5-f1eb-6304-f9c9-aeadd94d91bb/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Daniel Hopfer, I (German, 1470-1536), Martin Luther, 1523 — Art Institute of Chicago (William McCallin McKee Memorial Endowment)",
+      "sourcePage": "https://www.artic.edu/artworks/60954",
+      "altText": {
+        "fr": "Daniel Hopfer d'après Lucas Cranach l'Ancien, Martin Luther (1523), eau-forte",
+        "en": "Daniel Hopfer after Lucas Cranach the Elder, Martin Luther (1523), etching"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/2284f33d-0d31-34a3-760d-ad4b60af48f2/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Heinrich Aldegrever, Martin Luther, 1540 — Art Institute of Chicago (Clarence Buckingham Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/27941",
+        "altText": {
+          "fr": "Heinrich Aldegrever, Martin Luther (1540), gravure",
+          "en": "Heinrich Aldegrever, Martin Luther (1540), engraving"
+        }
+      }
+    ]
   }
 ]

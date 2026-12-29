@@ -2080,5 +2080,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-030",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "La Knesset et la proportionnelle intégrale",
+      "en": "The Knesset and pure proportional representation"
+    },
+    "body": {
+      "fr": "Le Parlement israélien, la Knesset, compte 120 députés élus pour quatre ans à la proportionnelle, dans une circonscription unique couvrant tout le pays ; seules les listes qui dépassent 3,25 % des voix obtiennent des sièges. Aucun parti n'a jamais remporté seul la majorité absolue : tous les gouvernements ont été des coalitions, où de petits partis peuvent peser lourd. Faute de majorité stable, le pays a voté cinq fois entre avril 2019 et novembre 2022. Israël n'a pas de constitution écrite unique : depuis 1958, la Knesset adopte des « lois fondamentales » appelées à en tenir lieu.",
+      "en": "The Israeli parliament, the Knesset, has 120 members elected for four years by proportional representation in a single constituency covering the whole country; only lists that pass 3.25% of the vote win seats. No party has ever won an absolute majority alone: every government has been a coalition, in which small parties can carry great weight. Lacking a stable majority, the country voted five times between April 2019 and November 2022. Israel has no single written constitution: since 1958 the Knesset has adopted “Basic Laws” meant to take its place."
+    },
+    "takeaway": {
+      "fr": "Un pays, une circonscription, et toujours des coalitions.",
+      "en": "One country, one constituency, and always coalitions."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Combien de sièges compte la Knesset ?",
+        "en": "How many seats does the Knesset have?"
+      },
+      "options": [
+        {
+          "fr": "100",
+          "en": "100"
+        },
+        {
+          "fr": "120",
+          "en": "120"
+        },
+        {
+          "fr": "150",
+          "en": "150"
+        },
+        {
+          "fr": "577",
+          "en": "577"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "577 est le nombre de députés à l'Assemblée nationale française.",
+        "en": "577 is the number of deputies in the French National Assembly."
+      }
+    },
+    "tags": [
+      "israël",
+      "élections",
+      "institutions"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "The Knesset",
+          "publisher": "Knesset",
+          "url": "https://main.knesset.gov.il"
+        },
+        {
+          "title": "Knesset",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/topic/Knesset"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]
