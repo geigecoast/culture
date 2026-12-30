@@ -2497,5 +2497,84 @@
       },
       "quoteSource": "Lettre XXX"
     }
+  },
+  {
+    "id": "bk-031",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Bodin, Les Six Livres de la République",
+      "en": "Bodin, The Six Books of the Commonwealth"
+    },
+    "body": {
+      "fr": "En 1576, quatre ans après la Saint-Barthélemy, le juriste angevin Jean Bodin (vers 1529–1596) publie Les Six Livres de la République. Face aux guerres de Religion qui déchirent la France, il cherche ce qui fait tenir un État et le trouve dans la souveraineté, qu'il définit comme une puissance absolue et perpétuelle. Sa première marque est le pouvoir de donner et de casser la loi ; le souverain reste pourtant soumis aux lois de Dieu et de la nature. Proche des « politiques », qui placent la paix civile au-dessus des querelles religieuses, Bodin pose l'une des pierres de la théorie moderne de l'État.",
+      "en": "In 1576, four years after the St Bartholomew's Day massacre, the Angevin jurist Jean Bodin (c. 1529–1596) published The Six Books of the Commonwealth. Faced with the Wars of Religion tearing France apart, he looked for what holds a state together and found it in sovereignty, which he defined as an absolute and perpetual power. Its first mark is the power to make and unmake law; yet the sovereign remains subject to the laws of God and of nature. Close to the “politiques”, who placed civil peace above religious quarrels, Bodin laid one of the foundation stones of the modern theory of the state."
+    },
+    "takeaway": {
+      "fr": "Pour sortir de la guerre civile, Bodin invente la souveraineté.",
+      "en": "To escape civil war, Bodin invented sovereignty."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Comment Bodin définit-il la souveraineté ?",
+        "en": "How did Bodin define sovereignty?"
+      },
+      "options": [
+        {
+          "fr": "Le pouvoir du peuple assemblé",
+          "en": "The power of the assembled people"
+        },
+        {
+          "fr": "Une puissance absolue et perpétuelle",
+          "en": "An absolute and perpetual power"
+        },
+        {
+          "fr": "Un contrat entre le roi et ses sujets",
+          "en": "A contract between king and subjects"
+        },
+        {
+          "fr": "La séparation des pouvoirs",
+          "en": "The separation of powers"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "La séparation des pouvoirs est l'idée de Montesquieu, deux siècles plus tard.",
+        "en": "The separation of powers is Montesquieu's idea, two centuries later."
+      }
+    },
+    "tags": [
+      "renaissance",
+      "pouvoir",
+      "souveraineté"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Jean Bodin",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Jean-Bodin"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Jean Bodin",
+      "year": "1576",
+      "originalTitle": "Les Six Livres de la République",
+      "quote": "La souveraineté est la puissance absolue et perpétuelle d'une République.",
+      "quoteTranslation": {
+        "fr": "La souveraineté est la puissance absolue et perpétuelle d'un État.",
+        "en": "Sovereignty is the absolute and perpetual power of a commonwealth."
+      },
+      "quoteSource": "Livre I, chapitre 8"
+    }
   }
 ]

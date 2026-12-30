@@ -159,6 +159,8 @@ CARDS = {
              ("aic", 84755, "Alart du Hameel d'après Jérôme Bosch, Le Jugement dernier, gravure", "Alart du Hameel after Hieronymus Bosch, The Last Judgment, engraving")],
  "art-029": [("aic", 110663, "Eugène Delacroix, Le Combat du Giaour et du Pacha (1826)", "Eugène Delacroix, The Combat of the Giaour and Hassan (1826)"),
              ("aic", 81505, "Eugène Delacroix, Chasse aux lions (1860–1861)", "Eugène Delacroix, Lion Hunt (1860–61)")],
+ "geo-031": [("aic", 95404, "J. M. W. Turner, Laufenburg sur le Rhin, planche 31 du Liber Studiorum (1811), eau-forte et gravure", "J. M. W. Turner, Lauffenbourgh on the Rhine, plate 31 from Liber Studiorum (1811), etching and engraving"),
+             ("aic", 27220, "Wenceslaus Hollar, Le Rhin près de Bonn (1643–1644), eau-forte", "Wenceslaus Hollar, The Rhine Near Bonn (1643–44), etching")],
  "art-031": [("aic", 24645, "Katsushika Hokusai, Sous la vague au large de Kanagawa (La Grande Vague), vers 1830–1833, estampe", "Katsushika Hokusai, Under the Wave off Kanagawa (The Great Wave), c. 1830–1833, woodblock print"),
              ("aic", 87008, "Katsushika Hokusai, Orage sous le sommet, des Trente-six vues du mont Fuji, estampe", "Katsushika Hokusai, Shower Below the Summit, from Thirty-Six Views of Mount Fuji, woodblock print")],
  "his-031": [("aic", 60954, "Daniel Hopfer d'après Lucas Cranach l'Ancien, Martin Luther (1523), eau-forte", "Daniel Hopfer after Lucas Cranach the Elder, Martin Luther (1523), etching"),

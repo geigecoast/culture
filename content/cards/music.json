@@ -2331,5 +2331,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "mus-031",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Stravinsky, Le Sacre du printemps",
+      "en": "Stravinsky, The Rite of Spring"
+    },
+    "body": {
+      "fr": "Après L'Oiseau de feu (1910) et Petrouchka (1911), Igor Stravinsky (1882–1971) compose pour les Ballets russes de Serge Diaghilev Le Sacre du printemps, sous-titré « Tableaux de la Russie païenne ». La création, le 29 mai 1913 au théâtre des Champs-Élysées, sous la direction de Pierre Monteux et dans une chorégraphie de Vaslav Nijinski, tourne au chahut : sifflets et protestations couvrent l'orchestre. Dès le solo de basson dans l'aigu qui ouvre l'œuvre, puis avec ses rythmes asymétriques et ses accords martelés, le Sacre bouscule tout. Il devient l'une des œuvres fondatrices de la musique du XXe siècle.",
+      "en": "After The Firebird (1910) and Petrushka (1911), Igor Stravinsky (1882–1971) composed The Rite of Spring for Serge Diaghilev's Ballets Russes, subtitled “Pictures of Pagan Russia”. The premiere, on 29 May 1913 at the Théâtre des Champs-Élysées, conducted by Pierre Monteux and choreographed by Vaslav Nijinsky, descended into uproar: whistles and protests drowned out the orchestra. From the high bassoon solo that opens the work, then with its asymmetrical rhythms and hammered chords, the Rite overturned everything. It became one of the founding works of 20th-century music."
+    },
+    "takeaway": {
+      "fr": "Un scandale en 1913, un classique aujourd'hui.",
+      "en": "A scandal in 1913, a classic today."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Où le Sacre du printemps est-il créé en 1913 ?",
+        "en": "Where was The Rite of Spring premiered in 1913?"
+      },
+      "options": [
+        {
+          "fr": "À l'Opéra Garnier",
+          "en": "At the Opéra Garnier"
+        },
+        {
+          "fr": "Au théâtre des Champs-Élysées",
+          "en": "At the Théâtre des Champs-Élysées"
+        },
+        {
+          "fr": "Au théâtre Mariinsky",
+          "en": "At the Mariinsky Theatre"
+        },
+        {
+          "fr": "Au Bolchoï",
+          "en": "At the Bolshoi"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Le théâtre, avenue Montaigne, venait d'ouvrir en 1913.",
+        "en": "The theatre, on avenue Montaigne, had just opened in 1913."
+      }
+    },
+    "tags": [
+      "xxe",
+      "ballet",
+      "russie"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "The Rite of Spring",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/topic/The-Rite-of-Spring"
+        },
+        {
+          "title": "Igor Stravinsky",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Igor-Stravinsky"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

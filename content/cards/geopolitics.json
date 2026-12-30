@@ -2094,5 +2094,96 @@
       "reviewer": null
     },
     "factsAsOf": "2026-12-28"
+  },
+  {
+    "id": "geo-031",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le Rhin, du fleuve-frontière au fleuve européen",
+      "en": "The Rhine, from border river to European river"
+    },
+    "body": {
+      "fr": "Né dans les Alpes suisses, le Rhin coule sur plus de 1 200 km jusqu'à la mer du Nord, où son delta abrite Rotterdam, le premier port d'Europe. Il sert de frontière entre la Suisse et l'Allemagne, puis entre la France et l'Allemagne le long de l'Alsace. Dès 1815, le congrès de Vienne crée la Commission centrale pour la navigation du Rhin, considérée comme la plus ancienne organisation internationale encore active ; la convention de Mannheim (1868) y consacre la liberté de navigation, et la Commission siège à Strasbourg depuis 1920. Longtemps enjeu des rivalités franco-allemandes, le Rhin est devenu un axe économique majeur de l'Europe.",
+      "en": "Rising in the Swiss Alps, the Rhine flows for more than 1,200 km to the North Sea, where its delta holds Rotterdam, the largest port in Europe. It forms the border between Switzerland and Germany, then between France and Germany along Alsace. As early as 1815, the Congress of Vienna created the Central Commission for the Navigation of the Rhine, considered the oldest international organisation still active; the Mannheim Convention (1868) enshrined freedom of navigation, and the Commission has sat in Strasbourg since 1920. Long a stake in Franco-German rivalry, the Rhine has become a major economic axis of Europe."
+    },
+    "takeaway": {
+      "fr": "La plus vieille organisation internationale est née pour un fleuve.",
+      "en": "The oldest international organisation was born for a river."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Où siège la Commission centrale pour la navigation du Rhin ?",
+        "en": "Where does the Central Commission for the Navigation of the Rhine sit?"
+      },
+      "options": [
+        {
+          "fr": "À Bâle",
+          "en": "In Basel"
+        },
+        {
+          "fr": "À Strasbourg",
+          "en": "In Strasbourg"
+        },
+        {
+          "fr": "À Mannheim",
+          "en": "In Mannheim"
+        },
+        {
+          "fr": "À Rotterdam",
+          "en": "In Rotterdam"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Elle siégeait à Mannheim avant 1920.",
+        "en": "It sat in Mannheim before 1920."
+      }
+    },
+    "tags": [
+      "europe",
+      "fleuves",
+      "frontières"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Commission centrale pour la navigation du Rhin",
+          "publisher": "CCNR",
+          "url": "https://www.ccr-zkr.org"
+        },
+        {
+          "title": "Rhine River",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Rhine-River"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-30",
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/c4095db7-ee0d-dbbd-bf28-96fea147b30b/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Joseph Mallord William Turner (English, 1775-1851), Lauffenbourgh on the Rhine, plate 31 from Liber Studiorum, published January 1, 1811 — Art Institute of Chicago (The Joseph Brooks Fair Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/95404",
+      "altText": {
+        "fr": "J. M. W. Turner, Laufenburg sur le Rhin, planche 31 du Liber Studiorum (1811), eau-forte et gravure",
+        "en": "J. M. W. Turner, Lauffenbourgh on the Rhine, plate 31 from Liber Studiorum (1811), etching and engraving"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/a077614c-d5ca-264a-3b24-f22e1a7e5d5e/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Wenceslaus Hollar, The Rhine Near Bonn: The Chancellery, 1643/44 — Art Institute of Chicago (Hannan Fund)",
+        "sourcePage": "https://www.artic.edu/artworks/27220",
+        "altText": {
+          "fr": "Wenceslaus Hollar, Le Rhin près de Bonn (1643–1644), eau-forte",
+          "en": "Wenceslaus Hollar, The Rhine Near Bonn (1643–44), etching"
+        }
+      }
+    ]
   }
 ]

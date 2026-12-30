@@ -2215,5 +2215,73 @@
       }
     },
     "gallery": []
+  },
+  {
+    "id": "ph-031",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Mill, De la liberté",
+      "en": "Mill, On Liberty"
+    },
+    "body": {
+      "fr": "Élevé par son père James Mill, ami de Jeremy Bentham, John Stuart Mill (1806–1873) apprend le grec à trois ans et traverse à vingt ans une profonde crise intérieure. En 1859, il publie De la liberté, où il pose un principe simple : la seule raison légitime d'exercer un pouvoir sur un individu contre sa volonté est d'empêcher qu'il nuise à autrui. Sur ce qui ne concerne que lui, l'individu est souverain ; la liberté d'opinion doit être défendue même pour les idées fausses. Député de Westminster, il propose en 1867 d'accorder le vote aux femmes, cause qu'il défend dans De l'assujettissement des femmes (1869).",
+      "en": "Raised by his father James Mill, a friend of Jeremy Bentham, John Stuart Mill (1806–1873) learned Greek at three and went through a deep inner crisis at twenty. In 1859 he published On Liberty, which sets out a simple principle: the only legitimate reason for exercising power over an individual against his will is to prevent harm to others. Over what concerns only himself, the individual is sovereign; freedom of opinion must be defended even for false ideas. As MP for Westminster, he proposed in 1867 to give women the vote, a cause he defended in The Subjection of Women (1869)."
+    },
+    "takeaway": {
+      "fr": "Ma liberté s'arrête où commence le tort fait à autrui.",
+      "en": "My freedom ends where harm to others begins."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Selon Mill, quand peut-on contraindre un individu ?",
+        "en": "According to Mill, when may an individual be coerced?"
+      },
+      "options": [
+        {
+          "fr": "Pour son propre bien",
+          "en": "For his own good"
+        },
+        {
+          "fr": "Pour empêcher qu'il nuise à autrui",
+          "en": "To prevent harm to others"
+        },
+        {
+          "fr": "Quand la majorité le désapprouve",
+          "en": "When the majority disapproves"
+        },
+        {
+          "fr": "Jamais",
+          "en": "Never"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Pour Mill, son propre bien n'est pas une raison suffisante.",
+        "en": "For Mill, one's own good is not a sufficient reason."
+      }
+    },
+    "tags": [
+      "xixe",
+      "libéralisme",
+      "angleterre"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "John Stuart Mill",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/mill/"
+        },
+        {
+          "title": "John Stuart Mill",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/John-Stuart-Mill"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

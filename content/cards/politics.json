@@ -2148,5 +2148,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-031",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le référendum sous la Ve République",
+      "en": "The referendum in the Fifth Republic"
+    },
+    "body": {
+      "fr": "La Constitution de 1958 permet au président de soumettre directement une question au peuple. En 1962, le général de Gaulle fait ainsi adopter, par la voie contestée de l'article 11 plutôt que de l'article 89, l'élection du président au suffrage universel. En 1969, son projet de réforme du Sénat et des régions est rejeté et il démissionne le lendemain. En 2005, les Français rejettent le traité établissant une constitution pour l'Europe ; depuis, aucun référendum national n'a été organisé. Depuis la révision de 2008, un référendum peut aussi être déclenché par un cinquième des parlementaires soutenu par un dixième des électeurs.",
+      "en": "The 1958 Constitution allows the President to put a question directly to the people. In 1962 General de Gaulle used it to have the election of the President by universal suffrage adopted, through the contested route of Article 11 rather than Article 89. In 1969 his plan to reform the Senate and the regions was rejected and he resigned the next day. In 2005 the French rejected the treaty establishing a constitution for Europe; no national referendum has been held since. Since the 2008 revision, a referendum can also be triggered by one fifth of parliamentarians backed by one tenth of voters."
+    },
+    "takeaway": {
+      "fr": "Demander au peuple, c'est aussi risquer sa réponse.",
+      "en": "Asking the people also means risking their answer."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel président démissionne après l'échec d'un référendum ?",
+        "en": "Which President resigned after losing a referendum?"
+      },
+      "options": [
+        {
+          "fr": "Charles de Gaulle, en 1969",
+          "en": "Charles de Gaulle, in 1969"
+        },
+        {
+          "fr": "Georges Pompidou, en 1972",
+          "en": "Georges Pompidou, in 1972"
+        },
+        {
+          "fr": "François Mitterrand, en 1992",
+          "en": "François Mitterrand, in 1992"
+        },
+        {
+          "fr": "Jacques Chirac, en 2005",
+          "en": "Jacques Chirac, in 2005"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Chirac resta en fonction après le « non » de 2005.",
+        "en": "Chirac stayed in office after the 2005 “no”."
+      }
+    },
+    "tags": [
+      "ve république",
+      "institutions",
+      "france"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Le référendum",
+          "publisher": "Conseil constitutionnel",
+          "url": "https://www.conseil-constitutionnel.fr"
+        },
+        {
+          "title": "Les référendums sous la Ve République",
+          "publisher": "vie-publique.fr",
+          "url": "https://www.vie-publique.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]
