@@ -2589,5 +2589,90 @@
         }
       }
     ]
+  },
+  {
+    "id": "his-032",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "Christophe Colomb, 1492",
+      "en": "Christopher Columbus, 1492"
+    },
+    "body": {
+      "fr": "Navigateur génois, Christophe Colomb veut atteindre l'Asie en traversant l'Atlantique vers l'ouest. Financé par Isabelle de Castille et Ferdinand d'Aragon, il quitte Palos le 3 août 1492 avec trois navires, la Niña, la Pinta et la Santa María. Le 12 octobre, il aborde une île des Bahamas que ses habitants, les Taïnos, appellent Guanahani et qu'il baptise San Salvador. Au fil de quatre voyages, il explore les Antilles et les côtes de l'Amérique centrale, mais meurt à Valladolid en 1506 convaincu d'avoir atteint les Indes. Le continent prendra le nom d'un autre navigateur, Amerigo Vespucci.",
+      "en": "A Genoese navigator, Christopher Columbus wanted to reach Asia by crossing the Atlantic westward. Funded by Isabella of Castile and Ferdinand of Aragon, he left Palos on 3 August 1492 with three ships, the Niña, the Pinta and the Santa María. On 12 October he landed on an island in the Bahamas that its inhabitants, the Taíno, called Guanahani and that he named San Salvador. Over four voyages he explored the Caribbean and the coasts of Central America, but died in Valladolid in 1506 convinced he had reached the Indies. The continent would take the name of another navigator, Amerigo Vespucci."
+    },
+    "takeaway": {
+      "fr": "Il cherchait l'Asie ; il trouva un monde qu'il ne reconnut pas.",
+      "en": "He was looking for Asia; he found a world he did not recognise."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Lequel de ces navires ne faisait pas partie du premier voyage ?",
+        "en": "Which of these ships was not part of the first voyage?"
+      },
+      "options": [
+        {
+          "fr": "La Niña",
+          "en": "The Niña"
+        },
+        {
+          "fr": "La Pinta",
+          "en": "The Pinta"
+        },
+        {
+          "fr": "La Santa María",
+          "en": "The Santa María"
+        },
+        {
+          "fr": "La Victoria",
+          "en": "The Victoria"
+        }
+      ],
+      "answerIndex": 3,
+      "explanation": {
+        "fr": "La Victoria est le navire de l'expédition de Magellan qui boucla le premier tour du monde.",
+        "en": "The Victoria was the ship of Magellan's expedition that completed the first circumnavigation."
+      }
+    },
+    "tags": [
+      "grandes découvertes",
+      "espagne",
+      "amériques"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Christopher Columbus",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Christopher-Columbus"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/2de5d897-8bc0-473f-3299-2067f79691fe/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Attributed to Johann Theodor de Bry (German, 1561-1623), Christopher Columbus, frontispiece from volume 5 of Theodor de Bry's America, 1595 — Art Institute of Chicago (Gift of Mr. and Mrs. Potter Palmer)",
+      "sourcePage": "https://www.artic.edu/artworks/84560",
+      "altText": {
+        "fr": "Christophe Colomb, frontispice du volume 5 de l'America de Théodore de Bry (1595), gravure attribuée à Johann Theodor de Bry",
+        "en": "Christopher Columbus, frontispiece to volume 5 of Theodor de Bry's America (1595), engraving attributed to Johann Theodor de Bry"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/a94bb2e7-2ca4-7fee-f0cd-90b4aafa3fe9/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Adriaen Collaert (Flemish, c. 1560–1618), Christopher Columbus on His Ship, from Americae Retectio (The Discovery of America), c. 1589 — Art Institute of Chicago (Charles Hack and the Hearn Family Trust Collection, purchased with funds provided by the Harry B. and Bessie K. Braude Memorial, Amanda S. Johnson and Marion J. Livingston, anonymous, and Suzanne Searle Dixon endowment funds)",
+        "sourcePage": "https://www.artic.edu/artworks/267934",
+        "altText": {
+          "fr": "Adriaen Collaert d'après Jan van der Straet, Christophe Colomb sur son navire (vers 1589), gravure",
+          "en": "Adriaen Collaert after Jan van der Straet, Christopher Columbus on His Ship (c. 1589), engraving"
+        }
+      }
+    ]
   }
 ]

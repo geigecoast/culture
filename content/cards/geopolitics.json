@@ -2185,5 +2185,96 @@
         }
       }
     ]
+  },
+  {
+    "id": "geo-032",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le Tyrol du Sud, une autonomie négociée",
+      "en": "South Tyrol, a negotiated autonomy"
+    },
+    "body": {
+      "fr": "Autrichien pendant des siècles, le Tyrol du Sud, au sud du col du Brenner, est attribué à l'Italie par le traité de Saint-Germain-en-Laye en 1919, malgré sa population majoritairement germanophone. Le fascisme tente de l'italianiser, et en 1939 Hitler et Mussolini proposent aux habitants d'« opter » entre l'émigration vers le Reich et l'assimilation. Après la guerre, l'accord De Gasperi–Gruber de 1946 garantit des droits aux germanophones ; le statut d'autonomie de 1972 donne de larges pouvoirs à la province de Bolzano et organise le partage entre les groupes linguistiques. En 1992, l'Autriche déclare le différend clos devant l'ONU.",
+      "en": "Austrian for centuries, South Tyrol, south of the Brenner Pass, was awarded to Italy by the Treaty of Saint-Germain-en-Laye in 1919, despite its mostly German-speaking population. Fascism tried to Italianise it, and in 1939 Hitler and Mussolini offered the inhabitants the “option” of emigrating to the Reich or being assimilated. After the war, the De Gasperi–Gruber Agreement of 1946 guaranteed rights to German speakers; the 1972 autonomy statute gave broad powers to the province of Bolzano and organised power-sharing between the language groups. In 1992 Austria declared the dispute settled before the UN."
+    },
+    "takeaway": {
+      "fr": "Une frontière contestée, apaisée par l'autonomie.",
+      "en": "A disputed border, calmed by autonomy."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel traité attribue le Tyrol du Sud à l'Italie en 1919 ?",
+        "en": "Which treaty awarded South Tyrol to Italy in 1919?"
+      },
+      "options": [
+        {
+          "fr": "Le traité de Versailles",
+          "en": "The Treaty of Versailles"
+        },
+        {
+          "fr": "Le traité de Saint-Germain-en-Laye",
+          "en": "The Treaty of Saint-Germain-en-Laye"
+        },
+        {
+          "fr": "Le traité de Trianon",
+          "en": "The Treaty of Trianon"
+        },
+        {
+          "fr": "Le traité de Sèvres",
+          "en": "The Treaty of Sèvres"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Saint-Germain règle le sort de l'Autriche, Trianon celui de la Hongrie.",
+        "en": "Saint-Germain settled Austria's fate, Trianon that of Hungary."
+      }
+    },
+    "tags": [
+      "europe",
+      "minorités",
+      "frontières"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Trentino–Alto Adige",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Trentino-Alto-Adige"
+        },
+        {
+          "title": "Autonomie",
+          "publisher": "Provincia autonoma di Bolzano – Alto Adige",
+          "url": "https://www.provincia.bz.it"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2026-12-31",
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/f6312bce-358a-8127-f436-72ef73cec071/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "John Robert Cozens, The Valley of the Eisak Near Brixen in the Tyrol, 1783/84 — Art Institute of Chicago (Purchased with funds provided by Mr. and Mrs. Wesley M. Dixon; Suzanne Searle Dixon Endowment and Fund)",
+      "sourcePage": "https://www.artic.edu/artworks/158411",
+      "altText": {
+        "fr": "John Robert Cozens, La vallée de l'Eisack près de Brixen, dans le Tyrol (1783–1784), aquarelle",
+        "en": "John Robert Cozens, The Valley of the Eisak Near Brixen in the Tyrol (1783–84), watercolour"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/3cd2a588-d197-e4b1-603a-05f367e5ebb0/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Alfred Stieglitz, A Street in Sterzing, The Tyrol, 1890 — Art Institute of Chicago (Alfred Stieglitz Collection)",
+        "sourcePage": "https://www.artic.edu/artworks/66286",
+        "altText": {
+          "fr": "Alfred Stieglitz, Une rue de Sterzing, Tyrol (1890), tirage au platine",
+          "en": "Alfred Stieglitz, A Street in Sterzing, The Tyrol (1890), platinum print"
+        }
+      }
+    ]
   }
 ]

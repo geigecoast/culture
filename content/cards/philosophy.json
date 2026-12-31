@@ -2283,5 +2283,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "ph-032",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Bacon et les idoles de l'esprit",
+      "en": "Bacon and the idols of the mind"
+    },
+    "body": {
+      "fr": "Juriste et homme d'État, Francis Bacon (1561–1626) devient lord chancelier d'Angleterre avant d'être condamné pour corruption en 1621. En 1620, il publie le Novum Organum, qui veut remplacer la logique d'Aristote par une méthode fondée sur l'observation et l'induction. Avant de connaître la nature, il faut purger l'esprit de ses « idoles » : celles de la tribu (les penchants de l'espèce humaine), de la caverne (les préjugés de chacun), de la place publique (les pièges du langage) et du théâtre (les systèmes philosophiques reçus). Bacon est souvent tenu pour l'un des pères de la méthode expérimentale.",
+      "en": "A lawyer and statesman, Francis Bacon (1561–1626) became Lord Chancellor of England before being convicted of corruption in 1621. In 1620 he published the Novum Organum, which seeks to replace Aristotle's logic with a method based on observation and induction. Before knowing nature, the mind must be purged of its “idols”: those of the tribe (the leanings of the human species), of the cave (each person's prejudices), of the marketplace (the traps of language) and of the theatre (received philosophical systems). Bacon is often regarded as one of the fathers of the experimental method."
+    },
+    "takeaway": {
+      "fr": "Pour bien voir le monde, il faut d'abord nettoyer ses lunettes.",
+      "en": "To see the world clearly, first clean your glasses."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Que désignent les « idoles de la place publique » ?",
+        "en": "What are the “idols of the marketplace”?"
+      },
+      "options": [
+        {
+          "fr": "Les pièges du langage",
+          "en": "The traps of language"
+        },
+        {
+          "fr": "Les préjugés de chacun",
+          "en": "Each person's prejudices"
+        },
+        {
+          "fr": "Les systèmes philosophiques",
+          "en": "Philosophical systems"
+        },
+        {
+          "fr": "Les faux dieux",
+          "en": "False gods"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Les mots mal définis faussent le raisonnement, là où les hommes se parlent.",
+        "en": "Ill-defined words distort reasoning, where people talk to one another."
+      }
+    },
+    "tags": [
+      "renaissance",
+      "méthode",
+      "angleterre"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Francis Bacon",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/francis-bacon/"
+        },
+        {
+          "title": "Francis Bacon",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Francis-Bacon-Viscount-Saint-Alban"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

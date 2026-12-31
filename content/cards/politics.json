@@ -2216,5 +2216,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-032",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le vote des femmes en France (1944)",
+      "en": "Women's suffrage in France (1944)"
+    },
+    "body": {
+      "fr": "La France proclame le suffrage « universel » masculin dès 1848, mais les femmes en restent exclues près d'un siècle. Entre les deux guerres, la Chambre des députés vote plusieurs fois en faveur du vote des femmes, mais le Sénat bloque à chaque fois. C'est finalement une ordonnance du 21 avril 1944, prise à Alger par le Comité français de libération nationale du général de Gaulle, qui accorde aux femmes le droit de vote et d'éligibilité. Elles votent pour la première fois aux municipales du 29 avril 1945. La Nouvelle-Zélande l'avait fait dès 1893 ; la Suisse attendra 1971 au niveau fédéral.",
+      "en": "France proclaimed “universal” male suffrage as early as 1848, but women remained excluded for nearly a century. Between the wars, the Chamber of Deputies voted several times in favour of women's suffrage, but the Senate blocked it each time. It was finally an ordinance of 21 April 1944, issued in Algiers by General de Gaulle's French Committee of National Liberation, that gave women the right to vote and to stand for election. They voted for the first time in the municipal elections of 29 April 1945. New Zealand had done so as early as 1893; Switzerland would wait until 1971 at federal level."
+    },
+    "takeaway": {
+      "fr": "Un suffrage dit universel qui oubliait la moitié du pays.",
+      "en": "A so-called universal suffrage that left out half the country."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quelle assemblée bloque le vote des femmes entre les deux guerres ?",
+        "en": "Which assembly blocked women's suffrage between the wars?"
+      },
+      "options": [
+        {
+          "fr": "La Chambre des députés",
+          "en": "The Chamber of Deputies"
+        },
+        {
+          "fr": "Le Sénat",
+          "en": "The Senate"
+        },
+        {
+          "fr": "Le Conseil d'État",
+          "en": "The Council of State"
+        },
+        {
+          "fr": "Le Conseil constitutionnel",
+          "en": "The Constitutional Council"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Le Conseil constitutionnel n'existe que depuis 1958.",
+        "en": "The Constitutional Council has only existed since 1958."
+      }
+    },
+    "tags": [
+      "suffrage",
+      "femmes",
+      "france"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Le droit de vote des femmes",
+          "publisher": "Assemblée nationale",
+          "url": "https://www.assemblee-nationale.fr"
+        },
+        {
+          "title": "Droit de vote des femmes",
+          "publisher": "vie-publique.fr",
+          "url": "https://www.vie-publique.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]
