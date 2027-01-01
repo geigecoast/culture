@@ -2276,5 +2276,74 @@
         }
       }
     ]
+  },
+  {
+    "id": "geo-033",
+    "topic": "geopolitics",
+    "kind": "standard",
+    "title": {
+      "fr": "Les îles Åland, autonomes et démilitarisées",
+      "en": "The Åland Islands, autonomous and demilitarised"
+    },
+    "body": {
+      "fr": "Entre la Suède et la Finlande, les îles Åland forment un archipel de plusieurs milliers d'îles, dont les habitants parlent suédois. Suédoises jusqu'en 1809, elles passent alors à la Russie avec la Finlande, puis sont démilitarisées en 1856, après la guerre de Crimée. Quand la Finlande devient indépendante en 1917, les Ålandais demandent leur rattachement à la Suède ; en 1921, la Société des Nations tranche en faveur de la souveraineté finlandaise, avec des garanties pour la langue et la culture suédoises. Les îles ont aujourd'hui leur parlement, leur drapeau et un statut particulier dans l'Union européenne.",
+      "en": "Between Sweden and Finland, the Åland Islands form an archipelago of several thousand islands whose inhabitants speak Swedish. Swedish until 1809, they then passed to Russia with Finland, and were demilitarised in 1856, after the Crimean War. When Finland became independent in 1917, the Ålanders asked to join Sweden; in 1921 the League of Nations ruled in favour of Finnish sovereignty, with guarantees for the Swedish language and culture. The islands today have their own parliament, their own flag and a special status within the European Union."
+    },
+    "takeaway": {
+      "fr": "Un conflit territorial réglé par le droit, il y a un siècle.",
+      "en": "A territorial dispute settled by law, a century ago."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quelle institution attribue les Åland à la Finlande en 1921 ?",
+        "en": "Which institution awarded Åland to Finland in 1921?"
+      },
+      "options": [
+        {
+          "fr": "L'ONU",
+          "en": "The UN"
+        },
+        {
+          "fr": "La Société des Nations",
+          "en": "The League of Nations"
+        },
+        {
+          "fr": "Le Conseil nordique",
+          "en": "The Nordic Council"
+        },
+        {
+          "fr": "La Cour de justice de l'UE",
+          "en": "The EU Court of Justice"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "L'ONU n'existe que depuis 1945.",
+        "en": "The UN has only existed since 1945."
+      }
+    },
+    "tags": [
+      "baltique",
+      "autonomie",
+      "minorités"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Åland",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Aland"
+        },
+        {
+          "title": "Åland in brief",
+          "publisher": "Government of Åland",
+          "url": "https://www.regeringen.ax"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "factsAsOf": "2027-01-01"
   }
 ]

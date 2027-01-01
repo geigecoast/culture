@@ -2674,5 +2674,73 @@
         }
       }
     ]
+  },
+  {
+    "id": "his-033",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "Le traité de Verdun (843)",
+      "en": "The Treaty of Verdun (843)"
+    },
+    "body": {
+      "fr": "À la mort de Louis le Pieux, fils de Charlemagne, ses trois fils se disputent l'Empire. En 842, Louis le Germanique et Charles le Chauve s'allient contre leur aîné Lothaire par les serments de Strasbourg, prononcés en langue romane et en langue tudesque : c'est l'un des plus anciens textes en ancêtre du français. En août 843, le traité de Verdun partage l'Empire en trois : la Francie occidentale pour Charles, la Francie orientale pour Louis et, entre les deux, de la mer du Nord à l'Italie, un royaume médian pour Lothaire, qui garde le titre impérial. On y voit souvent l'esquisse de la France et de l'Allemagne.",
+      "en": "On the death of Louis the Pious, son of Charlemagne, his three sons fought over the Empire. In 842 Louis the German and Charles the Bald allied against their elder brother Lothair through the Oaths of Strasbourg, sworn in the Romance and Germanic tongues: one of the oldest texts in an ancestor of French. In August 843 the Treaty of Verdun divided the Empire in three: West Francia for Charles, East Francia for Louis and, between them, from the North Sea to Italy, a middle kingdom for Lothair, who kept the imperial title. It is often seen as the outline of France and Germany."
+    },
+    "takeaway": {
+      "fr": "Un partage de famille qui dessina l'Europe.",
+      "en": "A family inheritance that drew the map of Europe."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Qui reçoit le royaume médian et le titre impérial ?",
+        "en": "Who received the middle kingdom and the imperial title?"
+      },
+      "options": [
+        {
+          "fr": "Charles le Chauve",
+          "en": "Charles the Bald"
+        },
+        {
+          "fr": "Louis le Germanique",
+          "en": "Louis the German"
+        },
+        {
+          "fr": "Lothaire",
+          "en": "Lothair"
+        },
+        {
+          "fr": "Louis le Pieux",
+          "en": "Louis the Pious"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Le nom de la Lorraine vient de celui de son fils, Lothaire II.",
+        "en": "The name Lorraine comes from that of his son, Lothair II."
+      }
+    },
+    "tags": [
+      "moyen âge",
+      "carolingiens",
+      "europe"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Treaty of Verdun",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Treaty-of-Verdun"
+        },
+        {
+          "title": "Éditions anciennes numérisées",
+          "publisher": "Gallica — BnF",
+          "url": "https://gallica.bnf.fr"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

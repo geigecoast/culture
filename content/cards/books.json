@@ -2576,5 +2576,84 @@
       },
       "quoteSource": "Livre I, chapitre 8"
     }
+  },
+  {
+    "id": "bk-032",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Thomas Paine, Le Sens commun",
+      "en": "Thomas Paine, Common Sense"
+    },
+    "body": {
+      "fr": "Le 10 janvier 1776 paraît à Philadelphie, sans nom d'auteur, une brochure qui enflamme les colonies américaines : Common Sense. Son auteur, Thomas Paine (1737–1809), est un Anglais arrivé en Amérique à la fin de 1774 avec une lettre de recommandation de Benjamin Franklin. Dans une langue simple, il attaque la monarchie héréditaire et appelle à rompre avec l'Angleterre ; six mois plus tard, l'indépendance est déclarée. Paine défend ensuite la Révolution française dans Les Droits de l'homme (1791), est élu à la Convention sans parler français, puis emprisonné sous la Terreur.",
+      "en": "On 10 January 1776 a pamphlet appeared in Philadelphia, without an author's name, that set the American colonies ablaze: Common Sense. Its author, Thomas Paine (1737–1809), was an Englishman who had arrived in America at the end of 1774 with a letter of recommendation from Benjamin Franklin. In plain language he attacked hereditary monarchy and called for a break with England; six months later independence was declared. Paine went on to defend the French Revolution in Rights of Man (1791), was elected to the Convention without speaking French, then imprisoned under the Terror."
+    },
+    "takeaway": {
+      "fr": "Une brochure écrite pour tous, qui fit basculer un continent.",
+      "en": "A pamphlet written for everyone that tipped a continent."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Contre quoi Paine écrit-il Le Sens commun ?",
+        "en": "What did Paine write Common Sense against?"
+      },
+      "options": [
+        {
+          "fr": "La monarchie héréditaire et la domination anglaise",
+          "en": "Hereditary monarchy and English rule"
+        },
+        {
+          "fr": "L'esclavage",
+          "en": "Slavery"
+        },
+        {
+          "fr": "La Révolution française",
+          "en": "The French Revolution"
+        },
+        {
+          "fr": "Le pouvoir de l'Église",
+          "en": "The power of the Church"
+        }
+      ],
+      "answerIndex": 0,
+      "explanation": {
+        "fr": "Les Droits de l'homme, en 1791, défendront au contraire la Révolution française.",
+        "en": "Rights of Man, in 1791, would on the contrary defend the French Revolution."
+      }
+    },
+    "tags": [
+      "lumières",
+      "pouvoir",
+      "amérique"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Thomas Paine",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Thomas-Paine"
+        },
+        {
+          "title": "Common Sense",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/topic/Common-Sense"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Thomas Paine",
+      "year": "1776",
+      "originalTitle": "Common Sense",
+      "quote": "Society in every state is a blessing, but government even in its best state is but a necessary evil.",
+      "quoteTranslation": {
+        "fr": "La société, en tout état, est un bienfait ; mais le gouvernement, même dans son meilleur état, n'est qu'un mal nécessaire.",
+        "en": "Society in every state is a blessing, but government even in its best state is but a necessary evil."
+      },
+      "quoteSource": "Chapitre I"
+    }
   }
 ]

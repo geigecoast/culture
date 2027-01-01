@@ -2857,5 +2857,105 @@
         }
       }
     ]
+  },
+  {
+    "id": "art-033",
+    "topic": "art",
+    "kind": "standard",
+    "title": {
+      "fr": "Caillebotte, Rue de Paris, temps de pluie",
+      "en": "Caillebotte, Paris Street; Rainy Day"
+    },
+    "body": {
+      "fr": "Fils d'une riche famille parisienne, Gustave Caillebotte (1848–1894) est à la fois peintre et mécène : il achète les toiles de ses amis impressionnistes et finance leurs expositions. En 1877, il présente à la troisième exposition impressionniste Rue de Paris, temps de pluie, un grand tableau montrant des passants sous leurs parapluies, près de la gare Saint-Lazare, dans le Paris neuf du baron Haussmann. Cadrage photographique, perspective vertigineuse, pavés luisants : la ville moderne devient un sujet. À sa mort, il lègue sa collection à l'État, qui n'en accepte qu'une partie ; le tableau, lui, est à l'Art Institute de Chicago.",
+      "en": "The son of a wealthy Parisian family, Gustave Caillebotte (1848–1894) was both painter and patron: he bought his Impressionist friends' canvases and funded their exhibitions. In 1877 he showed Paris Street; Rainy Day at the third Impressionist exhibition, a large painting of passers-by under their umbrellas near the Gare Saint-Lazare, in Baron Haussmann's new Paris. Photographic framing, vertiginous perspective, gleaming cobbles: the modern city becomes a subject. On his death he bequeathed his collection to the State, which accepted only part of it; the painting itself is in the Art Institute of Chicago."
+    },
+    "takeaway": {
+      "fr": "Le Paris d'Haussmann, sous la pluie, comme une photographie.",
+      "en": "Haussmann's Paris, in the rain, like a photograph."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Près de quelle gare se situe la scène ?",
+        "en": "Near which station is the scene set?"
+      },
+      "options": [
+        {
+          "fr": "La gare du Nord",
+          "en": "Gare du Nord"
+        },
+        {
+          "fr": "La gare de Lyon",
+          "en": "Gare de Lyon"
+        },
+        {
+          "fr": "La gare Saint-Lazare",
+          "en": "Gare Saint-Lazare"
+        },
+        {
+          "fr": "La gare d'Austerlitz",
+          "en": "Gare d'Austerlitz"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Monet peignit lui aussi la gare Saint-Lazare en 1877.",
+        "en": "Monet also painted the Gare Saint-Lazare in 1877."
+      }
+    },
+    "tags": [
+      "impressionnisme",
+      "paris",
+      "xixe"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Paris Street; Rainy Day",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/20684"
+        },
+        {
+          "title": "Gustave Caillebotte",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Gustave-Caillebotte"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/f8fd76e9-c396-5678-36ed-6a348c904d27/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Gustave Caillebotte (French, 1848–1894), Paris Street; Rainy Day, 1877 — Art Institute of Chicago (Charles H. and Mary F. S. Worcester Collection)",
+      "sourcePage": "https://www.artic.edu/artworks/20684",
+      "altText": {
+        "fr": "Gustave Caillebotte, Rue de Paris, temps de pluie (1877), huile sur toile",
+        "en": "Gustave Caillebotte, Paris Street; Rainy Day (1877), oil on canvas"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/bb330849-a1d7-78df-ac85-e0295c3a448c/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Gustave Caillebotte, Study for Paris Street; Rainy Day, 1877 — Art Institute of Chicago (Purchased with funds provided by the Jentes Family Foundation)",
+        "sourcePage": "https://www.artic.edu/artworks/210484",
+        "altText": {
+          "fr": "Gustave Caillebotte, étude pour Rue de Paris, temps de pluie (1877), graphite",
+          "en": "Gustave Caillebotte, study for Paris Street; Rainy Day (1877), graphite"
+        }
+      },
+      {
+        "url": "https://www.artic.edu/iiif/2/a65aa820-9e86-22d7-0498-33cee489f36b/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Gustave Caillebotte, Self-Portrait with a Hat, c. 1879 — Art Institute of Chicago (Purchased with funds provided by Janet and William Jentes)",
+        "sourcePage": "https://www.artic.edu/artworks/140080",
+        "altText": {
+          "fr": "Gustave Caillebotte, Autoportrait au chapeau (vers 1879), graphite",
+          "en": "Gustave Caillebotte, Self-Portrait with a Hat (c. 1879), graphite"
+        }
+      }
+    ]
   }
 ]

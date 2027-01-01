@@ -2399,5 +2399,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "mus-032",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Dvořák, la Symphonie du Nouveau Monde",
+      "en": "Dvořák, the New World Symphony"
+    },
+    "body": {
+      "fr": "Né en Bohême en 1841, Antonín Dvořák est soutenu à ses débuts par Brahms, qui le recommande à son éditeur. En 1892, il part diriger le Conservatoire national de musique à New York. C'est là qu'il compose sa Neuvième Symphonie, « Du Nouveau Monde », créée au Carnegie Hall le 16 décembre 1893 par l'Orchestre philharmonique de New York. Dvořák disait s'être nourri des spirituals afro-américains, que lui chantait notamment son élève Harry Burleigh, et des musiques amérindiennes. La mélodie du Largo, confiée au cor anglais, deviendra même une chanson, « Goin' Home ».",
+      "en": "Born in Bohemia in 1841, Antonín Dvořák was supported early on by Brahms, who recommended him to his publisher. In 1892 he left to head the National Conservatory of Music in New York. There he composed his Ninth Symphony, “From the New World”, premiered at Carnegie Hall on 16 December 1893 by the New York Philharmonic. Dvořák said he had drawn on African American spirituals, sung to him in particular by his student Harry Burleigh, and on Native American music. The Largo's melody, given to the cor anglais, even became a song, “Goin' Home”."
+    },
+    "takeaway": {
+      "fr": "Un Tchèque à New York écoute l'Amérique.",
+      "en": "A Czech in New York listens to America."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Où la Symphonie du Nouveau Monde est-elle créée ?",
+        "en": "Where was the New World Symphony premiered?"
+      },
+      "options": [
+        {
+          "fr": "À Prague",
+          "en": "In Prague"
+        },
+        {
+          "fr": "À Vienne",
+          "en": "In Vienna"
+        },
+        {
+          "fr": "Au Carnegie Hall de New York",
+          "en": "At Carnegie Hall, New York"
+        },
+        {
+          "fr": "À Boston",
+          "en": "In Boston"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Dvořák dirigeait alors le Conservatoire national de musique de New York.",
+        "en": "Dvořák was then heading the National Conservatory of Music in New York."
+      }
+    },
+    "tags": [
+      "romantisme",
+      "symphonie",
+      "amérique"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Antonín Dvořák",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Antonin-Dvorak"
+        },
+        {
+          "title": "Carnegie Hall history",
+          "publisher": "Carnegie Hall",
+          "url": "https://www.carnegiehall.org"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]
