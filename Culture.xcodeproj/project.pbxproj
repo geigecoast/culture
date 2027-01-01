@@ -143,6 +143,7 @@
 		89D007AD0DEF4E45CF324A93 /* 8f27c88dc6474a9a6ce74aaf28b7e904e0405c9e969c8c8451a898ec8df982e0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 04826F9AABF74E02FB03FA62 /* 8f27c88dc6474a9a6ce74aaf28b7e904e0405c9e969c8c8451a898ec8df982e0.jpg */; };
 		89E5287D784E97692E1A6FED /* e9379a5db11671d779ec824a63a3cae5c478712ff0d894bc929625e78c4e2edc.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 62D3943C9A65C124189BB479 /* e9379a5db11671d779ec824a63a3cae5c478712ff0d894bc929625e78c4e2edc.jpg */; };
 		8A707307D35E2C07A976FE7C /* 27b0e1707cb7c98f3ac7630d0c603e2e8f6f2f10ffdb64a06ec77bc80ed54f63.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DF937262A73DF4E00A00201B /* 27b0e1707cb7c98f3ac7630d0c603e2e8f6f2f10ffdb64a06ec77bc80ed54f63.jpg */; };
+		8B3BB99BC26F91FAB3705589 /* ea39e164679d4630dffcbfba6d8dfda3eda5311ffc0bcafd034225ceebb91fb3.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8085CD0477EE44E9807AA13A /* ea39e164679d4630dffcbfba6d8dfda3eda5311ffc0bcafd034225ceebb91fb3.jpg */; };
 		8C578AECA8694422B8627635 /* 284b66633e473bbbd9ae09151532f96d9e8c61dcaf104181c547848180338028.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AA1CE957CE7963848CD74B18 /* 284b66633e473bbbd9ae09151532f96d9e8c61dcaf104181c547848180338028.jpg */; };
 		8D8DC0FE77A32C13BCECA36B /* 54debd60fb76421264129894b954354eacd59ba001f27c87f17e2aeebdfefaf2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 67A38DD1A3A2D148001AB2AE /* 54debd60fb76421264129894b954354eacd59ba001f27c87f17e2aeebdfefaf2.jpg */; };
 		8F7B0DE7F95B763FF42F8E66 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 22AEBA5E7EC08C37E5C76B79 /* Assets.xcassets */; };
@@ -165,6 +166,7 @@
 		A17A00FDC535818EDD9F9E10 /* BuildConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4317662743EC739620F8BCFC /* BuildConfiguration.swift */; };
 		A254A28A5C629C6EBE8A84CE /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A7372B257694F51D2B54753 /* LocationService.swift */; };
 		A3FB52FE81F95CC2E1B5C8DE /* CultureWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E370B73CB33898EDD432901 /* CultureWidgets.swift */; };
+		A55FE27EFC109D14A64DD0EC /* 6e0268cece9b2ea5f91dad3de3a766cf3c5f92513bd29513244bca89857993e0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8A7092BF1189DC926CEB3BD8 /* 6e0268cece9b2ea5f91dad3de3a766cf3c5f92513bd29513244bca89857993e0.jpg */; };
 		A5814A51651D438360B3E30F /* 4b5cd5cf2e74330da98210ecf7f28b83cb5dad83a1d0d3f283b5cb138b3147d4.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5DB3F1FF8FBD1E66081327D6 /* 4b5cd5cf2e74330da98210ecf7f28b83cb5dad83a1d0d3f283b5cb138b3147d4.jpg */; };
 		A599C6D38338003AA93A2A70 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D982F016787A722A2DCFC162 /* OnboardingView.swift */; };
 		A60FCA39BFC1FED1E3756D1A /* 9f0b20ce06d527edc384414788ade9559f982b969371e3e8f58a908762fd20de.jpg in Resources */ = {isa = PBXBuildFile; fileRef = FF51C4985B05B8FFFFCDCEDC /* 9f0b20ce06d527edc384414788ade9559f982b969371e3e8f58a908762fd20de.jpg */; };
@@ -221,6 +223,7 @@
 		E4035A08ABD76B2AF9021FD4 /* 82e75a2d20a3d711b87035e9cb10af565a10845463ad362aeaca4cdb97177572.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E238C7A1482D3F1CBCFF70E8 /* 82e75a2d20a3d711b87035e9cb10af565a10845463ad362aeaca4cdb97177572.jpg */; };
 		E510291588AC86206E09B60C /* 29c2423004d2f1a1f860775b95fdc8dae7ec0bc94fd851cf408abca3a8ae65e3.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B583922D1521271816074747 /* 29c2423004d2f1a1f860775b95fdc8dae7ec0bc94fd851cf408abca3a8ae65e3.jpg */; };
 		E5CE20DA2A5BA583B61D4A41 /* 945ab4a112ca75cf35aec6b5a938a2c7304969ff859f30bdd1690c7f6590e688.jpg in Resources */ = {isa = PBXBuildFile; fileRef = BB5C104E25E16D26739CEC24 /* 945ab4a112ca75cf35aec6b5a938a2c7304969ff859f30bdd1690c7f6590e688.jpg */; };
+		E69C8B7C0D07FE92CE331F9F /* e4a09d9826e6a25deed76061fad715bc9220cc60123a291155b7b9aea59efba2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 1BF238D10CB0F3AD3B8042CE /* e4a09d9826e6a25deed76061fad715bc9220cc60123a291155b7b9aea59efba2.jpg */; };
 		E7CBB42E7DC72128D372D210 /* e6a8f36e399ae08c9363cee393d13e549691cc619bd4f9644ffcc7851c9d8205.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D98D04A4A9E2218BEAC15383 /* e6a8f36e399ae08c9363cee393d13e549691cc619bd4f9644ffcc7851c9d8205.jpg */; };
 		E85A7820258A93823C21C975 /* 969ca59e69d94d356643216f139ee5f3da234226eac4aca76220c88da377bf46.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 44E1CE94D121B4D62CE49DE1 /* 969ca59e69d94d356643216f139ee5f3da234226eac4aca76220c88da377bf46.jpg */; };
 		E8BB2B576EAA52147DC69033 /* d75bd3096e1895369f0e44417d61b90ae099b7a58037c050c42997c08ebac28d.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 35DA85A8A924945D5B54A040 /* d75bd3096e1895369f0e44417d61b90ae099b7a58037c050c42997c08ebac28d.jpg */; };
@@ -305,6 +308,7 @@
 		18901B66AB4371A4F8E6D649 /* 7abe28f27e1e1001b75b42ff24df0798c601e34ad18e1ab6b57f8c8e38414605.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 7abe28f27e1e1001b75b42ff24df0798c601e34ad18e1ab6b57f8c8e38414605.jpg; sourceTree = "<group>"; };
 		18CF74B399404B865FBB2CE5 /* ac747a2db4338b6a4ec0456a9e374424de23ff87a4e3b462ff742ee92488cd90.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = ac747a2db4338b6a4ec0456a9e374424de23ff87a4e3b462ff742ee92488cd90.jpg; sourceTree = "<group>"; };
 		1A7FCF0DBFB40C4471FBDB5A /* da215c30bd10b8503290f86f5d8d2c79d24b70cd6fa35dae9f97897509784a67.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = da215c30bd10b8503290f86f5d8d2c79d24b70cd6fa35dae9f97897509784a67.jpg; sourceTree = "<group>"; };
+		1BF238D10CB0F3AD3B8042CE /* e4a09d9826e6a25deed76061fad715bc9220cc60123a291155b7b9aea59efba2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = e4a09d9826e6a25deed76061fad715bc9220cc60123a291155b7b9aea59efba2.jpg; sourceTree = "<group>"; };
 		1CE61C06ADD290C2D7B94127 /* 35be8dcff12b32140840e7dcb342ccaddbfc19d06d3f9c342061c01e70e52155.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 35be8dcff12b32140840e7dcb342ccaddbfc19d06d3f9c342061c01e70e52155.jpg; sourceTree = "<group>"; };
 		1E195B787BF594CF9E66894C /* 3ec0b39ab73f0b4add489cae66161ea989b65335e1a2511fbfe16cf9bb741fd2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 3ec0b39ab73f0b4add489cae66161ea989b65335e1a2511fbfe16cf9bb741fd2.jpg; sourceTree = "<group>"; };
 		1F7751AC808B58DC8EAFE5D8 /* 3c2a8510971c3f072a71ee0e871bc544ed20269e5d58bc84513d0d41596cbbcf.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 3c2a8510971c3f072a71ee0e871bc544ed20269e5d58bc84513d0d41596cbbcf.jpg; sourceTree = "<group>"; };
@@ -395,6 +399,7 @@
 		7A5C2CD90287DBD957E83A8F /* 873136751b97c3541ffa7c6e89a22698ebdae748d8fc60d0d98754d5165debd9.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 873136751b97c3541ffa7c6e89a22698ebdae748d8fc60d0d98754d5165debd9.jpg; sourceTree = "<group>"; };
 		7D808D3243E18B298E85FCAD /* CultureUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CultureUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		807F8CFF63C220BDAE7ADFE7 /* EventViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventViews.swift; sourceTree = "<group>"; };
+		8085CD0477EE44E9807AA13A /* ea39e164679d4630dffcbfba6d8dfda3eda5311ffc0bcafd034225ceebb91fb3.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = ea39e164679d4630dffcbfba6d8dfda3eda5311ffc0bcafd034225ceebb91fb3.jpg; sourceTree = "<group>"; };
 		812CA43296E018895DFDAA0F /* b7fdb302a8a66fc99be198f7ecdcba53ce171ba4e43a9743d4a7bc6df79e424a.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = b7fdb302a8a66fc99be198f7ecdcba53ce171ba4e43a9743d4a7bc6df79e424a.jpg; sourceTree = "<group>"; };
 		8149E3334D4ED7A0BA0046B0 /* 57baee105cb48000f982dee8bf4b392e9fab6dbbf78d11ba52e49ab610bb76c0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 57baee105cb48000f982dee8bf4b392e9fab6dbbf78d11ba52e49ab610bb76c0.jpg; sourceTree = "<group>"; };
 		81CAB49049F08BAF6D4B8773 /* b4dacd32f1d78aab342e0551f1731dd39c552bcba5e82601f673ceb8d636e678.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = b4dacd32f1d78aab342e0551f1731dd39c552bcba5e82601f673ceb8d636e678.jpg; sourceTree = "<group>"; };
@@ -405,6 +410,7 @@
 		85980E68CF6A89FC97383391 /* 1d061303f3fd7f3a175571cff89143ec9e9483885cd6ccc211f82ebcda53e957.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 1d061303f3fd7f3a175571cff89143ec9e9483885cd6ccc211f82ebcda53e957.jpg; sourceTree = "<group>"; };
 		88E01E3491CC93E5D40CF985 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
 		89C8AF9BA68A2D0B7ACF9028 /* CultureApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CultureApp.swift; sourceTree = "<group>"; };
+		8A7092BF1189DC926CEB3BD8 /* 6e0268cece9b2ea5f91dad3de3a766cf3c5f92513bd29513244bca89857993e0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 6e0268cece9b2ea5f91dad3de3a766cf3c5f92513bd29513244bca89857993e0.jpg; sourceTree = "<group>"; };
 		8C3F34DA5635A5627370C7E8 /* e27bd78e3ebeeea8dd619c39320dd937840f7ddcdadb24cdfc78869c440dd61c.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = e27bd78e3ebeeea8dd619c39320dd937840f7ddcdadb24cdfc78869c440dd61c.jpg; sourceTree = "<group>"; };
 		8C4738898DB12A286FFAE608 /* fe215835579170de501ca4c3b4fedfcdc4a889de095eba51dd4210a03ae3ecf0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = fe215835579170de501ca4c3b4fedfcdc4a889de095eba51dd4210a03ae3ecf0.jpg; sourceTree = "<group>"; };
 		8C6142B09B3DD75AAD9BDABB /* 3bd33673a5eaa88a3b0fc13dfe70b11fb80c93d10878c693d6091b3159be5c8d.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = 3bd33673a5eaa88a3b0fc13dfe70b11fb80c93d10878c693d6091b3159be5c8d.jpg; sourceTree = "<group>"; };
@@ -703,6 +709,7 @@
 				FCB8603CC2E111C948B4E040 /* 6ae99431eaf7924c7eeaf3e9a7f2ba55c06ab80edfec5c853ce7ac6d1194a814.jpg */,
 				ED63CD62D9C79B8798ECB2BD /* 6c01f1e539c506f6e0689f46677f36f0b30dd53408f0f6acf9afa96226d994bf.jpg */,
 				AE46C063764CF8E01A1827CB /* 6d33db8a4a6843e27b966e10c118633e5e69aa41b31cc99a27928959f978ffd9.jpg */,
+				8A7092BF1189DC926CEB3BD8 /* 6e0268cece9b2ea5f91dad3de3a766cf3c5f92513bd29513244bca89857993e0.jpg */,
 				3764517CEF8E4C5C8275F23C /* 6fc0f1ffecf2401dfdd2a53eded7f2c590b651f0d81dbed18b8d3b3f13886d6d.jpg */,
 				5C525F507B126762649E7D72 /* 7a407b4e720b7d9ee6d60139205525c60fa3219985d9d150a35122cfe4f8a220.jpg */,
 				18901B66AB4371A4F8E6D649 /* 7abe28f27e1e1001b75b42ff24df0798c601e34ad18e1ab6b57f8c8e38414605.jpg */,
@@ -845,6 +852,7 @@
 				95E763827351F774A6300137 /* e0a99129d250578a7a4f6d97fc7470b54ce7a29380c927d943890c2035cbd681.jpg */,
 				696D46E2C0D33D82C9908ACA /* e2a8840619cbb969afcef4059b8928e5d36117ff48d2a403ce1e6bb112ffc666.jpg */,
 				6F6B69BCA20E2E11F1676E90 /* e2eac30f78054271c7af5026268c8fe959d79bcf04f6aca8a6710cefda62c3fe.jpg */,
+				1BF238D10CB0F3AD3B8042CE /* e4a09d9826e6a25deed76061fad715bc9220cc60123a291155b7b9aea59efba2.jpg */,
 				D98D04A4A9E2218BEAC15383 /* e6a8f36e399ae08c9363cee393d13e549691cc619bd4f9644ffcc7851c9d8205.jpg */,
 				6D8E7C569938C05FE51EC0D1 /* e9fea5a32762355e96defdc7131ab12e9456a6eeaf2fa0cadbe66f2016e3f846.jpg */,
 				8C3F34DA5635A5627370C7E8 /* e27bd78e3ebeeea8dd619c39320dd937840f7ddcdadb24cdfc78869c440dd61c.jpg */,
@@ -853,6 +861,7 @@
 				A083749F5A4B0D23CA250018 /* e411fae7c15be88c9384ffe87d26069601b645ecb03a7edfb4baf8d5020f82d3.jpg */,
 				62D3943C9A65C124189BB479 /* e9379a5db11671d779ec824a63a3cae5c478712ff0d894bc929625e78c4e2edc.jpg */,
 				ACA23A56B2851613C38E38C7 /* e09861ac181f376d061d2cdb0928656bf65bab99589fea12ac870246e8ed9d17.jpg */,
+				8085CD0477EE44E9807AA13A /* ea39e164679d4630dffcbfba6d8dfda3eda5311ffc0bcafd034225ceebb91fb3.jpg */,
 				F7A7BC4337C8248299F9CEF8 /* ef3197daea0efb4802352f612cfcbe22ecd8f7dde210a73e8500692d4f2197a4.jpg */,
 				26DF49AB1FA331531FE9516B /* ef514727d2d7c50fd1d34fab30c89f99975b58793de868808075ef458c1eae32.jpg */,
 				22EB2C2D2158AEC999010211 /* f0b152210bb1d0a150356d20df87f9180a4aff04e4decf51da8838436b46cc06.jpg */,
@@ -1163,6 +1172,7 @@
 				59EEB11BB29F43CBFC9501CB /* 6ae99431eaf7924c7eeaf3e9a7f2ba55c06ab80edfec5c853ce7ac6d1194a814.jpg in Resources */,
 				9107232633CDA9F9DD363561 /* 6c01f1e539c506f6e0689f46677f36f0b30dd53408f0f6acf9afa96226d994bf.jpg in Resources */,
 				D050F76106F97420849AB1A3 /* 6d33db8a4a6843e27b966e10c118633e5e69aa41b31cc99a27928959f978ffd9.jpg in Resources */,
+				A55FE27EFC109D14A64DD0EC /* 6e0268cece9b2ea5f91dad3de3a766cf3c5f92513bd29513244bca89857993e0.jpg in Resources */,
 				560EE6F63155F28A9C03F625 /* 6fc0f1ffecf2401dfdd2a53eded7f2c590b651f0d81dbed18b8d3b3f13886d6d.jpg in Resources */,
 				178D0A6CAA730C0FEDF261FE /* 7536b1ab5b36648b5d6b9613e9ccfb627a806f34e107a799914eb10ccf46390b.jpg in Resources */,
 				20B323B03E23DDA2F8E5DCB4 /* 76201f1fa9c1c8b9f21de77ed1c87ce801fd1be3b4195e5313462027d2018c7f.jpg in Resources */,
@@ -1265,10 +1275,12 @@
 				2A6FBCB4531B049862CAAB6A /* e2a8840619cbb969afcef4059b8928e5d36117ff48d2a403ce1e6bb112ffc666.jpg in Resources */,
 				68CE40B2FF3D581F8CCC52A8 /* e2eac30f78054271c7af5026268c8fe959d79bcf04f6aca8a6710cefda62c3fe.jpg in Resources */,
 				441981FCAE47DBBE1518E72B /* e411fae7c15be88c9384ffe87d26069601b645ecb03a7edfb4baf8d5020f82d3.jpg in Resources */,
+				E69C8B7C0D07FE92CE331F9F /* e4a09d9826e6a25deed76061fad715bc9220cc60123a291155b7b9aea59efba2.jpg in Resources */,
 				E7CBB42E7DC72128D372D210 /* e6a8f36e399ae08c9363cee393d13e549691cc619bd4f9644ffcc7851c9d8205.jpg in Resources */,
 				F86720342D8631B30A7BA641 /* e85a14c834ae2b65bd6e657865d60803236688c27a79bf132fa959fd1aba748e.jpg in Resources */,
 				89E5287D784E97692E1A6FED /* e9379a5db11671d779ec824a63a3cae5c478712ff0d894bc929625e78c4e2edc.jpg in Resources */,
 				E0476B800763849F4149AE70 /* e9fea5a32762355e96defdc7131ab12e9456a6eeaf2fa0cadbe66f2016e3f846.jpg in Resources */,
+				8B3BB99BC26F91FAB3705589 /* ea39e164679d4630dffcbfba6d8dfda3eda5311ffc0bcafd034225ceebb91fb3.jpg in Resources */,
 				BB8879224BAF5338092F92BD /* ef3197daea0efb4802352f612cfcbe22ecd8f7dde210a73e8500692d4f2197a4.jpg in Resources */,
 				3E9365110BEA966EBC89EE6F /* ef514727d2d7c50fd1d34fab30c89f99975b58793de868808075ef458c1eae32.jpg in Resources */,
 				2068DCBB3944CA4E6BDAB10A /* f0134d8e572d2264f13bcb517b51c113145fb2a2f0108284baea6fde954f03cf.jpg in Resources */,
