@@ -2351,5 +2351,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "ph-033",
+    "topic": "philosophy",
+    "kind": "standard",
+    "title": {
+      "fr": "Wittgenstein, le Tractatus",
+      "en": "Wittgenstein, the Tractatus"
+    },
+    "body": {
+      "fr": "Né à Vienne en 1889 dans l'une des familles les plus riches d'Europe, Ludwig Wittgenstein étudie l'ingénierie avant de rejoindre Bertrand Russell à Cambridge. Il rédige en grande partie pendant la Première Guerre mondiale, où il sert dans l'armée autrichienne, le Tractatus logico-philosophicus, publié en 1921. Le langage y est conçu comme une image des faits ; ce qui ne peut se dire, l'éthique ou le sens de la vie, doit être tu. Croyant avoir résolu les problèmes de la philosophie, il distribue sa fortune et devient instituteur dans des villages autrichiens. Revenu à Cambridge en 1929, il remet en cause ses propres thèses dans les Recherches philosophiques, publiées après sa mort en 1951.",
+      "en": "Born in Vienna in 1889 into one of the richest families in Europe, Ludwig Wittgenstein studied engineering before joining Bertrand Russell in Cambridge. He wrote much of the Tractatus Logico-Philosophicus, published in 1921, during the First World War, in which he served in the Austrian army. Language is conceived there as a picture of facts; what cannot be said, ethics or the meaning of life, must be passed over in silence. Believing he had solved the problems of philosophy, he gave away his fortune and became a schoolteacher in Austrian villages. Back in Cambridge in 1929, he called his own theses into question in the Philosophical Investigations, published after his death in 1951."
+    },
+    "takeaway": {
+      "fr": "Certaines choses ne se disent pas : elles se montrent.",
+      "en": "Some things cannot be said: they show themselves."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Par quelle proposition s'achève le Tractatus ?",
+        "en": "With what proposition does the Tractatus end?"
+      },
+      "options": [
+        {
+          "fr": "« Je pense, donc je suis »",
+          "en": "“I think, therefore I am”"
+        },
+        {
+          "fr": "« Ce dont on ne peut parler, il faut le taire »",
+          "en": "“Whereof one cannot speak, thereof one must be silent”"
+        },
+        {
+          "fr": "« Dieu est mort »",
+          "en": "“God is dead”"
+        },
+        {
+          "fr": "« L'existence précède l'essence »",
+          "en": "“Existence precedes essence”"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "C'est la septième et dernière proposition du livre.",
+        "en": "It is the seventh and last proposition of the book."
+      }
+    },
+    "tags": [
+      "xxe",
+      "langage",
+      "logique"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Ludwig Wittgenstein",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/wittgenstein/"
+        },
+        {
+          "title": "Ludwig Wittgenstein",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Ludwig-Wittgenstein"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

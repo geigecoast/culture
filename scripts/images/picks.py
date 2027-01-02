@@ -159,6 +159,8 @@ CARDS = {
              ("aic", 84755, "Alart du Hameel d'après Jérôme Bosch, Le Jugement dernier, gravure", "Alart du Hameel after Hieronymus Bosch, The Last Judgment, engraving")],
  "art-029": [("aic", 110663, "Eugène Delacroix, Le Combat du Giaour et du Pacha (1826)", "Eugène Delacroix, The Combat of the Giaour and Hassan (1826)"),
              ("aic", 81505, "Eugène Delacroix, Chasse aux lions (1860–1861)", "Eugène Delacroix, Lion Hunt (1860–61)")],
+ "bk-033": [("aic", 4528, "Aureus à l'effigie de Marc Aurèle, frappé à Rome (167–168)", "Aureus portraying Marcus Aurelius, minted in Rome (167–168)"),
+            ("aic", 67584, "Manufacture Wedgwood, plaque à l'effigie de Marc Aurèle (1778–1780), jaspe", "Wedgwood Manufactory, plaque with Marcus Aurelius (1778–80), jasperware")],
  "art-033": [("aic", 20684, "Gustave Caillebotte, Rue de Paris, temps de pluie (1877), huile sur toile", "Gustave Caillebotte, Paris Street; Rainy Day (1877), oil on canvas"),
              ("aic", 210484, "Gustave Caillebotte, étude pour Rue de Paris, temps de pluie (1877), graphite", "Gustave Caillebotte, study for Paris Street; Rainy Day (1877), graphite"),
              ("aic", 140080, "Gustave Caillebotte, Autoportrait au chapeau (vers 1879), graphite", "Gustave Caillebotte, Self-Portrait with a Hat (c. 1879), graphite")],

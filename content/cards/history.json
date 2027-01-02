@@ -2742,5 +2742,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "his-034",
+    "topic": "history",
+    "kind": "standard",
+    "title": {
+      "fr": "Marathon (490 av. J.-C.)",
+      "en": "Marathon (490 BC)"
+    },
+    "body": {
+      "fr": "En 490 av. J.-C., le roi perse Darius Ier envoie une flotte punir Athènes, qui avait soutenu la révolte des cités grecques d'Ionie. Les Perses débarquent dans la baie de Marathon. Les Athéniens, aidés des Platéens et menés notamment par le stratège Miltiade, les attaquent et l'emportent ; selon Hérodote, 6 400 Perses périssent contre 192 Athéniens. Avant la bataille, le coureur Philippidès avait couru jusqu'à Sparte demander de l'aide. La course de Marathon à Athènes pour annoncer la victoire est une légende plus tardive, qui inspira l'épreuve olympique du marathon en 1896.",
+      "en": "In 490 BC the Persian king Darius I sent a fleet to punish Athens, which had supported the revolt of the Greek cities of Ionia. The Persians landed in the bay of Marathon. The Athenians, helped by the Plataeans and led notably by the general Miltiades, attacked and won; according to Herodotus, 6,400 Persians died against 192 Athenians. Before the battle, the runner Philippides had run to Sparta to ask for help. The run from Marathon to Athens to announce the victory is a later legend, which inspired the Olympic marathon in 1896."
+    },
+    "takeaway": {
+      "fr": "La victoire qui donna confiance à Athènes, et son nom à une course.",
+      "en": "The victory that gave Athens confidence, and its name to a race."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quel roi perse envoie l'expédition de 490 av. J.-C. ?",
+        "en": "Which Persian king sent the expedition of 490 BC?"
+      },
+      "options": [
+        {
+          "fr": "Cyrus le Grand",
+          "en": "Cyrus the Great"
+        },
+        {
+          "fr": "Darius Ier",
+          "en": "Darius I"
+        },
+        {
+          "fr": "Xerxès Ier",
+          "en": "Xerxes I"
+        },
+        {
+          "fr": "Artaxerxès",
+          "en": "Artaxerxes"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Son fils Xerxès envahira la Grèce dix ans plus tard, en 480.",
+        "en": "His son Xerxes would invade Greece ten years later, in 480."
+      }
+    },
+    "tags": [
+      "antiquité",
+      "grèce",
+      "guerres médiques"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Battle of Marathon",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Battle-of-Marathon"
+        },
+        {
+          "title": "Histoires d'Hérodote, livre VI",
+          "publisher": "Perseus Digital Library",
+          "url": "https://www.perseus.tufts.edu"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

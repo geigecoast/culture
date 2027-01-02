@@ -2467,5 +2467,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "mus-033",
+    "topic": "music",
+    "kind": "standard",
+    "title": {
+      "fr": "Puccini, La Bohème",
+      "en": "Puccini, La Bohème"
+    },
+    "body": {
+      "fr": "Issu d'une lignée de musiciens d'église de Lucques, Giacomo Puccini (1858–1924) triomphe en 1893 avec Manon Lescaut. La Bohème, créée au Teatro Regio de Turin le 1er février 1896 sous la direction d'Arturo Toscanini, s'inspire des Scènes de la vie de bohème d'Henri Murger : dans le Quartier latin, le poète Rodolfo aime la brodeuse Mimì, qui meurt de la tuberculose au dernier acte. Suivent Tosca (1900) et Madama Butterfly (1904). Puccini meurt en 1924 sans avoir achevé Turandot ; à la création, en 1926, Toscanini pose sa baguette là où le compositeur s'était arrêté.",
+      "en": "From a line of church musicians in Lucca, Giacomo Puccini (1858–1924) triumphed in 1893 with Manon Lescaut. La Bohème, premiered at the Teatro Regio in Turin on 1 February 1896 under Arturo Toscanini, draws on Henri Murger's Scenes of Bohemian Life: in the Latin Quarter, the poet Rodolfo loves the embroiderer Mimì, who dies of tuberculosis in the last act. Tosca (1900) and Madama Butterfly (1904) followed. Puccini died in 1924 without finishing Turandot; at its premiere, in 1926, Toscanini laid down his baton where the composer had stopped."
+    },
+    "takeaway": {
+      "fr": "La jeunesse pauvre de Paris, en grand opéra italien.",
+      "en": "The poor youth of Paris, as grand Italian opera."
+    },
+    "quiz": {
+      "question": {
+        "fr": "De quoi meurt Mimì à la fin de La Bohème ?",
+        "en": "What does Mimì die of at the end of La Bohème?"
+      },
+      "options": [
+        {
+          "fr": "D'un coup de poignard",
+          "en": "A dagger blow"
+        },
+        {
+          "fr": "De la tuberculose",
+          "en": "Tuberculosis"
+        },
+        {
+          "fr": "Du poison",
+          "en": "Poison"
+        },
+        {
+          "fr": "D'une chute",
+          "en": "A fall"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Dans Tosca, c'est l'héroïne qui se jette du haut du château Saint-Ange.",
+        "en": "In Tosca it is the heroine who throws herself from the Castel Sant'Angelo."
+      }
+    },
+    "tags": [
+      "opéra",
+      "italie",
+      "romantisme"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Giacomo Puccini",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Giacomo-Puccini"
+        },
+        {
+          "title": "Teatro Regio Torino",
+          "publisher": "Teatro Regio Torino",
+          "url": "https://www.teatroregio.torino.it"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

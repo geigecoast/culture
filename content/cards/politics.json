@@ -2284,5 +2284,73 @@
       "lastReviewed": null,
       "reviewer": null
     }
+  },
+  {
+    "id": "pol-033",
+    "topic": "politics",
+    "kind": "standard",
+    "title": {
+      "fr": "Le veto du président américain",
+      "en": "The American presidential veto"
+    },
+    "body": {
+      "fr": "Aux États-Unis, une loi votée par le Congrès est transmise au président, qui a dix jours, dimanches exceptés, pour la signer ou la renvoyer avec ses objections : c'est le veto, prévu par l'article I de la Constitution. Le Congrès peut passer outre, mais seulement à la majorité des deux tiers dans chacune des deux chambres, ce qui arrive rarement. Si le Congrès ajourne ses travaux pendant ce délai et que le président ne signe pas, la loi meurt : c'est le « veto de poche ». En 1998, la Cour suprême a jugé contraire à la Constitution le veto partiel, qui permettait de rayer certaines dépenses d'une loi.",
+      "en": "In the United States, a bill passed by Congress goes to the President, who has ten days, Sundays excepted, to sign it or return it with objections: this is the veto, provided for by Article I of the Constitution. Congress can override it, but only by a two-thirds majority in each of the two chambers, which rarely happens. If Congress adjourns during that period and the President does not sign, the bill dies: this is the “pocket veto”. In 1998 the Supreme Court struck down the line-item veto, which allowed certain spending items in a bill to be struck out."
+    },
+    "takeaway": {
+      "fr": "Dire non au Congrès, à moins que les deux tiers ne disent oui.",
+      "en": "Saying no to Congress, unless two thirds say yes."
+    },
+    "quiz": {
+      "question": {
+        "fr": "Quelle majorité faut-il au Congrès pour passer outre un veto ?",
+        "en": "What majority does Congress need to override a veto?"
+      },
+      "options": [
+        {
+          "fr": "La majorité simple",
+          "en": "A simple majority"
+        },
+        {
+          "fr": "Les trois cinquièmes",
+          "en": "Three fifths"
+        },
+        {
+          "fr": "Les deux tiers dans chaque chambre",
+          "en": "Two thirds in each chamber"
+        },
+        {
+          "fr": "L'unanimité",
+          "en": "Unanimity"
+        }
+      ],
+      "answerIndex": 2,
+      "explanation": {
+        "fr": "Trois cinquièmes, c'est la majorité qu'il faut au Sénat pour mettre fin à un filibuster.",
+        "en": "Three fifths is the majority the Senate needs to end a filibuster."
+      }
+    },
+    "tags": [
+      "états-unis",
+      "institutions",
+      "président"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "The Constitution of the United States, Article I, Section 7",
+          "publisher": "U.S. National Archives",
+          "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+        },
+        {
+          "title": "Vetoes",
+          "publisher": "United States Senate",
+          "url": "https://www.senate.gov"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    }
   }
 ]

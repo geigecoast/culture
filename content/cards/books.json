@@ -2655,5 +2655,100 @@
       },
       "quoteSource": "Chapitre I"
     }
+  },
+  {
+    "id": "bk-033",
+    "topic": "books",
+    "kind": "standard",
+    "title": {
+      "fr": "Marc Aurèle, Pensées pour moi-même",
+      "en": "Marcus Aurelius, Meditations"
+    },
+    "body": {
+      "fr": "Empereur de 161 à 180, Marc Aurèle passe une grande partie de son règne à combattre sur le Danube. Pendant ces campagnes, il tient en grec un carnet qu'il n'a jamais destiné à la publication : douze livres de réflexions adressées à lui-même, d'où leur titre. Nourri du stoïcisme d'Épictète, il s'y exhorte à accepter ce qui ne dépend pas de lui, à faire son devoir sans attendre de gratitude et à se souvenir que tout passe, l'empire compris. Le livre I est une longue liste de remerciements à ceux qui l'ont formé. À sa mort, son fils Commode lui succède.",
+      "en": "Emperor from 161 to 180, Marcus Aurelius spent much of his reign fighting on the Danube. During these campaigns he kept a notebook in Greek that he never meant for publication: twelve books of reflections addressed to himself, hence their title. Steeped in the Stoicism of Epictetus, he urges himself to accept what does not depend on him, to do his duty without expecting gratitude, and to remember that everything passes, the empire included. Book I is a long list of thanks to those who shaped him. On his death his son Commodus succeeded him."
+    },
+    "takeaway": {
+      "fr": "Le journal intime d'un empereur qui voulait rester un homme.",
+      "en": "The private journal of an emperor who wanted to remain a man."
+    },
+    "quiz": {
+      "question": {
+        "fr": "En quelle langue Marc Aurèle écrit-il ses Pensées ?",
+        "en": "In what language did Marcus Aurelius write his Meditations?"
+      },
+      "options": [
+        {
+          "fr": "En latin",
+          "en": "Latin"
+        },
+        {
+          "fr": "En grec",
+          "en": "Greek"
+        },
+        {
+          "fr": "En araméen",
+          "en": "Aramaic"
+        },
+        {
+          "fr": "En étrusque",
+          "en": "Etruscan"
+        }
+      ],
+      "answerIndex": 1,
+      "explanation": {
+        "fr": "Le grec était la langue de la philosophie, même pour un empereur romain.",
+        "en": "Greek was the language of philosophy, even for a Roman emperor."
+      }
+    },
+    "tags": [
+      "antiquité",
+      "pouvoir",
+      "stoïcisme"
+    ],
+    "editorial": {
+      "status": "in_review",
+      "sources": [
+        {
+          "title": "Marcus Aurelius",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+        },
+        {
+          "title": "Marcus Aurelius",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Marcus-Aurelius-Roman-emperor"
+        }
+      ],
+      "lastReviewed": null,
+      "reviewer": null
+    },
+    "book": {
+      "author": "Marc Aurèle",
+      "year": "vers 170–180",
+      "originalTitle": "Τὰ εἰς ἑαυτόν (Ta eis heauton)"
+    },
+    "image": {
+      "url": "https://www.artic.edu/iiif/2/043493fe-8c9a-08e8-c794-1a4bb7c05f23/full/843,/0/default.jpg",
+      "license": "Domaine public — CC0 (Art Institute of Chicago)",
+      "credit": "Roman; minted in Rome, Aureus (Coin) Portraying Emperor Marcus Aurelius, 167 (December)-168 (December), issued by Marcus Aurelius and Lucius Verus — Art Institute of Chicago (Gift of William F. Dunham)",
+      "sourcePage": "https://www.artic.edu/artworks/4528",
+      "altText": {
+        "fr": "Aureus à l'effigie de Marc Aurèle, frappé à Rome (167–168)",
+        "en": "Aureus portraying Marcus Aurelius, minted in Rome (167–168)"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://www.artic.edu/iiif/2/1bdf24d4-4e39-0244-ba54-92b3af79844a/full/843,/0/default.jpg",
+        "license": "Domaine public — CC0 (Art Institute of Chicago)",
+        "credit": "Wedgwood Manufactory, Plaque with Marcus Aurelius Antoninus, 1778/80 — Art Institute of Chicago (The Frank W. Gunsaulus Collection of Old Wedgwood)",
+        "sourcePage": "https://www.artic.edu/artworks/67584",
+        "altText": {
+          "fr": "Manufacture Wedgwood, plaque à l'effigie de Marc Aurèle (1778–1780), jaspe",
+          "en": "Wedgwood Manufactory, plaque with Marcus Aurelius (1778–80), jasperware"
+        }
+      }
+    ]
   }
 ]
